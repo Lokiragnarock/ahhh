@@ -3,7 +3,7 @@ title: "International Marketing Unit 4 - MM-9 Global Retailing Supply Chain and 
 type: recall
 status: active
 created: 2026-10-11
-source: "Faculty deck Unit 4, slides 67-72: global retailing formats and strategies, supply chain and logistics definitions, order processing, warehousing, inventory, transportation mode table (read from slide image). Transport scoring example is built for this note, tagged illustrative"
+source: "Faculty deck Unit 4, slides 67-72: global retailing formats and strategies, supply chain and logistics definitions, order processing, warehousing, inventory, transportation mode table (read from slide image). Transport scoring example is built for this note, tagged illustrative + student Obsidian notes (Global Retailing, Supply Chain and Logistics)"
 tags: [international-marketing, recall, unit-4, retailing, logistics, supply-chain, transportation]
 node: MM-9
 section: "4.9"
@@ -79,6 +79,16 @@ Illustrative: a European homeware retailer looks at India, a culturally distant 
 | 5. Recommend | Joint venture with a local retailer first, scale with franchise outlets if the formula works |
 Decision line: use the slide's rule (distant and hard to enter means JV) and name what would change the answer, for example a permissive rule that allows 100% ownership.
 
+## Extra detail from your own notes (student notes)
+- **Retail entry examples (qualitative).** Organic: IKEA with a standard concept and a localised assortment. Franchising: McDonald's, Subway and KFC as franchise-led internationalisers. Acquisition: Walmart's India entry through Flipkart followed multi-brand FDI limits **[VERIFY]**. Failures to cite: Walmart's exit from Germany, Tesco in the US, Carrefour's exits from several markets.
+- **Why retail fails more often than manufacturing abroad:** retail is local, cultural and operations-heavy. Scale-and-low-price formats collide with fragmented traditional trade in emerging markets. Franchising cuts capital risk but raises quality-control risk. Check FDI rules early, since many countries limit foreign ownership of multi-brand retail. Keep the concept consistent and adapt assortment, format, pricing and service.
+- **Logistics.** Inventory is a trade-off between service level and carrying cost; just-in-time cuts stock but raises vulnerability to disruption. Lean chains cut cost but amplify shocks, so many firms hold more safety stock and use dual sourcing; COVID-19 exposed this and pushed regionalisation.
+- **Distribution as cost and speed.** Poor infrastructure can raise costs more than tariffs, so logistics performance affects where firms invest. Customs documentation is a big source of delay; free trade zones and bonded warehouses help; reverse logistics matters for cross-border e-commerce returns.
+- **Warehousing choice.** Centralised regional hubs favour cost; in-country warehouses favour speed.
+- **Mode guide in words.** Water: cheapest for bulk, slow, port delays. Air: fastest, for high-value or perishable goods, costly. Rail: cost-effective over land, depends on the network. Truck: door-to-door flexibility, costly over long distances. China-Europe rail is an alternative to sea and air. Start from customer service needs and product traits (perishability, value density), then optimise cost, and match the Incoterm to who actually controls transport (MM-5).
+
+**Student-note corrections.** Your note says to "list the four modes of transport"; the slide table has **six** rows (rail, water, truck, air, pipeline, internet), with rail, truck, air and water as the common four. Your note says distribution is "often the largest controllable cost in international trade"; that is unsourced, so do not quote it as a fact **[VERIFY]**. Your note rates truck as "costly over long distances"; the slide rates truck cost as "varies", so use the slide table in the exam.
+
 ## 5-mark skeleton: "Explain the components of physical distribution"
 Define supply chain and logistics (1); order processing (1); warehousing (1); inventory management (1); transportation modes (1).
 
@@ -120,3 +130,7 @@ Q: How does air compare with water on the slide table?
 A: Air: high reliability, high cost, fast, easy to trace, moderate capability. Water: low reliability, low cost, slow, high capability, low tracing.
 Q: What is channel strategy in transportation?
 A: Analysing each mode to find the mode or combination of modes that is effective and efficient.
+Q: Why do retail internationalisations fail more often than manufacturing ones?
+A: Retail is local, cultural and operations-heavy, and scale-and-low-price formats clash with fragmented traditional trade in emerging markets (student notes).
+Q: What is the trade-off in just-in-time logistics?
+A: It cuts stock and carrying cost but raises vulnerability to disruption; resilience needs safety stock and dual sourcing (student notes).

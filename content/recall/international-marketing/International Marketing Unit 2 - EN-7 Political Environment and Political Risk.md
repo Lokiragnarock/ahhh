@@ -3,13 +3,13 @@ title: "International Marketing Unit 2 - EN-7 Political Environment and Politica
 type: recall
 status: active
 created: 2026-10-11
-source: "Faculty deck Unit 2, slides on the political environment, political risk and its causes, taxes, seizure of assets (expropriation, confiscation, nationalisation); risk-management steps from general knowledge"
+source: "Faculty deck Unit 2, slides on the political environment, political risk and its causes, taxes, seizure of assets (expropriation, confiscation, nationalisation); risk-management steps; student Obsidian note Political Environment and Country Risk Analysis (Phase 2); full country-risk method in EN-13"
 tags: [international-marketing, recall, unit-2]
 node: EN-7
 section: "2.7"
-minutes: 30
+minutes: 32
 deps: [EN-2, EN-3]
-weight: 30
+weight: 32
 exam_focus: true
 state: unstudied
 ---
@@ -35,7 +35,8 @@ Covers: what the political environment is, the governing party's attitudes, poli
   - **The less developed a country, the greater the risk.**
   - **Increased economic uncertainty increases risk.**
 - Link to EN-3: the income group is a first screen for political risk.
-- **(general)** Risk management steps: assess (country risk ratings, local advisers), reduce exposure (joint venture, local sourcing, local debt), insure (political risk insurance, for example MIGA of the World Bank Group **[VERIFY]**), and monitor.
+- **(student notes)** Risk management steps: assess (country risk ratings, local advisers), reduce exposure (joint venture, local sourcing, local debt), insure (political risk insurance, for example MIGA of the World Bank Group **[VERIFY]**), and monitor. The categories of risk (ownership, operating, transfer), the rating tools and a scenario-based worked example are in EN-13.
+- **(student notes)** Political risk is not only coups and seizure. Policy and regulatory risk (sudden data-privacy law, ESG mandates, antitrust action) arises in stable democracies, and reputational risk arises from operating in contested regions. Risk must be monitored continuously, not assessed once at entry.
 
 ## Taxes (class)
 - Government taxation policy matters; **high taxation can lead to growth of a black market**.
@@ -115,10 +116,14 @@ A: Confiscation is expropriation with no compensation.
 Q: When is nationalisation acceptable under international law (slide)?
 A: When it satisfies a public purpose and includes compensation.
 
+Q: Why is political risk not only about coups and expropriation?
+A: Sudden policy or regulatory change in stable countries and reputational pressure also hurt returns, so risk must be monitored continuously.
+
 Q: Why do companies shift the location of income?
 A: To limit corporate tax liability; high taxation can also cause a black market.
 
 ## Sources
 - Faculty deck Unit 2 political environment slides; risk-response steps, MIGA, transfer pricing, non-discrimination test **(general)**. Vindhya Turbines Ltd is fictional.
 - Back to: [[International Marketing Unit 2 - EN-3 Stages of Market Development and Developing Markets]]
+- Country risk method: [[International Marketing Unit 2 - EN-13 Country Risk Analysis and Political Risk Management]]
 - [[International Marketing Unit 2 - Global Environment MOC (Node Map)]]

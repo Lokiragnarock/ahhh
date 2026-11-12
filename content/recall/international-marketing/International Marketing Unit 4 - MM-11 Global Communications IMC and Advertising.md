@@ -3,7 +3,7 @@ title: "International Marketing Unit 4 - MM-11 Global Communications IMC and Adv
 type: recall
 status: active
 created: 2026-10-11
-source: "Faculty deck Unit 4, slides 73-79: purpose of marketing communications, IMC, global advertising, advantages and problems, standardisation vs adaptation, four communication difficulties, global media decisions. Cost sum is built for this note, tagged illustrative"
+source: "Faculty deck Unit 4, slides 73-79: purpose of marketing communications, IMC, global advertising, advantages and problems, standardisation vs adaptation, four communication difficulties, global media decisions. Cost sum is built for this note, tagged illustrative + student Obsidian notes Promotion folder (Global Marketing Communication Decisions, IMC and Global Advertising)"
 tags: [international-marketing, recall, unit-4, communication, advertising, imc, standardisation]
 node: MM-11
 section: "4.11"
@@ -74,6 +74,18 @@ Illustrative figures to show the saving: one ad film costs ₹60 lakh to produce
 | 5. Check the four difficulties | Reach (media habits), understanding (language), action (offer and call to action), noise (clutter) |
 Decision line: **standardise the idea and adapt the execution** (a middle path), keeping the 53% saving while fixing what culture and law demand. The saving assumes adaptation stays near ₹8 lakh per market. **Break-even:** 60 + 3x = 180, so x = ₹40 lakh per market. Above that, the global film plus adaptation costs more than making each film locally.
 
+## Extra detail from your own notes (student notes)
+- **Pattern advertising.** A middle path: a standard strategic framework or theme with locally executed creative. The slides do not name it; the student's note and Keegan do **(textbook)**. Use it as the conclusion of a standardise-or-adapt answer.
+- **Communication mix in an international context.** Advertising needs the most cultural and linguistic adaptation of the mix elements. Sales promotion must respect local contest and lottery law. PR must handle culturally and politically varied media. Personal selling matters most in B2B and needs cross-cultural negotiation skill.
+- **Media landscape.** TV-dominant versus digital-first markets, state-controlled versus open media, and platform restrictions in some countries. Regulatory limits cover comparative advertising, advertising to children, alcohol and tobacco, and religiously sensitive content.
+- **Language care.** Use back-translation to catch unintended meaning and avoid literal translation of slogans.
+- **Endorsement.** Global celebrity versus local influencer: local relevance often drives stronger engagement.
+- **Governance.** Run a pre-launch cultural review with local input. Social media compresses the reputational timeline, so a misstep can become global within hours. User-generated content and influencers shift control away from brands and call for governance.
+- **Examples (qualitative).** Coca-Cola's festival-linked campaigns in India and the Middle East; Nike's "Just Do It" with local athlete casting; Dolce & Gabbana's 2018 China campaign as a cultural-review failure.
+- **Recommendation formula.** Standardise the big idea and brand positioning; adapt language, imagery and media mix.
+
+**Student-note corrections.** Your note cites the Pepsi China slogan mistranslation; it is a widely repeated story whose exact wording is disputed, so use it only as "reported" and prefer a documented case such as the Dolce & Gabbana example **[VERIFY]**. Your note calls direct and digital marketing "increasingly dominant"; that varies by market and category, so do not state it as a rule.
+
 ## 5-mark skeleton: "Discuss the pros and cons of global advertising"
 Define global advertising (1); three advantages (2); three problems (2).
 
@@ -119,3 +131,7 @@ Q: In the illustration, what is the saving from a global film plus local adaptat
 A: ₹96 lakh (₹1.8 crore minus ₹84 lakh), about 53%.
 Q: What is the break-even adaptation cost per market in that illustration?
 A: ₹40 lakh per market, where 60 + 3x equals 180.
+Q: What is pattern advertising?
+A: A standard strategic framework or theme with locally executed creative, the usual middle path between standardising and adapting (student notes, textbook).
+Q: Why does social media raise the stakes for global campaigns?
+A: A culturally insensitive campaign can trigger global backlash within hours, so a pre-launch local cultural review is standard practice (student notes).

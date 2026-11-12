@@ -3,13 +3,13 @@ title: "International Marketing Unit 1 - GM-2 Definition of International Market
 type: recall
 status: active
 created: 2026-10-11
-source: "Faculty deck Unit 1 (Prof. Prakash N), slides 7-13 (definition of IM, AMA definition, three principles, customer value V=B/P, differentiation, focus)"
+source: "Faculty deck Unit 1 (Prof. Prakash N), slides 7-13 (definition of IM, AMA definition, three principles, customer value V=B/P, differentiation, focus) + student Obsidian note Principles of Marketing"
 tags: [international-marketing, recall, unit-1, definition, customer-value]
 node: GM-2
 section: "1.2"
-minutes: 35
+minutes: 40
 deps: [GM-1]
-weight: 35
+weight: 40
 exam_focus: true
 state: unstudied
 ---
@@ -51,6 +51,22 @@ The slide shows three words: **customer focus (value), differentiation, focus**.
 - A viable way for **small and medium-sized companies** to achieve a dominant position in the world market.
 - A clear focus on customer needs and wants.
 
+## Student-note detail (student notes)
+**How the three principles fit together.** Focus decides which customers you serve, customer value decides what you offer them, and differentiation decides why they pick you over a similar rival. A firm strong on focus and differentiation but weak on V = B/P still loses share.
+
+**International twists.**
+- Perceived benefits and costs are filtered through local culture, income and reference points, so the same product at the same price can have a different V in two markets.
+- A differentiator must be locally meaningful. "Authentic recipe" may carry weight in one market and none in another.
+- Small and medium firms should lean on focus: one niche, one dominant position, instead of broad differentiation across many segments.
+
+**Pre-entry sanity check for a manager.** Is the target segment narrow enough for our resources? Is V = B/P superior in this market's terms, not home terms? Is the differentiation credible locally?
+
+**Qualitative examples (student notes, no figures):** Xiaomi's early focus on price-conscious young buyers in South-East Asia and India, with high specs per rupee and online-first selling; Four Seasons' focus on the ultra-premium segment, which shows that focus does not mean cheapest. Domino's in Italy is the contrast case of home-market assumptions failing; treat the reasons for its exit as **[VERIFY]**.
+
+**Strengths and limits.** Simple, memorable, a good first filter. It is static: it does not say how value, differentiation and focus change as a market matures or rivals respond, so pair it with diffusion theory (Unit 2) and competitive strategy (Unit 5).
+
+**Student-note corrections.** (1) Your note calls the three principles the "conceptual ancestor" of Porter's diamond and says they echo Porter's generic strategies (cost leadership, differentiation, focus). Neither is right. The slide's three principles are customer value, differentiation and focus. Cost leadership is not one of them, and the diamond is a theory of national advantage (GM-9, Unit 5). Say only that differentiation and focus share names with two of Porter's generic strategies. (2) You file the AMA definition under the evolution note; it belongs here. (3) The AMA wording on the slide ("multinational process of planning and executing the conception, pricing, promotion and distribution...") is older than the AMA's current definition of marketing, which speaks of creating, communicating, delivering and exchanging offerings of value to customers, clients, partners and society **[VERIFY wording and year]**. Quote the slide wording in this class, because it is the class version.
+
 ## Worked example: customer value, V = B / P (illustrative figures)
 Question. A foreign supplier (A) and a local rival (B) sell the same type of industrial pump in a new market. Perceived benefits and costs are on a 100-point scale and prices are in ₹ thousand (all illustrative). Find who creates more value and what A should do.
 1. Net benefit B = perceived benefits minus perceived costs.
@@ -81,6 +97,7 @@ AMA definition (1); faculty scope: targeting, entry mode, mix, strategy (1); cus
 - Customer value: V = B/P, with B = perceived benefits minus perceived costs.
 - Customer value must exceed competitors' value: raise benefits, cut price, or both. V is a relative index, comparable only across firms on the same scale.
 - Differentiation can be in any element; focus suits small and medium firms.
+- Focus picks the customers, value defines the offer, differentiation explains the choice over rivals; each must hold in the local market's terms **(student notes)**.
 
 ## Concept map
 
@@ -130,8 +147,14 @@ A: Offer a superior product at a lower price.
 Q: Why is focus useful to small and medium-sized companies?
 A: Concentrating attention and resources is a viable way to achieve a dominant position in the world market.
 
+Q: How do the three principles fit together?
+A: Focus chooses the customers, customer value defines the offer, differentiation gives the reason to choose you over a rival (student notes).
+
+Q: Why can the same product have a different V in two markets at the same price?
+A: Perceived benefits and costs are filtered through local culture, income and reference points (student notes).
+
 ## Sources
-- Faculty deck Unit 1, slides 7-13. The note on counting price once in V = B/P is **(general)**; all figures in the worked example are illustrative.
+- Faculty deck Unit 1, slides 7-13; student Obsidian note "Principles of Marketing" for the interplay, examples and pre-entry check. The note on counting price once in V = B/P is **(general)**; all figures in the worked example are illustrative.
 - Back to: [[International Marketing Unit 1 - GM-1 Marketing as a Universal Discipline and the Marketing Concept]]
 - Next node: [[International Marketing Unit 1 - GM-3 Global Marketing Knowledge Domains and Importance]]
 - [[International Marketing Unit 1 - Global Marketing MOC (Node Map)]]

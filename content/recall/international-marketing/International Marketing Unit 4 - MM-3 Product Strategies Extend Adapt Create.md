@@ -3,7 +3,7 @@ title: "International Marketing Unit 4 - MM-3 Product Strategies Extend Adapt Cr
 type: recall
 status: active
 created: 2026-10-11
-source: "Faculty deck Unit 4, slides 20-23: Extend, Adapt, Create; the product-communication matrix and strategies 1-5; factors influencing the choice. Strategy 4 text and some examples filled from general knowledge (Keegan), tagged"
+source: "Faculty deck Unit 4, slides 20-23: Extend, Adapt, Create; the product-communication matrix and strategies 1-5; factors influencing the choice. Strategy 4 text and some examples filled from general knowledge (Keegan), tagged + student Obsidian notes (Global Product Planning, Product and Brand Decisions)"
 tags: [international-marketing, recall, unit-4, product-strategy, standardisation, adaptation]
 node: MM-3
 section: "4.3"
@@ -72,6 +72,26 @@ Illustrative reasoning only; the opener supplies no data. Markets: Japan, German
 | 5. Decide sequence | Start with the market where Strategy 3 is enough, since it keeps scale economies |
 Decision line: choose the least adaptive strategy that still fits local buyers, because every extra change costs scale economy and brand consistency. Name the assumption on which this rests.
 
+## Extra detail from your own notes (student notes)
+- **Adaptation drivers** to cite in a case. Tie every adaptation to one named driver, because examiners look for causal justification.
+
+| Driver | Example |
+|---|---|
+| Legal and regulatory | Labelling laws, safety standards, ingredient bans |
+| Cultural and religious | Halal or kosher formulation, taste, taboo avoidance |
+| Economic | Smaller pack sizes and lower-cost variants, such as sachets in India |
+| Climatic and technical | Voltage standards, climate-resistant formulations |
+| Usage conditions | Appliances adapted to an unreliable power supply |
+
+- **Cheapest lever first.** Ask whether the communication can change while the product stays fixed (Strategy 2); that is normally cheaper than changing the product. Invention is the costliest but fits large unserved segments best.
+- **Adaptation intensity varies by category.** McDonald's adapts the menu under a standard brand and system; Apple-type hardware is largely standard worldwide. Few firms use one strategy; the same company runs different strategies for different products and markets.
+- **Product life cycle differs by market.** A product in decline at home may be in introduction or growth abroad, which justifies investment there.
+- **Invention.** The student's "backward invention" example is a simplified, lower-cost version for a lower-income market. Keegan's own term is narrower (re-introducing an earlier product form) **(textbook)**; use "product invention" in the exam.
+- **Brand names.** Check translations for unintended meaning before launch, and decide on research evidence, not stereotypes.
+- **Strategy 4 examples.** The student's note offers Unilever for dual adaptation and Nestle's Maggi flavour variants for adaptation. The slide has no Strategy 4 text, so these are examples only.
+
+**Student-note corrections.** Your note uses Unilever for dual adaptation, but MM-1 (slide) uses Unilever as an international brand (same product, different names by region). Both can be true, yet in one answer pick one role per example so you do not contradict yourself. Your note's "backward invention" is looser than Keegan's meaning (see above).
+
 ## 5-mark skeleton: "Explain the strategic alternatives in global product planning"
 Extension, adaptation, creation defined (1); the grid with five strategies (2); one example each for two or three strategies (1); factors: needs, cost, competition (1).
 
@@ -113,3 +133,7 @@ Q: Name the three factors influencing the strategy choice.
 A: Market needs, cost considerations (adaptation cost against standardisation benefit) and competitive landscape.
 Q: Why do firms usually mix standardisation and adaptation?
 A: Pure standardisation ignores local needs and law, pure adaptation loses scale economies, so a mix optimises resources.
+Q: Name five drivers of product adaptation.
+A: Legal and regulatory, cultural and religious, economic, climatic and technical, and usage conditions (student notes).
+Q: Which lever is usually cheaper, changing the product or the communication?
+A: The communication, so test Strategy 2 before adapting the product (student notes).

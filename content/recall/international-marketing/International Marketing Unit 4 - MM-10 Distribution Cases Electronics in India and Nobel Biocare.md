@@ -3,7 +3,7 @@ title: "International Marketing Unit 4 - MM-10 Distribution Cases Electronics in
 type: recall
 status: active
 created: 2026-10-11
-source: "Faculty deck Unit 4, slides 53-57: consumer electronics brand entering India (four distribution options) and the Nobel Biocare distribution case with discussion questions. Scoring example is built for this note, tagged illustrative"
+source: "Faculty deck Unit 4, slides 53-57: consumer electronics brand entering India (four distribution options) and the Nobel Biocare distribution case with discussion questions. Scoring example is built for this note, tagged illustrative + student Obsidian note Working with Channel Intermediaries and Distribution as Competitive Advantage"
 tags: [international-marketing, recall, unit-4, distribution, case, omnichannel]
 node: MM-10
 section: "4.10"
@@ -60,6 +60,15 @@ Nobel Biocare, headquartered in Zurich, Switzerland, is a global leader in denta
 4. **How does it align with the premium brand image?** A premium promise needs reliable supply, authenticity and expertise, which direct delivery and training deliver. A discount wholesaler channel would dilute it.
 Linking utilities (MM-8): direct-to-clinic gives place utility plus authenticity, hubs give time utility (speed) and place utility, bundling gives form utility, training gives information utility. Excellent exam bridge: **Nobel Biocare delivers all four channel utilities**.
 
+## Extra detail from your own notes (student notes)
+- **Answer structure for channel-selection cases:** reach, control, cost, speed and brand fit; recommend one option; mention the distributor guidelines (MM-8) that cut risk. This is the same grid as the scoring sum above.
+- **Hybrid caution.** Omnichannel is usually right in principle but fails without disciplined coordination, so the real question is which channels to prioritise first. That is why the phased answer above is safer.
+- **Direct models** raise control and data but also capital and complexity. They pay off where service, authenticity or training is part of the value proposition.
+- **Other examples (qualitative):** Apple's mix of its own stores, carriers and e-commerce; Amazon's international fulfilment network as a distribution-led advantage.
+- **Contract points:** data-sharing and performance standards from the start, and an exit route.
+
+**Student-note corrections.** None; the student's two cases repeat the slides.
+
 ## 15-mark case layout using these cases (see MM-14)
 Facts and objective (2); options with pros and cons (4); scoring or criteria (3); recommendation with phasing (3); risks, KPIs and the decision line (3).
 
@@ -104,3 +113,5 @@ Q: How does bundling training and digital workflow raise loyalty?
 A: It creates a one-stop solution so switching means giving up the whole system, raising switching costs.
 Q: In the illustrative scoring, which option wins and with what score?
 A: Omnichannel with 3.80 (against 3.30, 3.10 and 3.05), subject to the stated weights.
+Q: Why can an omnichannel recommendation fail even if it scores highest?
+A: It needs disciplined coordination and supply-chain investment, so prioritise which channels to launch first (student notes).

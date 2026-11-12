@@ -3,7 +3,7 @@ title: "International Marketing Unit 2 - EN-1 Marketing Environment Framework an
 type: recall
 status: active
 created: 2026-10-11
-source: "Faculty deck Unit 2 Global Marketing Environment (Prof. Prakash N), slides on definition, overview of module, factors diagram, world economy overview and new realities; gaps filled from general knowledge"
+source: "Faculty deck Unit 2 Global Marketing Environment (Prof. Prakash N), slides on definition, overview of module, factors diagram, world economy overview and new realities; student Obsidian notes (Phase 2) for the trade-bloc pointer; gaps filled from general knowledge"
 tags: [international-marketing, recall, unit-2]
 node: EN-1
 section: "2.1"
@@ -39,12 +39,14 @@ Exam hook: three nested boxes around the 4Ps. The firm **controls** only the cor
 3. Cultural dynamics in the global market (EN-6)
 4. Political environment (EN-7)
 5. Legal and regulatory environments (EN-8)
+6. Extension nodes from the student notes: trade environment and blocs (EN-10), BOP markets (EN-11), cross-cultural models and demographics (EN-12), country risk (EN-13), bribery regimes (EN-14)
 
 ## The world economy: an overview (class)
 - Early 20th century economic integration was about **10%**; today the slide says **more than 50%** **[VERIFY]** the measure and source are not stated, so quote it as "per the class slide".
 - **Economic integration** = unification of economic policies between countries through partial or full abolition of tariff and non-tariff restrictions on trade.
 - The EU and NAFTA are very integrated (the slide uses NAFTA; the successor agreement is USMCA, 2020 **(general)**).
 - Global competitors have displaced or absorbed local ones.
+- **(student notes)** Integration shows up in practice as trade blocs (EU, ASEAN, Mercosur, USMCA) that give preferential access to a wider regional market. Tariffs, non-tariff barriers, exchange-rate regimes, the balance of payments and the levels of integration are in EN-10.
 
 ## The new realities (class)
 | Reality on the slide | Meaning for a marketer |

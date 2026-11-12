@@ -3,13 +3,13 @@ title: "International Marketing Unit 1 - GM-5 Driving and Restraining Forces"
 type: recall
 status: active
 created: 2026-10-11
-source: "Faculty deck Unit 1 (Prof. Prakash N), slides 16-17 (driving forces, restraining forces); explanations of each force from general knowledge (Keegan and Green)"
+source: "Faculty deck Unit 1 (Prof. Prakash N), slides 16-17 (driving forces, restraining forces); explanations of each force from general knowledge (Keegan and Green) + student Obsidian note Driving and Restraining Forces in Global Markets"
 tags: [international-marketing, recall, unit-1, forces, globalisation]
 node: GM-5
 section: "1.5"
-minutes: 35
+minutes: 40
 deps: [GM-3, GM-4]
-weight: 35
+weight: 40
 exam_focus: true
 state: unstudied
 ---
@@ -40,6 +40,30 @@ Three forces hold firms back.
 | 1 | **Management myopia and organisational culture** | Managers who see only the home market, or assume foreign customers are like home customers, or a culture that resists change |
 | 2 | **National controls and barriers** | Tariffs, quotas, licensing, local-content rules, exchange controls, regulation |
 | 3 | **Opposition to globalisation** | Public, political and activist resistance: job loss, cultural dilution, environmental and equity concerns |
+
+## Student-note detail (student notes)
+**Framework origin.** The student's note presents the lists as a force-field analysis, adapted from Kurt Lewin's change-management tool and applied to global marketing by Keegan and Green. Plot the driving and restraining forces for a given industry, firm or country pair; the net force shows the pace and mode of internationalisation.
+
+**Your seven drivers against the slide's eight.**
+| Student-note driver | Slide driver it matches |
+|---|---|
+| Common customer needs (smartphones, streaming) | Market needs and wants |
+| Trade liberalisation and falling tariffs (WTO, blocs) | Regional economic agreements |
+| Technology (internet, logistics, AI) | Technology, and part of transport and communication |
+| Cost pressures: scale in R&D, production, marketing | Product development costs |
+| Quality: global brands signal consistent quality or status | Quality |
+| World economic growth, the emerging-market middle class | World economic trends |
+| Leverage across markets | Leverage |
+
+**Your restraining forces.** Market differences (needs, channels, media, brand traditions); management myopia and organisational culture; national controls (tariffs, non-tariff barriers, local-content rules); other controls (standards, data localisation, labelling); rising economic nationalism and protectionism after 2016 (Brexit, US-China tensions).
+
+**Using the framework.** Treat it as a living document: a new trade agreement is a driving-force shock, a new data-privacy law is a restraining-force shock, so re-run it. A firm's own strengths (finance, brand equity, digital infrastructure) decide how well it can use the drivers or overcome the restraints. It is descriptive, not predictive: it shows why globalisation varies but not how much to standardise, so pair it with CAGE distance (GM-10).
+
+**Examples (qualitative).** Driving: Netflix used converging demand for streaming and cloud delivery to enter 190-plus countries within about a decade **[VERIFY count]**. Restraining: TikTok met security-driven restrictions in the US and a ban in India despite strong global demand **[VERIFY current status]**.
+
+**Rule of thumb from your note.** Strong drivers with weak restraints favour a standardised global strategy and high-control entry; the reverse favours adapted, low-commitment approaches. Treat this as a heuristic, not a law.
+
+**Student-note corrections.** (1) The slide's restraining list has three items. Your note lacks "opposition to globalisation" as such. Rising nationalism and protectionism is closest, but protectionism is mostly national controls and barriers, while opposition to globalisation is public, political and activist resistance (jobs, culture, environment). Write the slide's three in the exam. "Market differences" is a textbook restraint that is not on the slide, so add it only as an extra. (2) Your seven drivers fold "transportation and communication improvements" into technology and widen "product development costs" into "cost pressures". For the exam list the slide's eight by name. (3) "Other controls" in your list overlaps "national controls and barriers"; merge them in the exam. (4) Lewin's tool is a general change-management method; do not call it the origin of the slide list. Say the forces can be weighed in a force-field style.
 
 ## How to use them in an answer
 - Name the force, state its effect on the firm, tie it to a decision (enter, adapt, delay, partner).
@@ -75,6 +99,7 @@ Driving forces listed with a line each (2); leverage explained (1); three restra
 - Three restraints: management myopia and organisational culture; national controls and barriers; opposition to globalisation.
 - Always give the effect and a response for each force you name.
 - Close with a net decision: driving outweigh restraints, or stage the entry.
+- Re-run the force-field when a trade deal or a new law arrives; the net force moves **(student notes)**.
 
 ## Concept map
 
@@ -126,8 +151,14 @@ A: 2.0 or more: go now; 1.0 to 2.0: staged entry; below 1.0: delay (illustrative
 Q: What should every force in an answer be tied to?
 A: A firm decision such as enter, adapt, delay or partner.
 
+Q: Why is the force-field analysis called descriptive rather than predictive?
+A: It explains why globalisation varies but not how much to standardise; pair it with CAGE distance (student notes).
+
+Q: Give one driving-force shock and one restraining-force shock.
+A: A new trade agreement (driving); a new data-privacy or localisation law (restraining) (student notes).
+
 ## Sources
-- Faculty deck Unit 1, slides 16-17 (lists only; no elaboration on the slides). Explanations and responses are **(general)**; Deccan Auto Components Ltd and all scores are fictional.
+- Faculty deck Unit 1, slides 16-17 (lists only; no elaboration on the slides). Student Obsidian note "Driving and Restraining Forces in Global Markets" for the framework use, mapping, examples and corrections. Explanations and responses are **(general)**; Deccan Auto Components Ltd and all scores are fictional.
 - Back to: [[International Marketing Unit 1 - GM-4 International Organisations]]
 - Next node: [[International Marketing Unit 1 - GM-6 Unit 1 Exam Answers]]
 - [[International Marketing Unit 1 - Global Marketing MOC (Node Map)]]

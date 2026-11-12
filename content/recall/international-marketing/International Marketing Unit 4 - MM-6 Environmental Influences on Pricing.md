@@ -3,7 +3,7 @@ title: "International Marketing Unit 4 - MM-6 Environmental Influences on Pricin
 type: recall
 status: active
 created: 2026-10-11
-source: "Faculty deck Unit 4, slides 38-43: currency fluctuations table (slide 39, read from the image), inflation, government controls, competitive behaviour, sourcing. Currency sum is illustrative and recomputed"
+source: "Faculty deck Unit 4, slides 38-43: currency fluctuations table (slide 39, read from the image), inflation, government controls, competitive behaviour, sourcing. Currency sum is illustrative and recomputed + student Obsidian note Environmental Influences on Global Pricing Decisions"
 tags: [international-marketing, recall, unit-4, pricing, currency, inflation, sourcing]
 node: MM-6
 section: "4.6"
@@ -77,6 +77,18 @@ Situation (illustrative): an Indian garment exporter faces a stronger rupee, ris
 | 5. Government check | Any local-content rule or price control that blocks offshore sourcing? |
 Decision line: the aim is to protect **operating margin**, not to match price blindly. Make sourcing the main lever, currency the second.
 
+## Extra detail from your own notes (student notes)
+- **Pass-through or absorb.** Decide beforehand how much of a cost or currency change to pass on and when to absorb it to protect share. Passing on everything protects margin but can cost volume; absorbing does the reverse. The right call depends on demand elasticity and what competitors do.
+- **Hedging** reduces currency risk but costs money and cannot fix a structural misalignment. Other tools: price in the buyer's currency or a stable one, periodic repricing, and currency clauses in contracts.
+- **Inflation tools.** Frequent price changes and indexation clauses protect operating margins in high-inflation markets. Argentina and Turkey are the student's examples of frequent repricing.
+- **Government.** Beyond the slide list, subsidies to domestic producers can undercut a foreign entrant.
+- **Currency collapse example.** The student cites Sri Lanka's 2022 crisis, where a currency collapse and import restrictions forced multinationals to reprice or pause **[VERIFY]** details before quoting.
+- **Sourcing.** Offshore sourcing, contract manufacturing and local assembly all change the cost base. Electronics firms shifting component sourcing to Vietnam and India in response to tariffs is the student's qualitative example.
+- **Pricing dashboard.** Track per market: currency trend, inflation, regulatory change, competitor price moves and landed cost.
+- **Exam habit.** List the five influences and attach one action to each; in cases translate indicators into pricing implications.
+
+**Student-note corrections.** Your note says firms respond by "pricing in the buyer's currency or a stable one" as if it were one rule. The class rule depends on direction: weak home currency, bill in the customer's currency; strong home currency, bill in your own. Your note also says a strong home currency makes exports expensive and a weak one raises imported input cost; both are right, but state the slide table in the exam.
+
 ## 5-mark skeleton: "Explain how currency fluctuations affect global pricing"
 Weak currency actions: stress price benefits, marginal-cost pricing, bill in customer's currency (2); strong currency actions: non-price competition, cost cuts, offshore sourcing, trim margins (2); one-line logic (1).
 
@@ -121,3 +133,5 @@ Q: Which government policies affect pricing on the slide?
 A: Dumping legislation, resale price maintenance legislation, price ceilings and general reviews of price levels.
 Q: Why use offshore sourcing as a pricing tool?
 A: Moving some component sourcing offshore lowers costs so finished-product prices stay competitive, at the cost of local-content appeal.
+Q: What two choices does a firm face when a cost or currency change hits its price?
+A: Pass the change on (protects margin, risks volume) or absorb it (protects share, hurts margin); decide using elasticity and competitor moves (student notes).

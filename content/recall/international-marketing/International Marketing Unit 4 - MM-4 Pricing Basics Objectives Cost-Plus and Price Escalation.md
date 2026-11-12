@@ -3,13 +3,13 @@ title: "International Marketing Unit 4 - MM-4 Pricing Basics Objectives Cost-Plu
 type: recall
 status: active
 created: 2026-10-11
-source: "Faculty deck Unit 4, slides 24-34: pricing concepts, factors, objectives and strategies, skimming, penetration, companion products, eight questions, cost-plus (slide titled Target Costing). Escalation sum is built for this note (the slides carry no pricing numbers), tagged illustrative"
+source: "Faculty deck Unit 4, slides 24-34: pricing concepts, factors, objectives and strategies, skimming, penetration, companion products, eight questions, cost-plus (slide titled Target Costing). Escalation sum is built for this note (the slides carry no pricing numbers), tagged illustrative + student Obsidian notes Price folder (Objectives, Cost-Based and Eight Questions)"
 tags: [international-marketing, recall, unit-4, pricing, skimming, penetration, cost-plus, price-escalation]
 node: MM-4
 section: "4.4"
-minutes: 45
+minutes: 48
 deps: []
-weight: 45
+weight: 48
 exam_focus: true
 state: unstudied
 ---
@@ -104,6 +104,38 @@ Unit total cost ₹8,000; desired profit 20% on cost.
 2. Flexible: check against the eight questions. If the market price band is lower, accept a thinner margin (marginal-cost pricing for a new market) or reposition as a premium brand (skimming) if quality supports it.
 Decision line: the formula gives the floor; the market sets the ceiling.
 
+## Extra detail from your own notes (student notes)
+The slide objectives, skimming, penetration, companion and eight-question content above is confirmed by the student's notes. These additions are the useful extras.
+- **Financial vs non-financial objectives.** ROI and margin are financial; share, speed, preventing imitation and brand positioning are non-financial. The strategy follows the objective.
+- **Fit table (skimming, penetration, companion)**
+
+| Condition | Better fit |
+|---|---|
+| Unique product, early life cycle, high-income segment | Skimming |
+| Price-sensitive market, imitation threat, scale economies | Penetration |
+| Installed base creates repeat sales | Companion-product pricing |
+
+- **Risks to add for 10 marks.** Skimming invites competitors, limits volume and, with large price gaps between countries, feeds gray markets (MM-7). Penetration gives thin margins, makes later price rises hard and can attract a dumping complaint. Companion pricing can draw backlash over lock-in.
+- **Mixed strategies.** A firm can skim in high-income markets and penetrate price-sensitive ones at the same time, but must then manage the arbitrage that creates.
+- **The eight questions grouped.** Questions 1 and 2 are value and competition; 3 is the objective; 4 and 5 are discount and segment pricing; 6 is cost change and elasticity; 7 and 8 are regulation (host-government view and dumping law). Writing the answers down per market gives the pricing rationale needed for audits and for transfer-pricing or anti-dumping defence.
+- **Managerial rule.** Start from the cost floor (a landed-cost sheet with freight, insurance, tariffs, taxes, documentation, distributor margins and currency effects), then adjust up or down with market and value evidence.
+- **Critical point.** Cost-plus ignores demand: it can underprice where buyers would pay more and overprice where rivals are cheaper. Applied rigidly it produces price escalation.
+- **Case use.** Be ready to apply the eight questions to a three-market case (the SolarBright pattern: Brazil, Germany, Kenya, MM-5).
+
+### Worked example 3: companion-product pricing, the razor-and-blade logic (illustrative)
+A console costs ₹40,000 to make and is sold at ₹35,000 to build an installed base. Each game earns a margin of ₹2,000. The console loss is 40,000 minus 35,000 = ₹5,000 per customer.
+| Games bought per console | Game margin (₹) | Net per customer (₹) |
+|---|---|---|
+| 1 | 2,000 | minus 3,000 |
+| 2 | 4,000 | minus 1,000 |
+| 3 | 6,000 | 1,000 |
+| 4 | 8,000 | 3,000 |
+| 5 | 10,000 | 5,000 |
+Break-even = 5,000 ÷ 2,000 = 2.5 games, so **3 games** per console.
+Decision line: price the console below cost only if the average customer will buy at least 3 games and rivals cannot offer compatible games cheaply. Below that, the console discount is a loss, not an investment.
+
+**Student-note corrections.** Your note copies the slide's allowance wording "trade-off" for question 4; the textbook term is **trade-in** allowance (as in the list above). Your note keeps the formula (selling price = total cost + profit) under cost-based pricing and does not repeat the slide heading "Target Costing"; keep it that way, because the slide content is cost-plus and true target costing works back from the price (see Cost-plus above). Your note says skimming is typical "at the introduction stage"; the slide agrees, but the Walkman (penetration) and camcorder (skimming) pairing is the class labelling, so quote those labels in the exam even though real launches mix both.
+
 ## 5-mark skeleton: "Explain skimming and penetration pricing with examples"
 Definitions (2); stage and objective for each (2); slide examples Sony camcorder and 1979 Walkman (1).
 
@@ -150,3 +182,7 @@ Q: In the illustrative sum, what is the escalation ratio and why?
 A: 2.58 times (₹10,000 to ₹25,754) from freight, insurance, 10% duty, three mark-ups and 18% tax.
 Q: What ex-works price matches a ₹20,000 shelf price in the same chain?
 A: About ₹7,352, a 26.5% cut from ₹10,000.
+Q: Which pricing strategy fits a unique product in an early life-cycle stage aimed at a high-income segment?
+A: Skimming; penetration fits price-sensitive markets with imitation threat, and companion pricing fits products with an installed base (student notes).
+Q: In the companion sum (console loss ₹5,000, game margin ₹2,000), how many games break even?
+A: 2.5, so 3 games per console (illustrative).

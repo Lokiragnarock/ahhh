@@ -3,20 +3,20 @@ title: "International Marketing Unit 1 - GM-6 Unit 1 Exam Answers"
 type: recall
 status: active
 created: 2026-10-11
-source: "Faculty deck Unit 1 (Prof. Prakash N) as the answer base + plan assessment pattern (assumed Christ BBA ESE shape) + general knowledge for the international organisations"
+source: "Faculty deck Unit 1 (Prof. Prakash N) as the answer base + plan assessment pattern (assumed Christ BBA ESE shape) + general knowledge for IDA and ICSID + student Obsidian notes (GM-1 to GM-5 enrichments and new nodes GM-7 to GM-10)"
 tags: [international-marketing, recall, unit-1, exam]
 node: GM-6
 section: "1.6"
-minutes: 30
+minutes: 35
 deps: [GM-1, GM-2, GM-3, GM-4, GM-5]
-weight: 30
+weight: 35
 exam_focus: true
 state: unstudied
 ---
 
 # GM-6: Unit 1 Exam Answers
 
-Covers: likely 5-mark and 10-mark questions with answer skeletons, and the 15-mark case layout with a worked case. **(class)** content from the faculty deck, with **(general)** for GM-4, GM-5 explanations and the WTO and IMF lines.
+Covers: likely 5-mark and 10-mark questions with answer skeletons, and the 15-mark case layout with a worked case. **(class)** content from the faculty deck, with **(general)** for GM-5 explanations and the IDA and ICSID lines, and **(student notes)** where an answer draws on the student's notes. The skeletons also point to GM-7 (continuum and EPRG), GM-8 (scope and objectives), GM-9 (globalisation) and GM-10 (challenges), which sit after this node but are part of the Unit 1 syllabus.
 
 ## The paper (assumed)
 No course plan is on file, so assume the standard Christ BBA ESE **[VERIFY with your course plan]**: 50 marks, 2 hours. **Section A:** 3 of 5 × 5. **Section B:** 2 of 3 × 10. **Section C:** one compulsory 15-mark case. Budget about 7 minutes per 5-mark answer, 15 per 10-mark, 30 for the case. Unit 1 is theory, so it feeds Sections A and B and the opening paragraph of the case.
@@ -33,7 +33,12 @@ No course plan is on file, so assume the standard Christ BBA ESE **[VERIFY with 
 | Three domains of knowledge | Name three (1); one line each (3); global localization link (1) |
 | Driving forces | Eight forces with a line each (4); leverage detail (1) |
 | Restraining forces | Three forces (3); one response each (2) |
-| Short note: WTO / IMF / IBRD and IDA / IFC / ICSID / UNCTAD / UNIDO | Full name, founding, main function, relevance to marketers (general) |
+| Short note: WTO / IMF / IBRD and IDA / IFC / ICSID / UNCTAD / UNIDO | Full name, main function, relevance to marketers; founding only if sure [VERIFY] (GM-4) |
+| Distinguish domestic, export, international, multinational and global marketing | One line per stage (3); degree of commitment (1); EPRG as a separate mindset (1) (GM-7) |
+| Short note: EPRG | Four orientations with the behaviour of each (4); link to management myopia (1) (GM-7) |
+| Scope and objectives of international marketing | Four class decision areas (2); six objectives (3) (GM-8) |
+| Impact of globalisation on international marketing | Definition and drivers (2); opportunities (1); constraints and regionalisation (1); semi-globalised conclusion (1) (GM-9) |
+| Challenges in international marketing | Seven categories with an example each (4); CAGE or SRC as the organising idea (1) (GM-10) |
 
 ## 10-mark answers (about 300-350 words)
 **Layout:** introduction (1-2), body in headed points or a table (6), interpretation or conclusion (1-2).
@@ -44,14 +49,17 @@ No course plan is on file, so assume the standard Christ BBA ESE **[VERIFY with 
 | Discuss the driving and restraining forces affecting global marketing | Table of eight driving forces (3); three restraints (2); responses (2); net judgement (2); intro (1) |
 | Explain the role of international organisations in global trade | Eight organisations grouped by money, rules, projects, finance, disputes, development (6); link to marketing decisions (2); conclusion (2) |
 | Trace the marketing concept from the 1950s to today and explain its relevance to global marketing | Timeline table (4); today's two tasks and co-creation (2); relevance: external environment and stakeholders matter when crossing borders (3); conclusion (1) |
+| Discuss the challenges a firm faces in international markets and how to manage them | Seven categories in a table (4); CAGE with a worked ranking (3); SRC (1); responses (2) (GM-10) |
+| Explain the objectives and scope of international marketing and place a firm on the domestic-to-global continuum | Objectives (3); scope (2); continuum table (3); EPRG (2) (GM-7, GM-8) |
+| Discuss globalisation and its effect on global marketing | Definition and drivers (2); trade theory in brief (2); waves and slowdown (2); link to driving and restraining forces (2); conclusion (2) (GM-9, GM-5) |
 
 ## 15-mark case layout (Section C)
 The case will describe a firm and ask for a go-global assessment and recommendations, probably also drawing on Units 2 to 5. Unit 1 supplies the **frame**: why go global, what forces apply, what value we offer. Spend about 30 minutes.
 | Block | Marks | What to write |
 |---|---|---|
 | 1. Context and definition | 2 | Two lines on the firm; international marketing defined (AMA line, four decision areas) |
-| 2. Why go global | 3 | Home-market ceiling, market potential outside, growth; cite the 75%, 94%, 90% pattern as general evidence |
-| 3. Forces | 3 | Table of driving and restraining forces from the case, with a net judgement |
+| 2. Why go global | 3 | Home-market ceiling, market potential outside, growth; name the objective (growth, scale, diversification; GM-8); cite the 75%, 94%, 90% pattern as general evidence |
+| 3. Forces | 3 | Table of driving and restraining forces from the case, with a net judgement; add a CAGE view of the host country if the case gives distance clues (GM-10) and the firm's EPRG orientation if the case shows a mindset (GM-7) |
 | 4. Customer value and differentiation | 3 | V = B/P versus the main rival; chosen strategy (benefits, price or both); focus on a segment if the firm is small |
 | 5. Three knowledge domains and global localization | 2 | What the firm must learn: culture, country, cross-border transactions; what to adapt |
 | 6. International organisations | 1 | Name the body that matters (WTO rules, IMF currency risk, ICSID investor protection, IFC finance) |
@@ -70,7 +78,7 @@ The case will describe a firm and ask for a go-global assessment and recommendat
 | Driving | Distributor offer; transport and communication links to the Gulf | Easy first step |
 | Driving | Home growth slowing; need to spread fixed cost | Pushes volume abroad |
 | Restraining | Label and halal rules (national controls and barriers) | Compliance cost and delay |
-| Restraining | Founder's belief that markets are alike (management myopia) | Risk of copying the home offer |
+| Restraining | Founder's belief that markets are alike (management myopia; an ethnocentric view and a self-reference-criterion risk) | Risk of copying the home offer |
 Net: the drivers are stronger, but the two restraints must be managed.
 4. **Customer value and differentiation.**
 
@@ -88,6 +96,8 @@ Sahyadri leads by 2.000 - 1.833 = 0.167 at equal price. It need not cut price; i
 - "Customer value is relative: the firm wins only if V = B/P exceeds the rival's."
 - "Driving forces outweigh the restraints, so the firm should go global, but it must manage national barriers."
 - "The smaller the home market's share of world potential, the stronger the pull to go global."
+- "EPRG records how head office thinks; the continuum records what the firm does, so a wide footprint with an ethnocentric head office is the risky mix."
+- "The world is semi-globalised and regionalising, so global localisation beats pure standardisation."
 
 ## Common slips to avoid
 - Writing the AMA definition without "multinational process" or without "individual and organisational objectives".
@@ -95,6 +105,8 @@ Sahyadri leads by 2.000 - 1.833 = 0.167 at equal price. It need not cut price; i
 - Forgetting leverage (experience, scale, resources) as the eighth driving force.
 - Mixing IBRD and IDA, or IFC and ICSID; use the memory anchors in GM-4.
 - Quoting founding dates of organisations with confidence; they are **[VERIFY]**.
+- Calling EPRG the last stage of the continuum, or using "marketing myopia" for the self-reference criterion (GM-7, GM-10).
+- Citing the old World Bank Doing Business ranking as current (GM-4).
 
 ## What to remember
 - Section C is 15 marks: use the seven blocks and end with a decision line.
@@ -102,6 +114,7 @@ Sahyadri leads by 2.000 - 1.833 = 0.167 at equal price. It need not cut price; i
 - Tables score: forces, customer value, organisation matching.
 - Always tie a force or principle to a firm decision.
 - Give an international organisation and a localization point in long answers.
+- Use CAGE or a PESTLE-plus-competitive list when a case asks for challenges (GM-10).
 
 ## Concept map
 
@@ -116,6 +129,12 @@ graph TD
     C --> C4["Customer value V = B/P"]
     C --> C5["Localization and organisations"]
     C --> C6["Recommendation and decision line"]
+    A --> N1["GM-7 continuum, EPRG"]
+    A --> N2["GM-8 scope, objectives"]
+    B --> N3["GM-9 globalisation"]
+    B --> N4["GM-10 challenges, CAGE"]
+    N4 --> C3
+    N2 --> C2
 ```
 
 ## Flashcards
@@ -143,7 +162,14 @@ A: 2.000 and 1.833; the first leads by 0.167.
 Q: Which slips should you avoid with the organisations?
 A: Mixing IBRD with IDA or IFC with ICSID, and stating founding dates with unverified confidence.
 
+Q: Which new nodes feed a Unit 1 case answer, and where?
+A: GM-8 objectives in block 2 (why go global); GM-10 CAGE and GM-7 EPRG in block 3 (forces); GM-9 for globalisation momentum in long answers.
+
+Q: Is EPRG a stage after global marketing on the continuum?
+A: No. EPRG is the head-office mindset; the continuum is what the firm does (GM-7).
+
 ## Sources
-- Faculty deck Unit 1; plan assessment pattern (assumed). Sahyadri Spices Ltd and all its numbers are fictional and illustrative.
+- Faculty deck Unit 1; student Obsidian notes (see GM-1 to GM-5, GM-7 to GM-10); plan assessment pattern (assumed). Sahyadri Spices Ltd and all its numbers are fictional and illustrative.
 - Back to: [[International Marketing Unit 1 - GM-5 Driving and Restraining Forces]]
+- Added nodes: [[International Marketing Unit 1 - GM-7 Marketing Continuum and EPRG Orientation]], [[International Marketing Unit 1 - GM-8 Scope Objectives and Importance of International Marketing]], [[International Marketing Unit 1 - GM-9 Globalisation and Trade Theory]], [[International Marketing Unit 1 - GM-10 Challenges in International Marketing]]
 - [[International Marketing Unit 1 - Global Marketing MOC (Node Map)]]

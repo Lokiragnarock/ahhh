@@ -3,13 +3,13 @@ title: "International Marketing Unit 1 - GM-1 Marketing as a Universal Disciplin
 type: recall
 status: active
 created: 2026-10-11
-source: "Faculty deck Unit 1 (Prof. Prakash N), slides 3-6 (marketing as a universal discipline, marketing concept 1-3)"
+source: "Faculty deck Unit 1 (Prof. Prakash N), slides 3-6 (marketing as a universal discipline, marketing concept 1-3) + student Obsidian note Evolution of the Marketing Concept"
 tags: [international-marketing, recall, unit-1, marketing-concept]
 node: GM-1
 section: "1.1"
-minutes: 25
+minutes: 30
 deps: []
-weight: 25
+weight: 30
 exam_focus: true
 state: unstudied
 ---
@@ -30,7 +30,7 @@ The slides give two ways to read the word marketing.
 The concept "has changed dramatically". Learn it as a timeline.
 | Period | Focus (slide) | Detail |
 |---|---|---|
-| 1950s | Products | Make a good product and it sells **(general)** |
+| 1950s | Products | Demand outran supply after the war (a seller's market), so firms built the product and customers came **(student notes)** |
 | 1960s | Customer orientation | Marketing mix developed, the 4Ps; the four Ps are product, price, place, promotion **(general)** |
 | 1990s | Customer in the broader external environment; stakeholder value | Competition, government policy and regulation; value for employees, customers, shareholders, society |
 | Today | Two key tasks; strategic partnerships; co-creation | See below |
@@ -45,6 +45,16 @@ The concept "has changed dramatically". Learn it as a timeline.
 
 ## Why the 1990s shift matters internationally
 The 1990s version adds competition, government policy and regulation. These are exactly the things that change when a firm crosses a border, so international marketing needs the broader-environment version of the concept, not the 1950s product version.
+
+## Student-note detail (student notes)
+- **Why the shift happened.** Each move has a cause: competition and a buyer's market (1950s to 1960s), then pressure from regulators, rivals and stakeholders (1960s to 1990s), then technology and partnerships (today). In an exam, naming the decade without the reason scores poorly.
+- **Stakeholder value as a forerunner of CSR and ESG.** The 1990s stakeholder idea is the early form of today's CSR and sustainability thinking (Unit 5).
+- **Profit as a measure, not an end.** The reframing underpins purpose-driven and sustainability-linked strategy. In practice shareholder pressure for quarterly results often pulls firms back to short-term selling, so the stance is contested.
+- **Co-creation examples.** LEGO Ideas (fans submit and vote on set designs) and Nike By You (customers co-design products) **[VERIFY current names of the programmes]**.
+- **Locus of focus, for a one-line answer:** product, then customer, then customer in the environment with stakeholders, then partnerships and co-creation.
+- **Manager's audit.** The era a firm lives in is diagnostic. A firm with a 1950s product-out mindset will misjudge foreign markets, and mission statements often claim customer focus while incentives and product development stay in an earlier era. The eras overlap: one firm can be product-led in manufacturing and co-creating in its digital team.
+
+**Student-note corrections.** None needed on facts; the four eras match the slides. One placement point: your note files the AMA definition of international marketing here. Write it under GM-2 in the exam, where the slides put it.
 
 ## Worked example: classify the stage (illustrative)
 Task: place each statement in the correct era of the marketing concept.
@@ -65,6 +75,7 @@ Two definitions of marketing (1); 1950s product and 1960s customer plus 4Ps (1);
 - 1950s products; 1960s customer and 4Ps; 1990s environment and stakeholders; today value creation and co-creation.
 - Profit is a measure of success, not an end in itself.
 - Stakeholders on the slide: employees, customers, shareholders, society.
+- Give the reason for each shift (competition, regulation and stakeholders, technology and partnerships), not only the decade **(student notes)**.
 
 ## Concept map
 
@@ -108,7 +119,13 @@ A: As a measure of success, not an end in itself.
 Q: What is customer co-creation?
 A: The customer takes part in shaping the offer, a feature of today's marketing concept (the plain-words gloss is general).
 
+Q: Why is naming only the decade a weak answer on the marketing concept?
+A: The mark is for the reason for each shift: competition, regulation and stakeholder pressure, then technology and partnerships (student notes).
+
+Q: Give two co-creation examples from the student notes.
+A: LEGO Ideas and Nike By You.
+
 ## Sources
-- Faculty deck Unit 1, slides 3-6. The textbook stage labels, the 1950s gloss, the four Ps spelled out and the co-creation gloss are **(general)**.
+- Faculty deck Unit 1, slides 3-6; student Obsidian note "Evolution of the Marketing Concept" for the reasons, examples and manager's audit. The textbook stage labels, the four Ps spelled out and the co-creation gloss are **(general)**.
 - Next node: [[International Marketing Unit 1 - GM-2 Definition of International Marketing and the Three Principles]]
 - [[International Marketing Unit 1 - Global Marketing MOC (Node Map)]]

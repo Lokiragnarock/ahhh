@@ -3,7 +3,7 @@ title: "International Marketing Unit 4 - MM-5 Export Tasks Incoterms and the Sol
 type: recall
 status: active
 created: 2026-10-11
-source: "Faculty deck Unit 4, slides 31 and 35-37: SolarBright case, export activities, terms of sale, Incoterms (ex-works, DDP, FAS, FOB, CIF, CFR). Slide errors on CIF and CFR corrected with general knowledge of Incoterms, tagged. Quote ladder is illustrative"
+source: "Faculty deck Unit 4, slides 31 and 35-37: SolarBright case, export activities, terms of sale, Incoterms (ex-works, DDP, FAS, FOB, CIF, CFR). Slide errors on CIF and CFR corrected with general knowledge of Incoterms, tagged. Quote ladder is illustrative + student Obsidian note Global Pricing Strategies and INCOTERMS"
 tags: [international-marketing, recall, unit-4, pricing, incoterms, terms-of-sale]
 node: MM-5
 section: "4.5"
@@ -72,6 +72,22 @@ No figures are given. The answer is a reasoned plan; market facts are **(general
 | 6. Currency | Quote in a stable currency where possible (see MM-6) |
 Decision line: **do not choose one of the three**. Set price positioning per market (affordability in Kenya and Brazil, quality-led in Germany), and let the Incoterm follow the seller's ability to manage freight, insurance and import tax in each market. State that the call is judgemental.
 
+## Extra detail from your own notes (student notes)
+- **The 11 Incoterms 2020 terms by mode.** The student's note says the terms are "grouped by mode" but lists only four. The full grouping **(textbook)** is:
+
+| Mode | Terms |
+|---|---|
+| Any mode of transport | EXW, FCA, CPT, CIP, DAP, DPU, DDP |
+| Sea and inland waterway only | FAS, FOB, CFR, CIF |
+
+Count: 7 + 4 = 11. DPU replaced DAT in the 2020 edition. Under CIP the minimum insurance is the wider Institute Cargo Clauses (A); under CIF it is clause (C). **[VERIFY]** that Incoterms 2020 is still the current ICC edition.
+- **Incoterms are not payment terms.** They fix where delivery, cost and risk pass. Payment timing and method (for example a letter of credit) are negotiated separately.
+- **Pricing link.** The chosen term decides which costs the exporter builds into the quote. An EXW quote must make clear that the buyer carries nearly everything from the factory gate. A DDP quote must have tariffs, insurance and inland freight fully priced in; missing one erodes margin or starts a dispute.
+- **Exam habit.** In any pricing case with a cross-border shipment, name the Incoterm and say who bears which cost and risk before you give the final price.
+- **Illustration used in the student's note:** Indian textile exports quoted on FOB, CIF and EXW show the same shipment with different cost, risk and insurance duties. Use the quote ladder above for the numbers.
+
+**Student-note corrections.** Your note omits FAS and CFR, so the two slide traps do not appear there; keep the corrections above for the exam. Your CIF line (seller pays cost, insurance and freight to the destination port, risk passes on loading at the origin port, sea only) is correct under current rules, but the class answer is the slide's "ship's rail" wording, followed by one line on the on-board rule. Your DDP line is right; add that the seller clears the goods for import and the buyer unloads (textbook).
+
 ## 5-mark skeleton: "Explain any four Incoterms"
 One line each on EXW, FOB, CIF, DDP (4); one sentence that terms decide who does the nine export tasks (1).
 
@@ -115,3 +131,7 @@ Q: In the quote ladder, why does the buyer's total not change across terms?
 A: The same freight, insurance and duty are paid either by the seller (priced into the quote) or by the buyer; only responsibility and risk move.
 Q: What is the SolarBright answer in one line?
 A: Price by market (affordability in Kenya and Brazil, quality-led in Germany) and choose the Incoterm by who can manage freight, insurance and import tax best.
+Q: Which Incoterms 2020 terms are for sea and inland waterway only?
+A: FAS, FOB, CFR and CIF; the other seven (EXW, FCA, CPT, CIP, DAP, DPU, DDP) suit any mode (textbook, student notes).
+Q: Are Incoterms payment terms?
+A: No. They allocate delivery, cost and risk; payment method and timing are agreed separately (student notes).

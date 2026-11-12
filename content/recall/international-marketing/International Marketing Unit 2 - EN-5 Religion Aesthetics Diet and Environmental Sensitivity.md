@@ -3,7 +3,7 @@ title: "International Marketing Unit 2 - EN-5 Religion Aesthetics Diet and Envir
 type: recall
 status: active
 created: 2026-10-11
-source: "Faculty deck Unit 2, slides on religion, aesthetics, aesthetics and colour, dietary preferences, marketing's impact on culture, marketing implications, environmental sensitivity; Kellogg's in India slide is a title only (gap); language from general knowledge"
+source: "Faculty deck Unit 2, slides on religion, aesthetics, aesthetics and colour, dietary preferences, marketing's impact on culture, marketing implications, environmental sensitivity; Kellogg's in India slide is a title only (gap); language from general knowledge; student Obsidian notes (Phase 2) for language, festival adaptation and the Pepsi caution"
 tags: [international-marketing, recall, unit-2]
 node: EN-5
 section: "2.5"
@@ -42,6 +42,8 @@ Rule: test colour, name and packaging in each market before standardising.
 
 ## Language and communication (general, a gap on the slides)
 The slide text lists "language and communication" as a cultural difference but gives no slide on it. Add: literal translation errors in names and slogans, multiple languages within one country, and non-verbal communication (gestures, silence, eye contact). Keep to qualitative points.
+- **(student notes)** Translation errors in slogans and brand names are the classic failure. The well-known story that Pepsi's "Come alive" slogan was rendered in Chinese as bringing ancestors back is partly apocryphal, so use it only as an "often-cited, unverified" illustration, never as fact **[VERIFY]**.
+- **(student notes)** Festival tie-ins (Ramadan, Diwali campaigns by global beverage brands) show careful high-context adaptation; Dolce & Gabbana's 2018 China advertising backlash shows how one insensitive execution can escalate through social media **[VERIFY]** details before quoting. Qualitative use only.
 
 ## Marketing's impact on culture (class)
 - **Universal aspects** of culture are opportunities to **standardise** parts of a marketing programme.

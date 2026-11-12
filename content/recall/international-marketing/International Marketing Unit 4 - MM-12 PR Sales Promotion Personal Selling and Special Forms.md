@@ -3,7 +3,7 @@ title: "International Marketing Unit 4 - MM-12 PR Sales Promotion Personal Selli
 type: recall
 status: active
 created: 2026-10-11
-source: "Faculty deck Unit 4, slides 80-83: public relations and publicity, sales promotion and localisation factors, personal selling process, direct marketing, event sponsorship, internet communications. Examples tagged general where added"
+source: "Faculty deck Unit 4, slides 80-83: public relations and publicity, sales promotion and localisation factors, personal selling process, direct marketing, event sponsorship, internet communications. Examples tagged general where added + student Obsidian note Public Relations, Sales Promotion, Personal Selling and Special Forms"
 tags: [international-marketing, recall, unit-4, communication, promotion, personal-selling, pr]
 node: MM-12
 section: "4.12"
@@ -67,6 +67,16 @@ Case: a mid-range Indian packaged-snacks brand enters a low-income, fragmented-r
 | 6. Review | Trial rate, distributor orders, repeat buying |
 Decision line: in a low-income, small-store market, **push (trade and personal selling) plus sampling beats price coupons and mass media**, because the five localisation factors point away from the tools used at home. State the assumptions.
 
+## Extra detail from your own notes (student notes)
+- **PR in international markets.** It must cope with political sensitivities, differing press freedom and fast-spreading crises. Trust is often built through PR where relationships or credibility drive purchase.
+- **Sales promotion.** Low-income markets limit the toolkit, local perception of a tool varies, and lotteries and free gifts are often banned. Check legal limits before localising any promotion mechanic. Promotions and sampling dominate fragmented retail markets.
+- **Personal selling.** Cross-cultural negotiation style matters: formal or direct, relationship-first or deal-first. It dominates high-value B2B sales and relationship cultures. It is expensive but effective where trust counts more than price.
+- **Special forms.** Direct marketing, event sponsorship and product placement build visibility but are hard to measure and can be culturally mismatched. Internet communications now include social media, search, email and influencer work (MM-13).
+- **Build the mix market by market:** PR and sponsorship build credibility for a new entrant; promotions drive trial; selling closes deals.
+- **Examples (qualitative):** Coca-Cola and Pepsi sponsoring cricket and football events; Samsung and Apple launch events; Amway-type direct selling in emerging markets; Nestle sampling in rural India.
+
+**Student-note corrections.** None; your six steps and five localisation factors match the slides.
+
 ## 5-mark skeleton: "Explain sales promotion and the factors in localising it"
 Definition (limited duration, tangible value) (1); price vs non-price, consumer vs trade (1); five factors (3).
 
@@ -111,3 +121,5 @@ Q: List the six steps of the personal selling process.
 A: Approach, presentation, demonstration, negotiation, closing, servicing the sale.
 Q: Name the special forms of marketing communication on the slide.
 A: Direct marketing (direct mail, catalogues, infomercials, teleshopping), event sponsorship (concerts, sports, movie product placement) and internet communications.
+Q: Why are event sponsorship and product placement risky despite global visibility?
+A: They are hard to measure and can be culturally mismatched (student notes).

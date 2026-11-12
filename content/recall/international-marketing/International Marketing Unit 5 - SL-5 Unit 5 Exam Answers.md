@@ -3,26 +3,26 @@ title: "International Marketing Unit 5 - SL-5 Unit 5 Exam Answers"
 type: recall
 status: active
 created: 2026-10-11
-source: "Built from SL-1 to SL-4 (faculty deck Unit 5 'Strategy and the Leadership in the 21st Century'); exam shape assumed from the standard Christ BBA ESE because no course plan is on file; the case is a hypothetical firm, illustrative only."
+source: "Built from SL-1 to SL-4 (faculty deck Unit 5 'Strategy and the Leadership in the 21st Century') and SL-6 to SL-10 (student Obsidian notes under the syllabus title 'Contemporary Issues in International Marketing'); exam shape assumed from the standard Christ BBA ESE because no course plan is on file; the case is a hypothetical firm, illustrative only."
 tags: [international-marketing, recall, unit-5, exam-answers, case-answer]
 node: SL-5
 section: "5.5"
-minutes: 35
+minutes: 42
 deps: [SL-1, SL-2, SL-3, SL-4]
-weight: 35
+weight: 42
 exam_focus: true
 state: unstudied
 ---
 
 # SL-5 - Unit 5 Exam Answers
 
-Covers: command words, 5-mark skeletons, 10-mark layouts, a reusable 15-mark case template and a full worked case that uses the whole unit. **(class)**
+Covers: command words, 5-mark skeletons, 10-mark layouts, a reusable 15-mark case template and a full worked case that uses the whole unit, now including skeletons for the contemporary-issues nodes SL-6 to SL-10. **(class)** for SL-1 to SL-4, **(student notes)** and **(general)** for SL-6 to SL-10. Study SL-6 to SL-10 first, then use this node as the revision sheet.
 
 ## The exam and how Unit 5 appears
 
 Assumed ESE: 50 marks, 2 hours. Section A: 3 of 5 x 5 marks. Section B: 2 of 3 x 10 marks. Section C: one compulsory 15-mark case. No course plan is on file, so confirm the pattern with your faculty. Budget: about 7 minutes per 5-marker, 14 per 10-marker, 30 for the case. **(plan, assumed)**
 
-Unit 5 is highly predictable: Porter's five forces and generic strategies are the most likely 10-markers; the national diamond, leadership, autonomy vs integration and CSR are likely 5-markers. In a case, the five forces and generic strategies are the standard analysis tools.
+The syllabus title is "Contemporary Issues in International Marketing", so expect at least one question on ethics, CSR, TRIPS and TRIMS, disputes or trends, even though the slides stop at strategy and leadership. Check with your faculty which of SL-6 to SL-10 were taught. Unit 5 is highly predictable: Porter's five forces and generic strategies are the most likely 10-markers; the national diamond, leadership, autonomy vs integration and CSR are likely 5-markers. In a case, the five forces and generic strategies are the standard analysis tools.
 
 Command words: **explain** (definition plus reason plus example), **discuss** (both sides plus a view), **distinguish** (table, at least four rows), **analyse** (apply the tool to the facts given).
 
@@ -41,6 +41,17 @@ Command words: **explain** (definition plus reason plus example), **discuss** (b
 | Global leadership | Slide definition (2); four tasks (3). SL-4 |
 | Autonomy vs integration | Goal of organising (1); autonomy (2); integration (2). SL-4 |
 | CSR and code of ethics | Definition (1); cause marketing and sustainability (1); ethical conduct (1); GE and J and J codes (2). SL-4 |
+| Ethical issues in international marketing | Relativism vs universalism (1.5); three issue areas with examples (2.5); framework or middle path (1). SL-6 |
+| Role of a code of ethics | Definition and GE, J and J (1.5); coverage (1); what makes it work (2); window-dressing limit (0.5). SL-6 |
+| CSR and sustainability | Definition (1); frameworks, such as triple bottom line and Carroll (2); international problems (1); example or greenwashing risk (1). SL-7 |
+| CSR under the Companies Act | Applicability thresholds (1.5); 2% of three-year average net profit (1.5); committee and unspent amount (1); Schedule VII activities (1). SL-7 [VERIFY] |
+| TRIPS | Meaning and 1995 WTO base (1); minimum standards and 20-year patent term (2); compulsory licensing (1); marketer's implication (1). SL-8 |
+| TRIPS vs TRIMS | Table of full name, subject, example measure, marketer impact (4); WTO base (1). SL-8 |
+| TRIMS | Meaning (1); prohibited measures (3); effect on entry mode (1). SL-8 |
+| International arbitration | Meaning (1); advantages over litigation (2); ICC, LCIA, SIAC (1); New York Convention (1). SL-9 |
+| WTO dispute settlement | Only governments (1); stages (2); Appellate Body status (1); effect on firms (1). SL-9 |
+| ICSID and investor-state disputes | Role and World Bank Group link (1.5); BIT claims such as expropriation (2); criticism (1.5). SL-9 |
+| Emerging trends | Three trends with implications (3); linkage to earlier concepts (1); firm example (1). SL-10 |
 
 ## Section B: 10-mark layouts
 
@@ -51,6 +62,14 @@ Command words: **explain** (definition plus reason plus example), **discuss** (b
 **3. Explain the determinants of national competitive advantage (10).** Link to global competition (1); factor conditions with five resources (3); demand conditions (1.5); related and supporting industries (1); strategy, structure, rivalry (2); government and a country example (1.5).
 
 **4. Leadership, organisation and CSR in global marketing (10).** Leadership definition and tasks (3); autonomy vs integration with table (3); CSR definition, ways and codes of ethics (3); one-line link between them (1).
+
+**5. Discuss ethical issues and the role of codes of ethics in global marketing (10).** Relativism vs universalism and the middle path (2); issue areas with examples (3); decision frameworks (2); code of ethics, supports and limits (2); decision line on one global standard (1). SL-6
+
+**6. Explain CSR and sustainability as strategy for a multinational (10).** Definition and frameworks (3); international problems (2); integration with product and communication, with an example (2); greenwashing and the Section 135 Indian angle (2); verdict (1). SL-7
+
+**7. Discuss TRIPS and TRIMS and their effect on international marketing decisions (10).** Both agreements and their WTO base (2); TRIPS standards and flexibilities (3); TRIMS prohibited measures (2); effect on entry mode, IP protection and pricing (2); innovation-versus-access view (1). SL-8
+
+**8. How can a firm manage cross-border disputes? (10).** Three levels with mechanisms (3); dispute clause elements (3); arbitration vs litigation (2); enforcement limits and a decision line (2). SL-9
 
 ### Section B numeric/decision pattern: choosing a generic strategy (10)
 
@@ -66,6 +85,8 @@ Layout to copy (full working in SL-2):
 
 Decision line: **differentiation earns the higher margin but cost leadership earns the higher total profit; the right choice is the one the firm's competencies can sustain.** Marks: strategy names (2), working (4), conditions (2), interpretation (2).
 
+**Second numeric pattern: CSR spend under Section 135 (5 or 10).** Layout (full working in SL-7): (1) test applicability; (2) average net profit of three years, (120 + 150 + 180) / 3 = Rs 150 crore; (3) 2% x 150 = Rs 3 crore; (4) committee test, Rs 3 crore is above Rs 50 lakh; (5) spend Rs 2.2 crore, shortfall Rs 0.8 crore; (6) decision line: transfer the unspent Rs 80 lakh and explain it in the board report. Illustrative figures; verify the law before quoting.
+
 ## Section C: the 15-mark case template
 
 Use for any Unit 5 case (an Indian firm going global, a new entrant in an industry, a conflict between local managers and head office). Spend about 30 minutes.
@@ -74,7 +95,7 @@ Use for any Unit 5 case (an Indian firm going global, a new entrant in an indust
 2. **Five forces (4).** One row per force with a case fact and a score or High/Medium/Low; overall verdict with a decision line.
 3. **National and location advantage (2).** Home-country and target-country determinants (factor, demand, related industries, rivalry) in two or three lines.
 4. **Generic strategy and strategic intent (3).** Choose from the 2 x 2 with reasons, state the condition that must hold, and add how the firm will renew its advantage.
-5. **Leadership, organisation and CSR (3).** Autonomy vs integration split, leader's tasks, ethics code and CSR actions.
+5. **Leadership, organisation and CSR (3).** Autonomy vs integration split, leader's tasks, ethics code and CSR actions. If the case involves a foreign supplier, a contract or a tariff, add one line each from the contemporary-issues nodes: an ethical audit (SL-6), the CSR spend (SL-7), the arbitration clause (SL-9) or the sourcing shift (SL-10).
 6. **Conclusion with a recommendation (1).** One decision sentence.
 
 Marks are paid for interpretation as well as for the framework, so end each section with a "so what".
@@ -125,6 +146,16 @@ Home side: low-cost skilled workers and strong domestic rivalry in snacks have m
 
 Marks check: 2 + 4 + 2 + 3 + 3 + 1 = 15.
 
+## Contemporary-issues add-ons for a case (SL-6 to SL-10)
+
+| Case clue | Add this line | Node |
+|---|---|---|
+| Supplier labour or advertising controversy | Weighted options table ending with "improve with audit" or exit | SL-6 |
+| Large Indian firm, social spend | Section 135 spend at 2% of three-year average net profit | SL-7 |
+| Counterfeits, patents, local-sourcing mandate | Name TRIPS or TRIMS correctly, then the action | SL-8 |
+| Partner or distributor dispute | Level, mechanism and the four-part clause | SL-9 |
+| New tariff, AI or platform shift | Landed-cost comparison or two-trend implication | SL-10 |
+
 ## What to remember
 
 - Write the slide's words first: industry = close substitutes; five forces; competitive advantage = competencies match critical success factors.
@@ -133,6 +164,7 @@ Marks check: 2 + 4 + 2 + 3 + 3 + 1 = 15.
 - Diamond: factor, demand, related and supporting, strategy and rivalry; government alongside.
 - 15-mark case: framing 2, five forces 4, national 2, strategy 3, leadership-organisation-CSR 3, conclusion 1.
 - Label illustrative numbers and general-knowledge points; interpretation earns marks.
+- SL-6 to SL-10: classify the issue first (ethics, CSR, TRIPS or TRIMS, dispute level, trend), name the exact instrument, then give a decision line.
 
 ## Concept map
 
@@ -178,6 +210,12 @@ A: Centralise brand, quality and ethics (integration); localise flavour, pack, p
 Q: What ends every analytical answer in this unit?
 A: A decision line that states the recommendation and interprets the finding.
 
+Q: In an exam, how do you tell TRIPS from TRIMS?
+A: An IP protection problem (patents, brands, counterfeits) is TRIPS; a host rule on local content or export-import balancing is TRIMS.
+
+Q: A partner abroad breaches a contract. Which mechanism do you name?
+A: Firm-to-firm arbitration under the contract clause (ICC, LCIA or SIAC), enforceable abroad under the New York Convention.
+
 Q: How should you treat points the slides do not cover?
 A: Tag them (general) or [VERIFY], keep them short and put the slide version first.
 
@@ -186,4 +224,5 @@ A: Tag them (general) or [VERIFY], keep them short and put the slide version fir
 - Case, scores and splits: illustrative; Aarav Foods is hypothetical
 - Exam pattern: assumed standard Christ BBA ESE, confirm with faculty
 - Previous node: [[International Marketing Unit 5 - SL-4 Leadership Organisation and CSR]]
+- Contemporary-issues nodes: [[International Marketing Unit 5 - SL-6 Ethical Issues and Codes of Ethics in International Marketing]], [[International Marketing Unit 5 - SL-7 CSR and Global Sustainability]], [[International Marketing Unit 5 - SL-8 International Trade Agreements TRIPS and TRIMS]], [[International Marketing Unit 5 - SL-9 International Business Disputes and Settlement]], [[International Marketing Unit 5 - SL-10 Emerging Trends and the Future of International Marketing]]
 - [[International Marketing Unit 5 - Strategy and Leadership MOC (Node Map)]]

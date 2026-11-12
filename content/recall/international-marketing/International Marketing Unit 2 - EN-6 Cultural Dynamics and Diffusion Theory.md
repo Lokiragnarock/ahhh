@@ -3,13 +3,13 @@ title: "International Marketing Unit 2 - EN-6 Cultural Dynamics and Diffusion Th
 type: recall
 status: active
 created: 2026-10-11
-source: "Faculty deck Unit 2, slides on diffusion theory: adoption process, adopter categories (curve with 2.5/13.5/34/34/16 percent), five characteristics of innovations"
+source: "Faculty deck Unit 2, slides on diffusion theory: adoption process, adopter categories (curve with 2.5/13.5/34/34/16 percent), five characteristics of innovations; student Obsidian note Diffusion Theory and the Adoption Process (Phase 2)"
 tags: [international-marketing, recall, unit-2]
 node: EN-6
 section: "2.6"
-minutes: 30
+minutes: 32
 deps: [EN-4, EN-5]
-weight: 30
+weight: 32
 exam_focus: true
 state: unstudied
 ---
@@ -45,6 +45,18 @@ An innovation is something new. Five factors affect the **rate of adoption**.
 | **Divisibility** | Wide income gaps across the globe cause large differences in preferred purchase quantities and sizes | Yes (smaller units help in low-income markets) |
 | **Communicability** | Degree to which benefits or value can be communicated to the market | Yes |
 Memory hook: **R-C-C-D-C** (Relative advantage, Compatibility, Complexity, Divisibility, Communicability). **(general)** Rogers' original list says trialability and observability; Keegan, Cateora and the class slide use divisibility and communicability. Write the class list.
+
+## International applications (student notes)
+- **Launch sequencing:** enter first where relative advantage and compatibility are already high; tackle markets needing heavy adaptation later.
+- **Target innovators and early adopters first** in a new country to build credibility and word of mouth before pushing to the early and late majority. Seeding local opinion leaders is cheaper than broad mass-media awareness campaigns in an unfamiliar market.
+- **Shift the communication mix by stage:** mass media for awareness, then salespeople, influencers and word of mouth for evaluation, trial and adoption. In collectivist markets with strong informal networks, word of mouth is likely to matter even more in the later stages.
+- **Design for divisibility:** sachets, small trial packs and instalment or freemium tiers lower the cash outlay in low-income or risk-averse markets (EN-11).
+- **Score against the target market's norms, not the home market's.** A product with high relative advantage at home may have low advantage abroad if the local alternative differs.
+- Examples (qualitative): mobile money in East Africa and UPI in India (high relative advantage, fits cash habits); Tesla's rollout through enthusiasts before cheaper models; Subway in India, which had to build awareness of the sandwich category itself (low compatibility, the slide case).
+- **Limits of the model:** it grew out of farm-innovation studies in fairly uniform rural communities, and platform-driven digital adoption can compress or skip stages.
+- **Exam habit:** when a case shows slow adoption, name the weak characteristic (which of the five) instead of writing "the market was not ready".
+
+**Student-note corrections.** (1) The note presents the five characteristics (with divisibility and communicability) as Rogers' list. Rogers' original is relative advantage, compatibility, complexity, trialability and observability; the class slide list is the Keegan and Cateora variant. Write the class list. (2) It calls relative advantage "the single major influence"; the slide says "a major influence". (3) The five-stage adoption process (awareness to adoption) is the older adoption-process model; Rogers' later editions use knowledge, persuasion, decision, implementation and confirmation **[VERIFY]**. Write the class stages. (4) The note gives no adopter shares; use the class shares 2.5, 13.5, 34, 34, 16.
 
 ## Link to culture
 Compatibility is the cultural filter: a product that clashes with local values, religion or habits adopts slowly (EN-5). Divisibility links to income stages (EN-3): small packs for low-income markets.
@@ -126,6 +138,9 @@ A: Complexity, the difficulty of understanding and using the innovation.
 
 Q: Illustrative: how many innovators and early adopters in a 20,00,000-buyer market?
 A: 16% of 20,00,000 = 3,20,000 (50,000 innovators plus 2,70,000 early adopters).
+
+Q: What is the exam approach to a case with slow adoption in a foreign market?
+A: Name the specific weak characteristic among the five and give a fix, rather than saying the market was not ready.
 
 Q: How does compatibility connect to culture?
 A: Products that clash with local values, beliefs or habits are adopted slowly.

@@ -3,7 +3,7 @@ title: "International Marketing Unit 4 - MM-2 Global Brand Building Needs Countr
 type: recall
 status: active
 created: 2026-10-11
-source: "Faculty deck Unit 4, slides 14-19: global brand development questions and leadership, Maslow needs-based approach, country of origin, packaging, labelling; general knowledge tagged where it fills gaps"
+source: "Faculty deck Unit 4, slides 14-19: global brand development questions and leadership, Maslow needs-based approach, country of origin, packaging, labelling; general knowledge tagged where it fills gaps + student Obsidian notes (Country-of-Origin Effects, Packaging and Labelling)"
 tags: [international-marketing, recall, unit-4, global-brand, packaging, labelling]
 node: MM-2
 section: "4.2"
@@ -81,6 +81,16 @@ Illustrative: a mid-sized Indian packaged-foods firm considers using its domesti
 | 6 | Alternatives | Extend national brand, or a new global identity (slide step 3) |
 Decision line: extend the national brand only if the name and image survive the identity check and the label rules can be met cheaply. If not, create a new global identity.
 
+## Extra detail from your own notes (student notes)
+- **Country of origin is category-specific.** A country may be trusted for cars and not for food. Test the effect market by market, because the same origin is read differently in different countries.
+- **Three strategic uses of origin:** lean on it as an asset (Swiss precision, German engineering), play it down where it is negative or irrelevant, or adopt a foreign-sounding name to borrow another country's image. Take extra care where brand origin and place of manufacture differ (designed in one country, assembled in another).
+- **Origin changes over time and can be overridden.** Japan and South Korea moved from low-cost to high-quality reputations within a generation. A strong brand can override origin. Patriotism can create a "buy local" preference against foreign origin.
+- **Maslow mapping, now supported.** Products for physiological and safety needs keep the same purpose everywhere but change in taste, size and form. Products for esteem and self-actualisation needs (luxury, status) travel best as global brands. This matches the table above; the slide itself still shows only the pyramid.
+- **Packaging.** Climate, handling and the length of the distribution chain shape the pack. Colour, shape, imagery and size carry cultural meaning. Pack size and price point adapt to income, as with single-use sachets in low-income markets. Design for the most demanding market first, or make the pack modular, to avoid repeated redesigns.
+- **Labelling.** Beyond the three slide examples, typical requirements are local-language text, expiry-date formats, nutrition panels, halal or kosher certification and measurement units. Compliance checks often take longer than manufacturing readiness, so build them into the launch timeline. Sustainability rules make eco-packaging a market-access issue.
+
+**Student-note corrections.** Your note says the EU rule is that labels "must be placed on all food products" with GM ingredients; the rule is threshold-based (about 0.9% for adventitious traces) **[VERIFY]**. For the exam, write the slide wording. Your note describes the American Automobile Labelling Act only as a country-of-origin rule; it also covers the final assembly point (as in the table above).
+
 ## What to remember
 - Three pre-launch questions: scale economies, global brand team, single brand across markets.
 - Global brand leadership: value proposition, globalisable identity, extend vs new brand, company-wide communication.
@@ -119,3 +129,7 @@ Q: Name the three roles of packaging on the slide.
 A: Protect or contain in shipping; address environmental issues (eco-packaging); give communication cues for purchase.
 Q: Give three slide examples of country-specific labelling rules.
 A: Health warnings on tobacco; American Automobile Labelling Act (country of origin and final assembly); EU labels on foods with genetically modified ingredients.
+Q: Give three ways a firm can use country of origin strategically.
+A: Lean on it as an asset, play it down where negative, or adopt a foreign-sounding name to borrow another country's image (student notes).
+Q: Which kinds of product travel best as global brands on the Maslow lens?
+A: Those serving esteem and self-actualisation needs, such as luxury and status brands; basic-need products keep their purpose but change in taste, size and form (student notes).

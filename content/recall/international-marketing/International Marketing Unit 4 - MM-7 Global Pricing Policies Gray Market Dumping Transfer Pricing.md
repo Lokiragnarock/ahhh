@@ -3,13 +3,13 @@ title: "International Marketing Unit 4 - MM-7 Global Pricing Policies Gray Marke
 type: recall
 status: active
 created: 2026-10-11
-source: "Faculty deck Unit 4, slides 44-51: three pricing policies (ethnocentric, polycentric, geocentric), gray market goods, dumping, price fixing, transfer pricing. Numerical examples built for this note, tagged illustrative"
+source: "Faculty deck Unit 4, slides 44-51: three pricing policies (ethnocentric, polycentric, geocentric), gray market goods, dumping, price fixing, transfer pricing. Numerical examples built for this note, tagged illustrative + student Obsidian notes (Global Pricing Policies, Price Fixing Dumping Gray Markets Transfer Pricing)"
 tags: [international-marketing, recall, unit-4, pricing, gray-market, dumping, transfer-pricing]
 node: MM-7
 section: "4.7"
-minutes: 40
+minutes: 44
 deps: [MM-4, MM-6]
-weight: 40
+weight: 44
 exam_focus: true
 state: unstudied
 ---
@@ -79,6 +79,39 @@ Parent in Country L (tax 20%, illustrative) makes at cost 100 and sells to its s
 | Group after-tax profit | 52 | 60 |
 Raising the transfer price moves profit to the low-tax country and saves 8. That is why tax authorities test for **arm's length** pricing; the saving can be reversed with penalties. Decision line: set the price by one of the three methods with documentation, not by tax gain alone.
 
+## Extra detail from your own notes (student notes)
+- **Link to EPRG.** The three policies mirror Perlmutter's orientations (see MM-15). The fourth orientation, regiocentric, would set price corridors by region.
+
+| | Ethnocentric | Polycentric | Geocentric |
+|---|---|---|---|
+| Who decides | Headquarters | Local affiliate or distributor | Headquarters and local together, using global rules |
+| Consistency | Highest | Lowest | Moderate |
+| Local responsiveness | Lowest | Highest | High |
+| Gray-market risk | Low | High | Managed |
+
+- **Geocentric in practice.** It needs strong information systems and trusted local managers. Large firms use **price corridors**: a floor and a ceiling by region so local freedom does not trigger parallel imports. Transparent online prices make large cross-country gaps visible and hard to sustain.
+- **Corridor sum (illustrative).** Hub price USD 100; cost of moving goods between the two markets USD 15. A neighbouring market priced at P lets gray goods land in the hub at P + 15. They undercut the authorised price when P + 15 is below 100, that is when P is below **USD 85**. So the corridor for the neighbour is USD 85 to 100. This is the same logic as the gray-market sum above (60 + 15 = 75 is below 100).
+- **Gray-market responses:** price corridors, differentiated packaging or warranties, tighter supply-chain tracking. Damage falls on authorised distributors, warranty and service, and brand image.
+- **Dumping, remedy.** The remedy is an anti-dumping duty under WTO rules. Test penetration prices against dumping law before launch.
+- **Price-fixing enforcement.** Competition authorities (European Commission, Competition Commission of India, US Department of Justice) pursue cartels across borders. Sales teams should never exchange pricing information with competitors.
+- **Transfer pricing.** Authorities expect arm's-length prices; OECD guidelines and the BEPS rules police profit shifting. Keep a documented transfer-pricing policy.
+- **Issue table**
+
+| Issue | Core idea | Legal status | Main risk |
+|---|---|---|---|
+| Gray market | Unauthorised parallel import | Depends on the country **[VERIFY]** | Channel conflict, brand damage |
+| Dumping | Export price below normal value | Duty applies if injury is proven | Anti-dumping duties |
+| Price fixing | Collusion on prices | Illegal | Fines, criminal liability |
+| Transfer pricing | Internal price between affiliates | Legal if arm's length | Tax disputes |
+
+- **Evaluative point for 10 marks.** Anti-dumping protects domestic jobs but can raise prices for consumers and downstream industries. Gray markets can be seen as legitimate arbitrage that benefits consumers.
+
+**Student-note corrections.**
+- Your note says dumping is "illegal under WTO anti-dumping rules". The WTO does not ban dumping. It allows an importing country to levy anti-dumping duties after it finds dumping (export price below normal value), material injury and a causal link **(textbook)**. The class test is shorter: price discrimination and injury. Write the class version and add the WTO line.
+- Your note says gray markets are "often legal". Legality depends on the national rule on exhaustion of trademark rights **[VERIFY]** for India. Say "usually not criminal but a breach of distributor terms or trademark law in some countries".
+- Your note describes standardised pricing as "same price globally (often currency-adjusted)". The class definition of ethnocentric pricing is the same per-unit (ex-factory) price, with the importer absorbing freight and duty, so landed prices still differ.
+- The 8% profit benchmark keeps its **[VERIFY]**: US law since 1995 uses actual or reasonable profit in constructed value, not a fixed 8% **[VERIFY]**. Quote the slide figure as the class answer only.
+
 ## 5-mark skeleton: "Distinguish ethnocentric, polycentric and geocentric pricing"
 One line and a flaw or benefit each (3); gray market link to polycentric (1); the geocentric inputs: costs, income, competition, local strategy (1).
 
@@ -128,3 +161,7 @@ Q: Define transfer pricing and name its three methods.
 A: Pricing of goods, services and intangibles between a company's units in different jurisdictions; cost-based, market-based and negotiated.
 Q: In the sum, how much tax does the higher transfer price save?
 A: Group tax falls from 28 to 20, a saving of 8, which is why arm's-length rules apply.
+Q: How does a price corridor stop gray markets? Use hub USD 100 and transport cost USD 15.
+A: It keeps neighbouring prices at or above USD 85 (100 minus 15), so gray goods cannot land below the authorised price (illustrative, student notes).
+Q: Does the WTO ban dumping?
+A: No. It permits anti-dumping duties when dumping, material injury and a causal link are shown; the class test is price discrimination plus injury (textbook, student notes).

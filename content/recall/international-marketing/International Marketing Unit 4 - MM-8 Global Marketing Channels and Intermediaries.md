@@ -3,7 +3,7 @@ title: "International Marketing Unit 4 - MM-8 Global Marketing Channels and Inte
 type: recall
 status: active
 created: 2026-10-11
-source: "Faculty deck Unit 4, slides 52 and 58-66: AMA channel definition, channel utilities, structure and terminology, consumer and industrial channel diagrams (read from slide images), piggyback marketing, direct vs indirect involvement, intermediary guidelines"
+source: "Faculty deck Unit 4, slides 52 and 58-66: AMA channel definition, channel utilities, structure and terminology, consumer and industrial channel diagrams (read from slide images), piggyback marketing, direct vs indirect involvement, intermediary guidelines + student Obsidian notes Place folder (Channel Utilities, International Distribution Channels, Working with Intermediaries)"
 tags: [international-marketing, recall, unit-4, channels, distribution, intermediaries]
 node: MM-8
 section: "4.8"
@@ -86,6 +86,20 @@ Illustrative: an Indian small-appliance maker enters Kenya. No figures on the sl
 | 6. Recommend | Start with a distributor plus piggyback in the capital, add own online sales for data, review after a year |
 Decision line: choose the channel that supplies the **four utilities at the lowest total cost while keeping control of marketing strategy**; start indirect and add direct involvement as volume grows. The call depends on volume and control needs, so state them.
 
+## Extra detail from your own notes (student notes)
+- **Design the channel backwards from utility.** Ask which of the four utilities the target customer values most and which intermediary delivers it at the lowest cost.
+- **Channel length differs by market.** Emerging markets have longer, more fragmented consumer chains (India's kirana stores); industrial channels are shorter and more technical, with a direct sales force or an industrial distributor.
+- **Cost link.** Intermediaries add utility but also cost; stacked margins are one source of price escalation (MM-4).
+- **Digital and utilities.** Digital channels collapse information and time utility but cannot replace physical place and form utility in poorly connected regions.
+- **Control versus coverage.** More intermediaries give wider coverage but less control over price, service and brand presentation; fewer or direct partners give control but slower, costlier coverage.
+- **Selection criteria for intermediaries (extra to the seven guidelines):** market coverage, financial strength, product-line fit, reputation and willingness to invest in the brand.
+- **Match the channel to the product.** A mass, price-sensitive product needs broad, deep, low-cost distribution; a premium brand needs selective, high-control distribution (flagship stores, curated partners).
+- **Unfamiliar markets.** Start with local distributors or piggybacking, then build direct control later. Put data-sharing, performance standards and an exit route into the distributor contract.
+- **Examples (qualitative):** Hindustan Unilever's rural entrepreneur network (Project Shakti) delivers place and information utility; small food brands carried by a larger FMCG partner show piggybacking; industrial machinery exporters use local technical distributors for installation and service.
+- **Exam habit.** Tie any channel recommendation to price point, target segment and the target country's retail infrastructure; "use distributors" alone scores poorly.
+
+**Student-note corrections.** None of substance; your channel notes match the slides. The slide's AMA wording drops a word (see above). Your note says a distributor takes title; the slide says only that an agent does not, so the distributor point is standard textbook content, tagged general.
+
 ## 5-mark skeleton: "Explain the guidelines for working with international intermediaries"
 Select, do not be selected; market developers (1); long-term partners; support with money and managers (2); keep control, require data, link distributors (2).
 
@@ -130,3 +144,5 @@ Q: State the last four intermediary guidelines.
 A: Support entry with money, managers and ideas; maintain control over marketing strategy; require market and financial data; build links among national distributors early.
 Q: How does channel length affect price?
 A: Each intermediary adds a margin layer, so longer channels raise the shelf price (the MM-4 sum gives 2.58 times, or 2.00 with a direct-import retailer).
+Q: What is the central trade-off in channel design?
+A: Coverage versus control: many intermediaries give reach but less control over price, service and brand; fewer or direct partners give control but slower, costlier reach (student notes).

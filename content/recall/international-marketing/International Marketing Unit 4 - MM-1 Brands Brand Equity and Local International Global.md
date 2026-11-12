@@ -3,7 +3,7 @@ title: "International Marketing Unit 4 - MM-1 Brands Brand Equity and Local Inte
 type: recall
 status: active
 created: 2026-10-11
-source: "Faculty deck Unit 4 (Prof. Prakash N.), slides 3-13: ChaiConnect opener, brand definitions, brand equity, local / international / global brands, branding strategies; general knowledge only where tagged"
+source: "Faculty deck Unit 4 (Prof. Prakash N.), slides 3-13: ChaiConnect opener, brand definitions, brand equity, local / international / global brands, branding strategies; general knowledge only where tagged + student Obsidian notes Product folder (Brand Equity, Local International Global)"
 tags: [international-marketing, recall, unit-4, brand, brand-equity]
 node: MM-1
 section: "4.1"
@@ -76,6 +76,25 @@ No figures are given, so the answer is a structured argument.
 | 5. Brand check | Does "India" help or hurt as country of origin for premium tea? (see MM-2) |
 Decision line: the biggest concern is **fit between promise and local usage**. Reposition only where the home positioning fails with local buyers; otherwise hold one premium brand and adapt the product. State the assumption that the premium positioning travels.
 
+## Extra detail from your own notes (student notes)
+The slides stay the class answer. These points come from the student's Obsidian notes and are fit for 10-mark depth.
+- **Brand models beyond the slide.** Aaker's model has five assets: brand loyalty, awareness, perceived quality, associations and other proprietary assets (patents, trademarks, channel relationships). Keller's customer-based pyramid has four steps: salience, performance and imagery, judgements and feelings, resonance **(textbook)**. Name one model only as a bonus line; the two slide definitions are the answer.
+- **Equity is market-specific.** Awareness, perceived quality and associations built in one country do not transfer automatically. Stretching an extension far from the core promise dilutes equity. Brand-value league tables (Interbrand type) rest on estimates.
+- **Audit equity market by market:** awareness, perceived quality, loyalty and price premium. Treat the brand as a balance-sheet asset, not a by-product of advertising.
+- **Why local brands are a real hurdle:** they know the customer, hold established channels and can price flexibly. An acquired local brand is usually worth keeping because a global brand cannot replace its equity overnight.
+- **Global does not mean identical.** Most global brands still tweak pack, price or flavour. The test is consistency of name, image and positioning.
+- **Ingredient branding.** Intel Inside is an ingredient-branding programme (a component brand building consumer pull), which is the form of co-branding the slide has in mind.
+
+| | Local | International | Global |
+|---|---|---|---|
+| Reach | One country or narrow area | Several countries in a region | All world regions |
+| Name and image | Local | Varies by market | Same name, similar image |
+| Marketing mix | Fully local | Tailored per market | Largely standardised |
+| Scale economies | Low | Medium | High |
+| Main risk | Limited growth | Complexity, inconsistency | Cultural misfit |
+
+**Student-note corrections.** Your note gives only four Aaker items (awareness, perceived quality, associations, loyalty); Aaker's model has a fifth, proprietary assets. Your note files Intel Inside under co-branding without comment; the class answer is co-branding, and the precise label is ingredient branding. Your note treats the Haier 40% figure as settled; keep the **[VERIFY]** tag, because it is a dated slide number.
+
 ## 5-mark skeleton: "Explain brand equity and its benefits"
 Definition (1); added value from marketing investment plus relationship over time (1); any four benefits with a clause each (2); inelastic to increases, elastic to decreases (1).
 
@@ -120,3 +139,7 @@ Q: Give the slide's umbrella-brand examples.
 A: Tata, Sony and Apple.
 Q: In the ChaiConnect case, what should be kept and what adapted?
 A: Keep the brand core (premium, Indian origin); adapt the offering (blends, pack sizes, labels) to Japan, Germany and the US.
+Q: Name the five assets in Aaker's brand equity model.
+A: Brand loyalty, awareness, perceived quality, associations and other proprietary assets (textbook, student notes).
+Q: Why are local brands a hurdle for global entrants?
+A: They know the customer, hold established channels and can price flexibly (student notes).

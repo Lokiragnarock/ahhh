@@ -3,13 +3,13 @@ title: "International Marketing Unit 2 - EN-2 Economic Systems and Economic Free
 type: recall
 status: active
 created: 2026-10-11
-source: "Faculty deck Unit 2, slides on economic systems, market capitalism, centrally planned socialism and capitalism, market socialism, 'What it means', economic freedom, and the question slide"
+source: "Faculty deck Unit 2, slides on economic systems, market capitalism, centrally planned socialism and capitalism, market socialism, 'What it means', economic freedom, and the question slide; student Obsidian note Economic Systems (Phase 2)"
 tags: [international-marketing, recall, unit-2]
 node: EN-2
 section: "2.2"
-minutes: 30
+minutes: 32
 deps: [EN-1]
-weight: 30
+weight: 32
 exam_focus: true
 state: unstudied
 ---
@@ -38,6 +38,16 @@ Memory hook: the noun gives ownership (capitalism = private, socialism = state);
 | **Market socialism** | Means of production owned by the state or workers in each company; market allocation allowed within overall state ownership | China, Denmark, Finland, Netherlands (per slide) |
 
 **Textbook note (one line):** most textbooks (Keegan, Cateora) treat Denmark, Finland and the Netherlands as market economies with large welfare states, not market socialism. Write the slide's examples in the exam, but you may add "welfare-state variants" in brackets. **(general)**
+
+## Extra examples and cautions (student notes)
+- Centrally planned capitalism: besides Sweden, the student note cites **British steel and coal during World War II** as a command-allocated, privately owned case. It is a historical example; use it only as a bracketed extra **[VERIFY]** against your textbook.
+- Market socialism: besides the slide's list, the student note adds **worker-managed enterprises in the former Yugoslavia**, a textbook illustration of workers owning firms that sell in markets.
+- No country sits in a pure corner of the grid. China's shift since 1978 from centrally planned socialism towards market socialism is the clearest modern example; treat a country's position as dynamic, and say so in the answer.
+- Entry mode follows the system: market capitalism supports every mode from exporting to wholly owned FDI; command systems with state ownership often force licensing, a state partner or a joint venture (Unit 3).
+- Exam habit: structure the answer on the 2 x 2 grid and pair every system with one country.
+- Economic freedom indices: besides the Heritage Foundation index, the Fraser Institute publishes *Economic Freedom of the World* **[VERIFY]** current editions before quoting scores.
+
+**Student-note corrections.** (1) The note says "China, India, and the former USSR (Steel and automobile industries)"; the bracket is a stray fragment and does not belong to the USSR. The class point is only that China and India are moving towards market allocation and private ownership. (2) It attaches the British steel and coal case to the Sweden bullet; they are two separate examples. (3) It treats Denmark, Finland and the Netherlands as market socialism because the slide does; textbooks call them welfare-state market economies (kept above as background).
 
 ## What it means for marketers (class)
 - Market reforms and nascent capitalism are opening large-scale investment opportunities for global firms.
@@ -115,6 +125,9 @@ A: China, Denmark, Finland and the Netherlands (textbooks treat the last three a
 
 Q: Name the economic freedom bands on the slide.
 A: Free, mostly free, mostly unfree, repressed.
+
+Q: Why is the four-system grid a simplification?
+A: Most countries are hybrids and move over time; China's shift from centrally planned socialism towards market socialism is the standard case.
 
 Q: Name seven variables used to rank economic freedom.
 A: Trade policy, taxation policy, capital flows and foreign investment, banking policy, wage and price controls, property rights, black market.
