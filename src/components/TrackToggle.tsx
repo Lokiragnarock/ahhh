@@ -13,7 +13,7 @@ export function TrackToggle() {
   const [asking, setAsking] = useState(false);
   const [name, setName] = useState("");
   const [target, setTarget] = useState<TrackSlug | null>(null);
-  const targets = TRACK_SLUGS.filter((t) => t !== track);
+  const targets = TRACK_SLUGS.filter((t) => t !== track && TRACKS[t].inToggle !== false);
 
   async function flip(to: TrackSlug) {
     if (busy) return;

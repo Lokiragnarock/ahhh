@@ -8,7 +8,7 @@
 // the app names a track directly: it reads `heavy`, `scoring`, `sections` and
 // `prefix` from here.
 
-export type TrackSlug = "ahh" | "gmat" | "gre" | "ca";
+export type TrackSlug = "ahh" | "gmat" | "gre" | "ca" | "cfa";
 
 // Same pattern as subject_key: plain cookie, no secret.
 export const TRACK_COOKIE = "track_key";
@@ -46,6 +46,8 @@ export interface TrackConfig {
   // runner, diagnostic, Versus. A light track reads content/tests and uses
   // the plain runner.
   heavy: boolean;
+  // false hides the track's button in the top-right toggle (the track still works).
+  inToggle?: boolean;
 }
 
 export const TRACKS: Record<TrackSlug, TrackConfig> = {
@@ -116,6 +118,7 @@ export const TRACKS: Record<TrackSlug, TrackConfig> = {
     ],
     scoring: null,
     heavy: false,
+    inToggle: false,
   },
   ca: {
     label: "CA",
@@ -134,6 +137,38 @@ export const TRACKS: Record<TrackSlug, TrackConfig> = {
     ],
     sections: [{ slug: "ca-inter-cma", label: "CA Inter CMA" }],
     // ICAI pass rules (40% per paper, 50% per group) come later as their own module.
+    scoring: null,
+    heavy: false,
+    inToggle: false,
+  },
+  cfa: {
+    label: "CFA",
+    prefix: "cfa-",
+    home: "/practice",
+    nav: [
+      { href: "/", label: "Home" },
+      { href: "/territory", label: "Territory" },
+      { href: "/practice", label: "Practice" },
+      { href: "/errors", label: "Error book" },
+      { href: "/timeline", label: "Timeline" },
+      { href: "/block", label: "Block" },
+      { href: "/backup", label: "Backup" },
+      { href: "/help", label: "Help" },
+    ],
+    // CFA L1 topics, in curriculum order. Questions are Schweser module quizzes
+    // shown as crops of the student's own PDFs (see src/lib/cfa).
+    sections: [
+      { slug: "cfa-quant", label: "CFA Quant" },
+      { slug: "cfa-econ", label: "CFA Economics" },
+      { slug: "cfa-corp", label: "CFA Corporate Issuers" },
+      { slug: "cfa-fsa", label: "CFA FSA" },
+      { slug: "cfa-equity", label: "CFA Equity" },
+      { slug: "cfa-fi", label: "CFA Fixed Income" },
+      { slug: "cfa-deriv", label: "CFA Derivatives" },
+      { slug: "cfa-alts", label: "CFA Alternatives" },
+      { slug: "cfa-pm", label: "CFA Portfolio Management" },
+      { slug: "cfa-ethics", label: "CFA Ethics" },
+    ],
     scoring: null,
     heavy: false,
   },
