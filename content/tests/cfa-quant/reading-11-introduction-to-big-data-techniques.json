@@ -1,0 +1,54 @@
+[
+  {
+    "id": "QM-R11-Q11.1-1",
+    "node": "R11",
+    "unit": "Reading 11: Introduction to Big Data Techniques",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 11 · Module Quiz 11.1 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 137,
+          "y0": 0.1567,
+          "y1": 0.2373
+        }
+      ],
+      "keyPage": 138
+    }
+  },
+  {
+    "id": "QM-R11-Q11.1-2",
+    "node": "R11",
+    "unit": "Reading 11: Introduction to Big Data Techniques",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 11 · Module Quiz 11.1 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 137,
+          "y0": 0.2297,
+          "y1": 0.3487
+        }
+      ],
+      "keyPage": 138
+    }
+  }
+]

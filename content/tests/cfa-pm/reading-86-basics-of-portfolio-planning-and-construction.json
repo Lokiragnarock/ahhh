@@ -1,0 +1,189 @@
+[
+  {
+    "id": "PM-R86-Q86.1-1",
+    "node": "R86",
+    "unit": "Reading 86: Basics of Portfolio Planning and Construction",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 86 · Module Quiz 86.1 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 123,
+          "y0": 0.6155,
+          "y1": 0.6998
+        }
+      ],
+      "keyPage": 126
+    }
+  },
+  {
+    "id": "PM-R86-Q86.1-2",
+    "node": "R86",
+    "unit": "Reading 86: Basics of Portfolio Planning and Construction",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 86 · Module Quiz 86.1 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 123,
+          "y0": 0.6922,
+          "y1": 0.7937
+        }
+      ],
+      "keyPage": 126
+    }
+  },
+  {
+    "id": "PM-R86-Q86.1-3",
+    "node": "R86",
+    "unit": "Reading 86: Basics of Portfolio Planning and Construction",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 86 · Module Quiz 86.1 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 123,
+          "y0": 0.7861,
+          "y1": 0.8704
+        }
+      ],
+      "keyPage": 126
+    }
+  },
+  {
+    "id": "PM-R86-Q86.1-4",
+    "node": "R86",
+    "unit": "Reading 86: Basics of Portfolio Planning and Construction",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 86 · Module Quiz 86.1 · Question 4",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 123,
+          "y0": 0.8629,
+          "y1": 0.9451
+        },
+        {
+          "page": 124,
+          "y0": 0.0392,
+          "y1": 0.0866
+        }
+      ],
+      "keyPage": 126
+    }
+  },
+  {
+    "id": "PM-R86-Q86.1-5",
+    "node": "R86",
+    "unit": "Reading 86: Basics of Portfolio Planning and Construction",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 86 · Module Quiz 86.1 · Question 5",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 124,
+          "y0": 0.079,
+          "y1": 0.1633
+        }
+      ],
+      "keyPage": 126
+    }
+  },
+  {
+    "id": "PM-R86-Q86.1-6",
+    "node": "R86",
+    "unit": "Reading 86: Basics of Portfolio Planning and Construction",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 86 · Module Quiz 86.1 · Question 6",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 124,
+          "y0": 0.1558,
+          "y1": 0.2572
+        }
+      ],
+      "keyPage": 126
+    }
+  },
+  {
+    "id": "PM-R86-Q86.1-7",
+    "node": "R86",
+    "unit": "Reading 86: Basics of Portfolio Planning and Construction",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 86 · Module Quiz 86.1 · Question 7",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 124,
+          "y0": 0.2496,
+          "y1": 0.3894
+        }
+      ],
+      "keyPage": 126
+    }
+  }
+]

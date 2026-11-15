@@ -1,0 +1,163 @@
+[
+  {
+    "id": "PM-R87-Q87.1,87.2-1",
+    "node": "R87",
+    "unit": "Reading 87: The Behavioral Biases of Individuals",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 87 · Module Quiz 87.1,87.2 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 138,
+          "y0": 0.6685,
+          "y1": 0.7709
+        }
+      ],
+      "keyPage": 140
+    }
+  },
+  {
+    "id": "PM-R87-Q87.1,87.2-2",
+    "node": "R87",
+    "unit": "Reading 87: The Behavioral Biases of Individuals",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 87 · Module Quiz 87.1,87.2 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 138,
+          "y0": 0.7633,
+          "y1": 0.8989
+        }
+      ],
+      "keyPage": 140
+    }
+  },
+  {
+    "id": "PM-R87-Q87.1,87.2-3",
+    "node": "R87",
+    "unit": "Reading 87: The Behavioral Biases of Individuals",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 87 · Module Quiz 87.1,87.2 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 138,
+          "y0": 0.8913,
+          "y1": 0.9554
+        },
+        {
+          "page": 139,
+          "y0": 0.0392,
+          "y1": 0.1216
+        }
+      ],
+      "keyPage": 140
+    }
+  },
+  {
+    "id": "PM-R87-Q87.1,87.2-4",
+    "node": "R87",
+    "unit": "Reading 87: The Behavioral Biases of Individuals",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 87 · Module Quiz 87.1,87.2 · Question 4",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 139,
+          "y0": 0.1141,
+          "y1": 0.2951
+        }
+      ],
+      "keyPage": 140
+    }
+  },
+  {
+    "id": "PM-R87-Q87.1,87.2-5",
+    "node": "R87",
+    "unit": "Reading 87: The Behavioral Biases of Individuals",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 87 · Module Quiz 87.1,87.2 · Question 5",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 139,
+          "y0": 0.2875,
+          "y1": 0.4695
+        }
+      ],
+      "keyPage": 140
+    }
+  },
+  {
+    "id": "PM-R87-Q87.1,87.2-6",
+    "node": "R87",
+    "unit": "Reading 87: The Behavioral Biases of Individuals",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 87 · Module Quiz 87.1,87.2 · Question 6",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 139,
+          "y0": 0.4619,
+          "y1": 0.5676
+        }
+      ],
+      "keyPage": 140
+    }
+  }
+]

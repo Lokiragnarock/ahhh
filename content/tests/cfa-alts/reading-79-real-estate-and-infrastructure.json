@@ -1,0 +1,137 @@
+[
+  {
+    "id": "ALT-R79-Q79.1-1",
+    "node": "R79",
+    "unit": "Reading 79: Real Estate and Infrastructure",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 79 · Module Quiz 79.1 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 37,
+          "y0": 0.2468,
+          "y1": 0.3482
+        }
+      ],
+      "keyPage": 40
+    }
+  },
+  {
+    "id": "ALT-R79-Q79.1-2",
+    "node": "R79",
+    "unit": "Reading 79: Real Estate and Infrastructure",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 79 · Module Quiz 79.1 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 37,
+          "y0": 0.3406,
+          "y1": 0.4532
+        }
+      ],
+      "keyPage": 40
+    }
+  },
+  {
+    "id": "ALT-R79-Q79.2-1",
+    "node": "R79",
+    "unit": "Reading 79: Real Estate and Infrastructure",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 79 · Module Quiz 79.2 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 38,
+          "y0": 0.8041,
+          "y1": 0.9055
+        }
+      ],
+      "keyPage": 40
+    }
+  },
+  {
+    "id": "ALT-R79-Q79.2-2",
+    "node": "R79",
+    "unit": "Reading 79: Real Estate and Infrastructure",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 79 · Module Quiz 79.2 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 38,
+          "y0": 0.8979,
+          "y1": 0.9451
+        },
+        {
+          "page": 39,
+          "y0": 0.0392,
+          "y1": 0.0866
+        }
+      ],
+      "keyPage": 40
+    }
+  },
+  {
+    "id": "ALT-R79-Q79.2-3",
+    "node": "R79",
+    "unit": "Reading 79: Real Estate and Infrastructure",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 79 · Module Quiz 79.2 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 39,
+          "y0": 0.079,
+          "y1": 0.2008
+        }
+      ],
+      "keyPage": 40
+    }
+  }
+]

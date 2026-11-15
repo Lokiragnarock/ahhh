@@ -1,0 +1,194 @@
+[
+  {
+    "id": "QM-R10-Q10.1-1",
+    "node": "R10",
+    "unit": "Reading 10: Simple Linear Regression",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 10 · Module Quiz 10.1 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 121,
+          "y0": 0.6903,
+          "y1": 0.8392
+        }
+      ],
+      "keyPage": 132
+    }
+  },
+  {
+    "id": "QM-R10-Q10.1-2",
+    "node": "R10",
+    "unit": "Reading 10: Simple Linear Regression",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 10 · Module Quiz 10.1 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 121,
+          "y0": 0.8316,
+          "y1": 0.9451
+        },
+        {
+          "page": 122,
+          "y0": 0.0392,
+          "y1": 0.0807
+        }
+      ],
+      "keyPage": 132
+    }
+  },
+  {
+    "id": "QM-R10-Q10.2-1",
+    "node": "R10",
+    "unit": "Reading 10: Simple Linear Regression",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 10 · Module Quiz 10.2 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 126,
+          "y0": 0.5027,
+          "y1": 0.6666
+        }
+      ],
+      "keyPage": 133
+    }
+  },
+  {
+    "id": "QM-R10-Q10.2-2",
+    "node": "R10",
+    "unit": "Reading 10: Simple Linear Regression",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 10 · Module Quiz 10.2 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 126,
+          "y0": 0.6591,
+          "y1": 0.7937
+        }
+      ],
+      "keyPage": 133
+    }
+  },
+  {
+    "id": "QM-R10-Q10.2-3",
+    "node": "R10",
+    "unit": "Reading 10: Simple Linear Regression",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 10 · Module Quiz 10.2 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 126,
+          "y0": 0.7861,
+          "y1": 0.9451
+        },
+        {
+          "page": 127,
+          "y0": 0.0392,
+          "y1": 0.0806
+        }
+      ],
+      "keyPage": 133
+    }
+  },
+  {
+    "id": "QM-R10-Q10.3-1",
+    "node": "R10",
+    "unit": "Reading 10: Simple Linear Regression",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 10 · Module Quiz 10.3 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 130,
+          "y0": 0.6268,
+          "y1": 0.7624
+        }
+      ],
+      "keyPage": 133
+    }
+  },
+  {
+    "id": "QM-R10-Q10.3-2",
+    "node": "R10",
+    "unit": "Reading 10: Simple Linear Regression",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 10 · Module Quiz 10.3 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 130,
+          "y0": 0.7548,
+          "y1": 0.8956
+        }
+      ],
+      "keyPage": 133
+    }
+  }
+]

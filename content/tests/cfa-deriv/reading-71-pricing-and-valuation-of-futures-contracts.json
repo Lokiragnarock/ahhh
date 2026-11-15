@@ -1,0 +1,54 @@
+[
+  {
+    "id": "DER-R71-Q71.1-1",
+    "node": "R71",
+    "unit": "Reading 71: Pricing and Valuation of Futures Contracts",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 71 · Module Quiz 71.1 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 203,
+          "y0": 0.3074,
+          "y1": 0.4088
+        }
+      ],
+      "keyPage": 204
+    }
+  },
+  {
+    "id": "DER-R71-Q71.1-2",
+    "node": "R71",
+    "unit": "Reading 71: Pricing and Valuation of Futures Contracts",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 71 · Module Quiz 71.1 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 203,
+          "y0": 0.4013,
+          "y1": 0.5231
+        }
+      ],
+      "keyPage": 204
+    }
+  }
+]

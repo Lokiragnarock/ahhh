@@ -1,0 +1,381 @@
+[
+  {
+    "id": "FSA-R35-Q35.1-1",
+    "node": "R35",
+    "unit": "Reading 35: Analysis of Income Taxes",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 35 · Module Quiz 35.1 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 166,
+          "y0": 0.3273,
+          "y1": 0.4126
+        }
+      ],
+      "keyPage": 179
+    }
+  },
+  {
+    "id": "FSA-R35-Q35.1-2",
+    "node": "R35",
+    "unit": "Reading 35: Analysis of Income Taxes",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 35 · Module Quiz 35.1 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 166,
+          "y0": 0.405,
+          "y1": 0.5055
+        }
+      ],
+      "keyPage": 179
+    }
+  },
+  {
+    "id": "FSA-R35-Q35.1-3",
+    "node": "R35",
+    "unit": "Reading 35: Analysis of Income Taxes",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 35 · Module Quiz 35.1 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 166,
+          "y0": 0.4979,
+          "y1": 0.6335
+        }
+      ],
+      "keyPage": 179
+    }
+  },
+  {
+    "id": "FSA-R35-Q35.1-4",
+    "node": "R35",
+    "unit": "Reading 35: Analysis of Income Taxes",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 35 · Module Quiz 35.1 · Question 4",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 166,
+          "y0": 0.6259,
+          "y1": 0.7595
+        }
+      ],
+      "keyPage": 179
+    }
+  },
+  {
+    "id": "FSA-R35-Q35.1-5",
+    "node": "R35",
+    "unit": "Reading 35: Analysis of Income Taxes",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 35 · Module Quiz 35.1 · Question 5",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 166,
+          "y0": 0.752,
+          "y1": 0.9451
+        },
+        {
+          "page": 167,
+          "y0": 0.1975,
+          "y1": 0.3084
+        }
+      ],
+      "keyPage": 179
+    }
+  },
+  {
+    "id": "FSA-R35-Q35.1-6",
+    "node": "R35",
+    "unit": "Reading 35: Analysis of Income Taxes",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 35 · Module Quiz 35.1 · Question 6",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 167,
+          "y0": 0.3008,
+          "y1": 0.3972
+        }
+      ],
+      "keyPage": 179
+    }
+  },
+  {
+    "id": "FSA-R35-Q35.2-1",
+    "node": "R35",
+    "unit": "Reading 35: Analysis of Income Taxes",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 35 · Module Quiz 35.2 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 171,
+          "y0": 0.7292,
+          "y1": 0.8297
+        }
+      ],
+      "keyPage": 179
+    }
+  },
+  {
+    "id": "FSA-R35-Q35.2-2",
+    "node": "R35",
+    "unit": "Reading 35: Analysis of Income Taxes",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 35 · Module Quiz 35.2 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 171,
+          "y0": 0.8221,
+          "y1": 0.9488
+        },
+        {
+          "page": 172,
+          "y0": 0.0392,
+          "y1": 0.0866
+        }
+      ],
+      "keyPage": 179
+    }
+  },
+  {
+    "id": "FSA-R35-Q35.2-3",
+    "node": "R35",
+    "unit": "Reading 35: Analysis of Income Taxes",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 35 · Module Quiz 35.2 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 172,
+          "y0": 0.079,
+          "y1": 0.1956
+        }
+      ],
+      "keyPage": 179
+    }
+  },
+  {
+    "id": "FSA-R35-Q35.2-4",
+    "node": "R35",
+    "unit": "Reading 35: Analysis of Income Taxes",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 35 · Module Quiz 35.2 · Question 4",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 172,
+          "y0": 0.188,
+          "y1": 0.3508
+        }
+      ],
+      "keyPage": 179
+    }
+  },
+  {
+    "id": "FSA-R35-Q35.3-1",
+    "node": "R35",
+    "unit": "Reading 35: Analysis of Income Taxes",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 35 · Module Quiz 35.3 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 175,
+          "y0": 0.8884,
+          "y1": 0.9507
+        },
+        {
+          "page": 176,
+          "y0": 0.0392,
+          "y1": 0.0866
+        }
+      ],
+      "keyPage": 180
+    }
+  },
+  {
+    "id": "FSA-R35-Q35.3-2",
+    "node": "R35",
+    "unit": "Reading 35: Analysis of Income Taxes",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 35 · Module Quiz 35.3 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 176,
+          "y0": 0.079,
+          "y1": 0.2117
+        }
+      ],
+      "keyPage": 180
+    }
+  },
+  {
+    "id": "FSA-R35-Q35.3-3",
+    "node": "R35",
+    "unit": "Reading 35: Analysis of Income Taxes",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 35 · Module Quiz 35.3 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 176,
+          "y0": 0.2041,
+          "y1": 0.6704
+        }
+      ],
+      "keyPage": 180
+    }
+  },
+  {
+    "id": "FSA-R35-Q35.3-4",
+    "node": "R35",
+    "unit": "Reading 35: Analysis of Income Taxes",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 35 · Module Quiz 35.3 · Question 4",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 176,
+          "y0": 0.6629,
+          "y1": 0.7847
+        }
+      ],
+      "keyPage": 180
+    }
+  }
+]

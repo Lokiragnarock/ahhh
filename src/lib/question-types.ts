@@ -26,6 +26,9 @@ export interface Question {
   nodeTitle?: string; // node name when the subject has no topic notes yet
   alsoNodes?: { id: string; title?: string }[]; // extra nodes this question also counts towards
   source?: string; // where an imported question came from
+  // CFA module-quiz questions: the question lives in the student's own PDF.
+  // Only page coordinates are stored here, never any question text.
+  pdf?: PdfRef;
 }
 
 export type QuestionFormat = "single" | "qc" | "multi" | "numeric" | "fraction";
@@ -135,4 +138,10 @@ export function snippet(markdown: string, max = 180): string {
     .replace(/\s+/g, " ")
     .trim();
   return plain.length > max ? plain.slice(0, max - 1) + "…" : plain;
+}
+
+export interface PdfRef {
+  book: string;
+  boxes: { page: number; y0: number; y1: number }[]; // page is 1-based; y0/y1 are fractions of page height
+  keyPage: number;
 }

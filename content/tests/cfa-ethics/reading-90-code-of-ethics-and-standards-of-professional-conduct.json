@@ -1,0 +1,85 @@
+[
+  {
+    "id": "ETH-R90-Q90.1-1",
+    "node": "R90",
+    "unit": "Reading 90: Code of Ethics and Standards of Professional Conduct",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 90 · Module Quiz 90.1 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 164,
+          "y0": 0.6193,
+          "y1": 0.7377
+        }
+      ],
+      "keyPage": 165
+    }
+  },
+  {
+    "id": "ETH-R90-Q90.1-2",
+    "node": "R90",
+    "unit": "Reading 90: Code of Ethics and Standards of Professional Conduct",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 90 · Module Quiz 90.1 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 164,
+          "y0": 0.7302,
+          "y1": 0.8306
+        }
+      ],
+      "keyPage": 165
+    }
+  },
+  {
+    "id": "ETH-R90-Q90.1-3",
+    "node": "R90",
+    "unit": "Reading 90: Code of Ethics and Standards of Professional Conduct",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 90 · Module Quiz 90.1 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 164,
+          "y0": 0.823,
+          "y1": 0.9451
+        },
+        {
+          "page": 165,
+          "y0": 0.0392,
+          "y1": 0.0899
+        }
+      ],
+      "keyPage": 165
+    }
+  }
+]

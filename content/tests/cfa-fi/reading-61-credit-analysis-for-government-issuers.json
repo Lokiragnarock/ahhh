@@ -1,0 +1,54 @@
+[
+  {
+    "id": "FI-R61-Q61.1-1",
+    "node": "R61",
+    "unit": "Reading 61: Credit Analysis for Government Issuers",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 61 · Module Quiz 61.1 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 131,
+          "y0": 0.2695,
+          "y1": 0.37
+        }
+      ],
+      "keyPage": 131
+    }
+  },
+  {
+    "id": "FI-R61-Q61.1-2",
+    "node": "R61",
+    "unit": "Reading 61: Credit Analysis for Government Issuers",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 61 · Module Quiz 61.1 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 131,
+          "y0": 0.3624,
+          "y1": 0.4852
+        }
+      ],
+      "keyPage": 131
+    }
+  }
+]

@@ -1,0 +1,293 @@
+[
+  {
+    "id": "EQ-R39-Q39.1,39.2-1",
+    "node": "R39",
+    "unit": "Reading 39: Market Organization and Structure",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 39 · Module Quiz 39.1,39.2 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 249,
+          "y0": 0.2098,
+          "y1": 0.3112
+        }
+      ],
+      "keyPage": 261
+    }
+  },
+  {
+    "id": "EQ-R39-Q39.1,39.2-2",
+    "node": "R39",
+    "unit": "Reading 39: Market Organization and Structure",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 39 · Module Quiz 39.1,39.2 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 249,
+          "y0": 0.3036,
+          "y1": 0.4202
+        }
+      ],
+      "keyPage": 261
+    }
+  },
+  {
+    "id": "EQ-R39-Q39.1,39.2-3",
+    "node": "R39",
+    "unit": "Reading 39: Market Organization and Structure",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 39 · Module Quiz 39.1,39.2 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 249,
+          "y0": 0.4126,
+          "y1": 0.514
+        }
+      ],
+      "keyPage": 261
+    }
+  },
+  {
+    "id": "EQ-R39-Q39.1,39.2-4",
+    "node": "R39",
+    "unit": "Reading 39: Market Organization and Structure",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 39 · Module Quiz 39.1,39.2 · Question 4",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 249,
+          "y0": 0.5065,
+          "y1": 0.5908
+        }
+      ],
+      "keyPage": 261
+    }
+  },
+  {
+    "id": "EQ-R39-Q39.1,39.2-5",
+    "node": "R39",
+    "unit": "Reading 39: Market Organization and Structure",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 39 · Module Quiz 39.1,39.2 · Question 5",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 249,
+          "y0": 0.5832,
+          "y1": 0.7451
+        }
+      ],
+      "keyPage": 261
+    }
+  },
+  {
+    "id": "EQ-R39-Q39.3-1",
+    "node": "R39",
+    "unit": "Reading 39: Market Organization and Structure",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 39 · Module Quiz 39.3 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 257,
+          "y0": 0.8117,
+          "y1": 0.9131
+        }
+      ],
+      "keyPage": 262
+    }
+  },
+  {
+    "id": "EQ-R39-Q39.3-2",
+    "node": "R39",
+    "unit": "Reading 39: Market Organization and Structure",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 39 · Module Quiz 39.3 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 257,
+          "y0": 0.9055,
+          "y1": 0.9516
+        },
+        {
+          "page": 258,
+          "y0": 0.0392,
+          "y1": 0.0866
+        }
+      ],
+      "keyPage": 262
+    }
+  },
+  {
+    "id": "EQ-R39-Q39.3-3",
+    "node": "R39",
+    "unit": "Reading 39: Market Organization and Structure",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 39 · Module Quiz 39.3 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 258,
+          "y0": 0.079,
+          "y1": 0.1633
+        }
+      ],
+      "keyPage": 262
+    }
+  },
+  {
+    "id": "EQ-R39-Q39.3-4",
+    "node": "R39",
+    "unit": "Reading 39: Market Organization and Structure",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 39 · Module Quiz 39.3 · Question 4",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 258,
+          "y0": 0.1558,
+          "y1": 0.2572
+        }
+      ],
+      "keyPage": 262
+    }
+  },
+  {
+    "id": "EQ-R39-Q39.3-5",
+    "node": "R39",
+    "unit": "Reading 39: Market Organization and Structure",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 39 · Module Quiz 39.3 · Question 5",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 258,
+          "y0": 0.2496,
+          "y1": 0.369
+        }
+      ],
+      "keyPage": 262
+    }
+  },
+  {
+    "id": "EQ-R39-Q39.3-6",
+    "node": "R39",
+    "unit": "Reading 39: Market Organization and Structure",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 39 · Module Quiz 39.3 · Question 6",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 258,
+          "y0": 0.3614,
+          "y1": 0.4681
+        }
+      ],
+      "keyPage": 262
+    }
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "QM-R3-Q3.1-1",
+    "node": "R3",
+    "unit": "Reading 3: Statistical Measures of Asset Returns",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 3 · Module Quiz 3.1 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 53,
+          "y0": 0.3605,
+          "y1": 0.4572
+        }
+      ],
+      "keyPage": 62
+    }
+  },
+  {
+    "id": "QM-R3-Q3.1-2",
+    "node": "R3",
+    "unit": "Reading 3: Statistical Measures of Asset Returns",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 3 · Module Quiz 3.1 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 53,
+          "y0": 0.4496,
+          "y1": 0.6012
+        }
+      ],
+      "keyPage": 62
+    }
+  },
+  {
+    "id": "QM-R3-Q3.1-3",
+    "node": "R3",
+    "unit": "Reading 3: Statistical Measures of Asset Returns",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 3 · Module Quiz 3.1 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 53,
+          "y0": 0.5937,
+          "y1": 0.7745
+        }
+      ],
+      "keyPage": 62
+    }
+  },
+  {
+    "id": "QM-R3-Q3.2-1",
+    "node": "R3",
+    "unit": "Reading 3: Statistical Measures of Asset Returns",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 3 · Module Quiz 3.2 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 60,
+          "y0": 0.3719,
+          "y1": 0.4685
+        }
+      ],
+      "keyPage": 63
+    }
+  },
+  {
+    "id": "QM-R3-Q3.2-2",
+    "node": "R3",
+    "unit": "Reading 3: Statistical Measures of Asset Returns",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 3 · Module Quiz 3.2 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 60,
+          "y0": 0.461,
+          "y1": 0.5738
+        }
+      ],
+      "keyPage": 63
+    }
+  },
+  {
+    "id": "QM-R3-Q3.2-3",
+    "node": "R3",
+    "unit": "Reading 3: Statistical Measures of Asset Returns",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 3 · Module Quiz 3.2 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 60,
+          "y0": 0.5662,
+          "y1": 0.7193
+        }
+      ],
+      "keyPage": 63
+    }
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "CORP-R22-Q22.1-1",
+    "node": "R22",
+    "unit": "Reading 22: Corporate Governance: Conflicts, Mechanisms, Risks, and Benefits",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 22 · Module Quiz 22.1 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 245,
+          "y0": 0.1757,
+          "y1": 0.2733
+        }
+      ],
+      "keyPage": 246
+    }
+  },
+  {
+    "id": "CORP-R22-Q22.1-2",
+    "node": "R22",
+    "unit": "Reading 22: Corporate Governance: Conflicts, Mechanisms, Risks, and Benefits",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 22 · Module Quiz 22.1 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 245,
+          "y0": 0.2657,
+          "y1": 0.3624
+        }
+      ],
+      "keyPage": 246
+    }
+  },
+  {
+    "id": "CORP-R22-Q22.1-3",
+    "node": "R22",
+    "unit": "Reading 22: Corporate Governance: Conflicts, Mechanisms, Risks, and Benefits",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 22 · Module Quiz 22.1 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 245,
+          "y0": 0.3548,
+          "y1": 0.4728
+        }
+      ],
+      "keyPage": 246
+    }
+  }
+]

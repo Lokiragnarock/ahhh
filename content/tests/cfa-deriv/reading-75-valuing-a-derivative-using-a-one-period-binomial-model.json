@@ -1,0 +1,80 @@
+[
+  {
+    "id": "DER-R75-Q75.1-1",
+    "node": "R75",
+    "unit": "Reading 75: Valuing a Derivative Using a One-Period Binomial Model",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 75 · Module Quiz 75.1 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 227,
+          "y0": 0.1406,
+          "y1": 0.2761
+        }
+      ],
+      "keyPage": 228
+    }
+  },
+  {
+    "id": "DER-R75-Q75.1-2",
+    "node": "R75",
+    "unit": "Reading 75: Valuing a Derivative Using a One-Period Binomial Model",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 75 · Module Quiz 75.1 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 227,
+          "y0": 0.2686,
+          "y1": 0.37
+        }
+      ],
+      "keyPage": 228
+    }
+  },
+  {
+    "id": "DER-R75-Q75.1-3",
+    "node": "R75",
+    "unit": "Reading 75: Valuing a Derivative Using a One-Period Binomial Model",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 75 · Module Quiz 75.1 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 227,
+          "y0": 0.3624,
+          "y1": 0.4842
+        }
+      ],
+      "keyPage": 228
+    }
+  }
+]

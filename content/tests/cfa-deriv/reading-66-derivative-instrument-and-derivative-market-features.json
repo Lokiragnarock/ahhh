@@ -1,0 +1,54 @@
+[
+  {
+    "id": "DER-R66-Q66.1-1",
+    "node": "R66",
+    "unit": "Reading 66: Derivative Instrument and Derivative Market Features",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 66 · Module Quiz 66.1 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 170,
+          "y0": 0.6989,
+          "y1": 0.8003
+        }
+      ],
+      "keyPage": 171
+    }
+  },
+  {
+    "id": "DER-R66-Q66.1-2",
+    "node": "R66",
+    "unit": "Reading 66: Derivative Instrument and Derivative Market Features",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 66 · Module Quiz 66.1 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 170,
+          "y0": 0.7927,
+          "y1": 0.9145
+        }
+      ],
+      "keyPage": 171
+    }
+  }
+]

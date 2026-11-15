@@ -28,6 +28,16 @@ export function isValidSubjectSlug(slug: string | null | undefined): slug is str
 const LABEL_OVERRIDES: Record<string, string> = {
   taxation: "Taxation Law",
   ...Object.fromEntries(Object.values(TRACKS).flatMap((t) => t.sections.map((s) => [s.slug, s.label]))),
+  "cfa-quant": "CFA L1 · Quant",
+  "cfa-econ": "CFA L1 · Economics",
+  "cfa-corp": "CFA L1 · Corporate Issuers",
+  "cfa-fsa": "CFA L1 · FSA",
+  "cfa-equity": "CFA L1 · Equity",
+  "cfa-fi": "CFA L1 · Fixed Income",
+  "cfa-deriv": "CFA L1 · Derivatives",
+  "cfa-alts": "CFA L1 · Alternatives",
+  "cfa-pm": "CFA L1 · Portfolio Management",
+  "cfa-ethics": "CFA L1 · Ethics",
 };
 const ACRONYM_WORDS = new Set([
   "sapm",
@@ -55,6 +65,7 @@ export const SUBJECT_GROUPS = [
   { key: "sem6", label: "Sem 6" },
   { key: "sem5", label: "Sem 5" },
   { key: "other", label: "Other" },
+  { key: "cfa", label: "CFA L1" },
 ] as const;
 export type SubjectGroupKey = (typeof SUBJECT_GROUPS)[number]["key"];
 
@@ -72,6 +83,16 @@ const SUBJECT_GROUP_MAP: Record<string, SubjectGroupKey> = {
   "international-marketing": "sem5",
   "retail-management": "sem5",
   psychology: "other",
+  "cfa-quant": "cfa",
+  "cfa-econ": "cfa",
+  "cfa-corp": "cfa",
+  "cfa-fsa": "cfa",
+  "cfa-equity": "cfa",
+  "cfa-fi": "cfa",
+  "cfa-deriv": "cfa",
+  "cfa-alts": "cfa",
+  "cfa-pm": "cfa",
+  "cfa-ethics": "cfa",
 };
 
 export function hasSubjectGroup(slug: string): boolean {

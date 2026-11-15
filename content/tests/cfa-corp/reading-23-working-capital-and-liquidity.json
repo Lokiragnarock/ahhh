@@ -1,0 +1,132 @@
+[
+  {
+    "id": "CORP-R23-Q23.1-1",
+    "node": "R23",
+    "unit": "Reading 23: Working Capital and Liquidity",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 23 · Module Quiz 23.1 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 253,
+          "y0": 0.4382,
+          "y1": 0.5349
+        }
+      ],
+      "keyPage": 254
+    }
+  },
+  {
+    "id": "CORP-R23-Q23.1-2",
+    "node": "R23",
+    "unit": "Reading 23: Working Capital and Liquidity",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 23 · Module Quiz 23.1 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 253,
+          "y0": 0.5273,
+          "y1": 0.6401
+        }
+      ],
+      "keyPage": 254
+    }
+  },
+  {
+    "id": "CORP-R23-Q23.1-3",
+    "node": "R23",
+    "unit": "Reading 23: Working Capital and Liquidity",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 23 · Module Quiz 23.1 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 253,
+          "y0": 0.6325,
+          "y1": 0.7131
+        }
+      ],
+      "keyPage": 254
+    }
+  },
+  {
+    "id": "CORP-R23-Q23.1-4",
+    "node": "R23",
+    "unit": "Reading 23: Working Capital and Liquidity",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 23 · Module Quiz 23.1 · Question 4",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 253,
+          "y0": 0.7055,
+          "y1": 0.787
+        }
+      ],
+      "keyPage": 254
+    }
+  },
+  {
+    "id": "CORP-R23-Q23.1-5",
+    "node": "R23",
+    "unit": "Reading 23: Working Capital and Liquidity",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 23 · Module Quiz 23.1 · Question 5",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 253,
+          "y0": 0.7794,
+          "y1": 0.8975
+        }
+      ],
+      "keyPage": 254
+    }
+  }
+]

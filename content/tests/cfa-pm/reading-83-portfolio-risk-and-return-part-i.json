@@ -1,0 +1,303 @@
+[
+  {
+    "id": "PM-R83-Q83.1-1",
+    "node": "R83",
+    "unit": "Reading 83: Portfolio Risk and Return: Part I",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 83 · Module Quiz 83.1 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 67,
+          "y0": 0.2278,
+          "y1": 0.3122
+        }
+      ],
+      "keyPage": 80
+    }
+  },
+  {
+    "id": "PM-R83-Q83.1-2",
+    "node": "R83",
+    "unit": "Reading 83: Portfolio Risk and Return: Part I",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 83 · Module Quiz 83.1 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 67,
+          "y0": 0.3046,
+          "y1": 0.4181
+        }
+      ],
+      "keyPage": 80
+    }
+  },
+  {
+    "id": "PM-R83-Q83.2-1",
+    "node": "R83",
+    "unit": "Reading 83: Portfolio Risk and Return: Part I",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 83 · Module Quiz 83.2 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 70,
+          "y0": 0.8629,
+          "y1": 0.9451
+        },
+        {
+          "page": 71,
+          "y0": 0.0392,
+          "y1": 0.0866
+        }
+      ],
+      "keyPage": 80
+    }
+  },
+  {
+    "id": "PM-R83-Q83.2-2",
+    "node": "R83",
+    "unit": "Reading 83: Portfolio Risk and Return: Part I",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 83 · Module Quiz 83.2 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 71,
+          "y0": 0.079,
+          "y1": 0.1754
+        }
+      ],
+      "keyPage": 80
+    }
+  },
+  {
+    "id": "PM-R83-Q83.3-1",
+    "node": "R83",
+    "unit": "Reading 83: Portfolio Risk and Return: Part I",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 83 · Module Quiz 83.3 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 74,
+          "y0": 0.3975,
+          "y1": 0.4979
+        }
+      ],
+      "keyPage": 80
+    }
+  },
+  {
+    "id": "PM-R83-Q83.3-2",
+    "node": "R83",
+    "unit": "Reading 83: Portfolio Risk and Return: Part I",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 83 · Module Quiz 83.3 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 74,
+          "y0": 0.4904,
+          "y1": 0.5918
+        }
+      ],
+      "keyPage": 80
+    }
+  },
+  {
+    "id": "PM-R83-Q83.3-3",
+    "node": "R83",
+    "unit": "Reading 83: Portfolio Risk and Return: Part I",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 83 · Module Quiz 83.3 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 74,
+          "y0": 0.5842,
+          "y1": 0.6866
+        }
+      ],
+      "keyPage": 80
+    }
+  },
+  {
+    "id": "PM-R83-Q83.3-4",
+    "node": "R83",
+    "unit": "Reading 83: Portfolio Risk and Return: Part I",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 83 · Module Quiz 83.3 · Question 4",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 74,
+          "y0": 0.679,
+          "y1": 0.7956
+        }
+      ],
+      "keyPage": 80
+    }
+  },
+  {
+    "id": "PM-R83-Q83.3-5",
+    "node": "R83",
+    "unit": "Reading 83: Portfolio Risk and Return: Part I",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 83 · Module Quiz 83.3 · Question 5",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 74,
+          "y0": 0.788,
+          "y1": 0.9451
+        },
+        {
+          "page": 75,
+          "y0": 0.0392,
+          "y1": 0.0807
+        }
+      ],
+      "keyPage": 80
+    }
+  },
+  {
+    "id": "PM-R83-Q83.4-1",
+    "node": "R83",
+    "unit": "Reading 83: Portfolio Risk and Return: Part I",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 83 · Module Quiz 83.4 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 77,
+          "y0": 0.8458,
+          "y1": 0.9451
+        },
+        {
+          "page": 78,
+          "y0": 0.0392,
+          "y1": 0.1036
+        }
+      ],
+      "keyPage": 81
+    }
+  },
+  {
+    "id": "PM-R83-Q83.4-2",
+    "node": "R83",
+    "unit": "Reading 83: Portfolio Risk and Return: Part I",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 83 · Module Quiz 83.4 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 78,
+          "y0": 0.096,
+          "y1": 0.2255
+        }
+      ],
+      "keyPage": 81
+    }
+  }
+]

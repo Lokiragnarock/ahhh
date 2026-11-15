@@ -1,0 +1,80 @@
+[
+  {
+    "id": "FI-R64-Q64.1-1",
+    "node": "R64",
+    "unit": "Reading 64: Asset-Backed Security (ABS) Instrument and Market Features",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 64 · Module Quiz 64.1 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 152,
+          "y0": 0.0667,
+          "y1": 0.151
+        }
+      ],
+      "keyPage": 153
+    }
+  },
+  {
+    "id": "FI-R64-Q64.1-2",
+    "node": "R64",
+    "unit": "Reading 64: Asset-Backed Security (ABS) Instrument and Market Features",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 64 · Module Quiz 64.1 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 152,
+          "y0": 0.1434,
+          "y1": 0.2449
+        }
+      ],
+      "keyPage": 153
+    }
+  },
+  {
+    "id": "FI-R64-Q64.1-3",
+    "node": "R64",
+    "unit": "Reading 64: Asset-Backed Security (ABS) Instrument and Market Features",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 64 · Module Quiz 64.1 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 152,
+          "y0": 0.2373,
+          "y1": 0.343
+        }
+      ],
+      "keyPage": 153
+    }
+  }
+]

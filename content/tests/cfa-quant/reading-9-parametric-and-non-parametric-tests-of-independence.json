@@ -1,0 +1,80 @@
+[
+  {
+    "id": "QM-R9-Q9.1-1",
+    "node": "R9",
+    "unit": "Reading 9: Parametric and Non-Parametric Tests of Independence",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 9 · Module Quiz 9.1 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 112,
+          "y0": 0.5813,
+          "y1": 0.678
+        }
+      ],
+      "keyPage": 113
+    }
+  },
+  {
+    "id": "QM-R9-Q9.1-2",
+    "node": "R9",
+    "unit": "Reading 9: Parametric and Non-Parametric Tests of Independence",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 9 · Module Quiz 9.1 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 112,
+          "y0": 0.6704,
+          "y1": 0.769
+        }
+      ],
+      "keyPage": 113
+    }
+  },
+  {
+    "id": "QM-R9-Q9.1-3",
+    "node": "R9",
+    "unit": "Reading 9: Parametric and Non-Parametric Tests of Independence",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 9 · Module Quiz 9.1 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 112,
+          "y0": 0.7614,
+          "y1": 0.8795
+        }
+      ],
+      "keyPage": 113
+    }
+  }
+]

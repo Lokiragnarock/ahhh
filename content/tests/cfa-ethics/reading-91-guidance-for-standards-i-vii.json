@@ -1,0 +1,594 @@
+[
+  {
+    "id": "ETH-R91-Q91.1,91.2,91.3-1",
+    "node": "R91",
+    "unit": "Reading 91: Guidance for Standards I–VII",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 91 · Module Quiz 91.1,91.2,91.3 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 173,
+          "y0": 0.3178,
+          "y1": 0.4344
+        }
+      ],
+      "keyPage": 191
+    }
+  },
+  {
+    "id": "ETH-R91-Q91.1,91.2,91.3-2",
+    "node": "R91",
+    "unit": "Reading 91: Guidance for Standards I–VII",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 91 · Module Quiz 91.1,91.2,91.3 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 173,
+          "y0": 0.4268,
+          "y1": 0.5633
+        }
+      ],
+      "keyPage": 191
+    }
+  },
+  {
+    "id": "ETH-R91-Q91.1,91.2,91.3-3",
+    "node": "R91",
+    "unit": "Reading 91: Guidance for Standards I–VII",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 91 · Module Quiz 91.1,91.2,91.3 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 173,
+          "y0": 0.5558,
+          "y1": 0.6723
+        }
+      ],
+      "keyPage": 191
+    }
+  },
+  {
+    "id": "ETH-R91-Q91.1,91.2,91.3-4",
+    "node": "R91",
+    "unit": "Reading 91: Guidance for Standards I–VII",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 91 · Module Quiz 91.1,91.2,91.3 · Question 4",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 173,
+          "y0": 0.6648,
+          "y1": 0.7662
+        }
+      ],
+      "keyPage": 191
+    }
+  },
+  {
+    "id": "ETH-R91-Q91.1,91.2,91.3-5",
+    "node": "R91",
+    "unit": "Reading 91: Guidance for Standards I–VII",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 91 · Module Quiz 91.1,91.2,91.3 · Question 5",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 173,
+          "y0": 0.7586,
+          "y1": 0.9235
+        }
+      ],
+      "keyPage": 191
+    }
+  },
+  {
+    "id": "ETH-R91-Q91.1,91.2,91.3-6",
+    "node": "R91",
+    "unit": "Reading 91: Guidance for Standards I–VII",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 91 · Module Quiz 91.1,91.2,91.3 · Question 6",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 173,
+          "y0": 0.9159,
+          "y1": 0.9583
+        },
+        {
+          "page": 174,
+          "y0": 0.0392,
+          "y1": 0.1688
+        }
+      ],
+      "keyPage": 191
+    }
+  },
+  {
+    "id": "ETH-R91-Q91.4,91.5-1",
+    "node": "R91",
+    "unit": "Reading 91: Guidance for Standards I–VII",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 91 · Module Quiz 91.4,91.5 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 178,
+          "y0": 0.6268,
+          "y1": 0.7283
+        }
+      ],
+      "keyPage": 192
+    }
+  },
+  {
+    "id": "ETH-R91-Q91.4,91.5-2",
+    "node": "R91",
+    "unit": "Reading 91: Guidance for Standards I–VII",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 91 · Module Quiz 91.4,91.5 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 178,
+          "y0": 0.7207,
+          "y1": 0.8733
+        }
+      ],
+      "keyPage": 192
+    }
+  },
+  {
+    "id": "ETH-R91-Q91.4,91.5-3",
+    "node": "R91",
+    "unit": "Reading 91: Guidance for Standards I–VII",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 91 · Module Quiz 91.4,91.5 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 178,
+          "y0": 0.8657,
+          "y1": 0.9451
+        },
+        {
+          "page": 179,
+          "y0": 0.0392,
+          "y1": 0.1216
+        }
+      ],
+      "keyPage": 192
+    }
+  },
+  {
+    "id": "ETH-R91-Q91.4,91.5-4",
+    "node": "R91",
+    "unit": "Reading 91: Guidance for Standards I–VII",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 91 · Module Quiz 91.4,91.5 · Question 4",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 179,
+          "y0": 0.1141,
+          "y1": 0.2496
+        }
+      ],
+      "keyPage": 192
+    }
+  },
+  {
+    "id": "ETH-R91-Q91.4,91.5-5",
+    "node": "R91",
+    "unit": "Reading 91: Guidance for Standards I–VII",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 91 · Module Quiz 91.4,91.5 · Question 5",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 179,
+          "y0": 0.242,
+          "y1": 0.4541
+        }
+      ],
+      "keyPage": 192
+    }
+  },
+  {
+    "id": "ETH-R91-Q91.6,91.7-1",
+    "node": "R91",
+    "unit": "Reading 91: Guidance for Standards I–VII",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 91 · Module Quiz 91.6,91.7 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 185,
+          "y0": 0.6941,
+          "y1": 0.861
+        }
+      ],
+      "keyPage": 193
+    }
+  },
+  {
+    "id": "ETH-R91-Q91.6,91.7-2",
+    "node": "R91",
+    "unit": "Reading 91: Guidance for Standards I–VII",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 91 · Module Quiz 91.6,91.7 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 185,
+          "y0": 0.8534,
+          "y1": 0.9451
+        },
+        {
+          "page": 186,
+          "y0": 0.0392,
+          "y1": 0.1216
+        }
+      ],
+      "keyPage": 193
+    }
+  },
+  {
+    "id": "ETH-R91-Q91.6,91.7-3",
+    "node": "R91",
+    "unit": "Reading 91: Guidance for Standards I–VII",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 91 · Module Quiz 91.6,91.7 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 186,
+          "y0": 0.1141,
+          "y1": 0.2686
+        }
+      ],
+      "keyPage": 193
+    }
+  },
+  {
+    "id": "ETH-R91-Q91.6,91.7-4",
+    "node": "R91",
+    "unit": "Reading 91: Guidance for Standards I–VII",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 91 · Module Quiz 91.6,91.7 · Question 4",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 186,
+          "y0": 0.261,
+          "y1": 0.4126
+        }
+      ],
+      "keyPage": 193
+    }
+  },
+  {
+    "id": "ETH-R91-Q91.6,91.7-5",
+    "node": "R91",
+    "unit": "Reading 91: Guidance for Standards I–VII",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 91 · Module Quiz 91.6,91.7 · Question 5",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 186,
+          "y0": 0.405,
+          "y1": 0.6041
+        }
+      ],
+      "keyPage": 193
+    }
+  },
+  {
+    "id": "ETH-R91-Q91.6,91.7-6",
+    "node": "R91",
+    "unit": "Reading 91: Guidance for Standards I–VII",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 91 · Module Quiz 91.6,91.7 · Question 6",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 186,
+          "y0": 0.5965,
+          "y1": 0.71
+        }
+      ],
+      "keyPage": 193
+    }
+  },
+  {
+    "id": "ETH-R91-Q91.8,91.9-1",
+    "node": "R91",
+    "unit": "Reading 91: Guidance for Standards I–VII",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 91 · Module Quiz 91.8,91.9 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 190,
+          "y0": 0.26,
+          "y1": 0.46
+        }
+      ],
+      "keyPage": 193
+    }
+  },
+  {
+    "id": "ETH-R91-Q91.8,91.9-2",
+    "node": "R91",
+    "unit": "Reading 91: Guidance for Standards I–VII",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 91 · Module Quiz 91.8,91.9 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 190,
+          "y0": 0.4524,
+          "y1": 0.6012
+        }
+      ],
+      "keyPage": 193
+    }
+  },
+  {
+    "id": "ETH-R91-Q91.8,91.9-3",
+    "node": "R91",
+    "unit": "Reading 91: Guidance for Standards I–VII",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 91 · Module Quiz 91.8,91.9 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 190,
+          "y0": 0.5937,
+          "y1": 0.8268
+        }
+      ],
+      "keyPage": 193
+    }
+  },
+  {
+    "id": "ETH-R91-Q91.8,91.9-4",
+    "node": "R91",
+    "unit": "Reading 91: Guidance for Standards I–VII",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 91 · Module Quiz 91.8,91.9 · Question 4",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 190,
+          "y0": 0.8193,
+          "y1": 0.9469
+        },
+        {
+          "page": 191,
+          "y0": 0.0392,
+          "y1": 0.0866
+        }
+      ],
+      "keyPage": 193
+    }
+  },
+  {
+    "id": "ETH-R91-Q91.8,91.9-5",
+    "node": "R91",
+    "unit": "Reading 91: Guidance for Standards I–VII",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 91 · Module Quiz 91.8,91.9 · Question 5",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 191,
+          "y0": 0.079,
+          "y1": 0.3202
+        }
+      ],
+      "keyPage": 193
+    }
+  }
+]

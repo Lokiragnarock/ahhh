@@ -1,0 +1,54 @@
+[
+  {
+    "id": "QM-R4-Q4.1-1",
+    "node": "R4",
+    "unit": "Reading 4: Probability Trees and Conditional Expectations",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 4 · Module Quiz 4.1 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 68,
+          "y0": 0.1615,
+          "y1": 0.351
+        }
+      ],
+      "keyPage": 69
+    }
+  },
+  {
+    "id": "QM-R4-Q4.1-2",
+    "node": "R4",
+    "unit": "Reading 4: Probability Trees and Conditional Expectations",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 4 · Module Quiz 4.1 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 68,
+          "y0": 0.3434,
+          "y1": 0.5098
+        }
+      ],
+      "keyPage": 69
+    }
+  }
+]

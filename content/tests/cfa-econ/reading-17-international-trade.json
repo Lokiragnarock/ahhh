@@ -1,0 +1,137 @@
+[
+  {
+    "id": "ECON-R17-Q17.1-1",
+    "node": "R17",
+    "unit": "Reading 17: International Trade",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 17 · Module Quiz 17.1 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 203,
+          "y0": 0.8581,
+          "y1": 0.9451
+        },
+        {
+          "page": 204,
+          "y0": 0.0392,
+          "y1": 0.0686
+        }
+      ],
+      "keyPage": 205
+    }
+  },
+  {
+    "id": "ECON-R17-Q17.1-2",
+    "node": "R17",
+    "unit": "Reading 17: International Trade",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 17 · Module Quiz 17.1 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 204,
+          "y0": 0.061,
+          "y1": 0.1586
+        }
+      ],
+      "keyPage": 205
+    }
+  },
+  {
+    "id": "ECON-R17-Q17.1-3",
+    "node": "R17",
+    "unit": "Reading 17: International Trade",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 17 · Module Quiz 17.1 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 204,
+          "y0": 0.151,
+          "y1": 0.2477
+        }
+      ],
+      "keyPage": 205
+    }
+  },
+  {
+    "id": "ECON-R17-Q17.1-4",
+    "node": "R17",
+    "unit": "Reading 17: International Trade",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 17 · Module Quiz 17.1 · Question 4",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 204,
+          "y0": 0.2401,
+          "y1": 0.3207
+        }
+      ],
+      "keyPage": 205
+    }
+  },
+  {
+    "id": "ECON-R17-Q17.1-5",
+    "node": "R17",
+    "unit": "Reading 17: International Trade",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 17 · Module Quiz 17.1 · Question 5",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 204,
+          "y0": 0.3131,
+          "y1": 0.4473
+        }
+      ],
+      "keyPage": 205
+    }
+  }
+]

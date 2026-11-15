@@ -1,0 +1,163 @@
+[
+  {
+    "id": "FI-R55-Q55.1-1",
+    "node": "R55",
+    "unit": "Reading 55: The Term Structure of Interest Rates: Spot, Par, and Forward Curves",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 55 · Module Quiz 55.1 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 83,
+          "y0": 0.4496,
+          "y1": 0.5662
+        }
+      ],
+      "keyPage": 85
+    }
+  },
+  {
+    "id": "FI-R55-Q55.1-2",
+    "node": "R55",
+    "unit": "Reading 55: The Term Structure of Interest Rates: Spot, Par, and Forward Curves",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 55 · Module Quiz 55.1 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 83,
+          "y0": 0.5586,
+          "y1": 0.6439
+        }
+      ],
+      "keyPage": 85
+    }
+  },
+  {
+    "id": "FI-R55-Q55.1-3",
+    "node": "R55",
+    "unit": "Reading 55: The Term Structure of Interest Rates: Spot, Par, and Forward Curves",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 55 · Module Quiz 55.1 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 83,
+          "y0": 0.6363,
+          "y1": 0.7368
+        }
+      ],
+      "keyPage": 85
+    }
+  },
+  {
+    "id": "FI-R55-Q55.1-4",
+    "node": "R55",
+    "unit": "Reading 55: The Term Structure of Interest Rates: Spot, Par, and Forward Curves",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 55 · Module Quiz 55.1 · Question 4",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 83,
+          "y0": 0.7292,
+          "y1": 0.8306
+        }
+      ],
+      "keyPage": 85
+    }
+  },
+  {
+    "id": "FI-R55-Q55.1-5",
+    "node": "R55",
+    "unit": "Reading 55: The Term Structure of Interest Rates: Spot, Par, and Forward Curves",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 55 · Module Quiz 55.1 · Question 5",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 83,
+          "y0": 0.823,
+          "y1": 0.9451
+        },
+        {
+          "page": 84,
+          "y0": 0.0392,
+          "y1": 0.1245
+        }
+      ],
+      "keyPage": 85
+    }
+  },
+  {
+    "id": "FI-R55-Q55.1-6",
+    "node": "R55",
+    "unit": "Reading 55: The Term Structure of Interest Rates: Spot, Par, and Forward Curves",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 55 · Module Quiz 55.1 · Question 6",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 84,
+          "y0": 0.1169,
+          "y1": 0.2909
+        }
+      ],
+      "keyPage": 85
+    }
+  }
+]

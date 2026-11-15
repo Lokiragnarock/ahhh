@@ -1,0 +1,184 @@
+[
+  {
+    "id": "ECON-R14-Q14.1-1",
+    "node": "R14",
+    "unit": "Reading 14: Fiscal Policy",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 14 · Module Quiz 14.1 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 170,
+          "y0": 0.2913,
+          "y1": 0.3728
+        }
+      ],
+      "keyPage": 177
+    }
+  },
+  {
+    "id": "ECON-R14-Q14.1-2",
+    "node": "R14",
+    "unit": "Reading 14: Fiscal Policy",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 14 · Module Quiz 14.1 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 170,
+          "y0": 0.3652,
+          "y1": 0.4579
+        }
+      ],
+      "keyPage": 177
+    }
+  },
+  {
+    "id": "ECON-R14-Q14.2-1",
+    "node": "R14",
+    "unit": "Reading 14: Fiscal Policy",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 14 · Module Quiz 14.2 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 175,
+          "y0": 0.1378,
+          "y1": 0.2667
+        }
+      ],
+      "keyPage": 177
+    }
+  },
+  {
+    "id": "ECON-R14-Q14.2-2",
+    "node": "R14",
+    "unit": "Reading 14: Fiscal Policy",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 14 · Module Quiz 14.2 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 175,
+          "y0": 0.2591,
+          "y1": 0.3719
+        }
+      ],
+      "keyPage": 177
+    }
+  },
+  {
+    "id": "ECON-R14-Q14.2-3",
+    "node": "R14",
+    "unit": "Reading 14: Fiscal Policy",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 14 · Module Quiz 14.2 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 175,
+          "y0": 0.3643,
+          "y1": 0.4449
+        }
+      ],
+      "keyPage": 177
+    }
+  },
+  {
+    "id": "ECON-R14-Q14.2-4",
+    "node": "R14",
+    "unit": "Reading 14: Fiscal Policy",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 14 · Module Quiz 14.2 · Question 4",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 175,
+          "y0": 0.4373,
+          "y1": 0.551
+        }
+      ],
+      "keyPage": 177
+    }
+  },
+  {
+    "id": "ECON-R14-Q14.2-5",
+    "node": "R14",
+    "unit": "Reading 14: Fiscal Policy",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 14 · Module Quiz 14.2 · Question 5",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 175,
+          "y0": 0.5434,
+          "y1": 0.6454
+        }
+      ],
+      "keyPage": 177
+    }
+  }
+]

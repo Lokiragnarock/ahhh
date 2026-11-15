@@ -1,0 +1,54 @@
+[
+  {
+    "id": "DER-R72-Q72.1-1",
+    "node": "R72",
+    "unit": "Reading 72: Pricing and Valuation of Interest Rates and Other Swaps",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 72 · Module Quiz 72.1 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 207,
+          "y0": 0.3425,
+          "y1": 0.4439
+        }
+      ],
+      "keyPage": 208
+    }
+  },
+  {
+    "id": "DER-R72-Q72.1-2",
+    "node": "R72",
+    "unit": "Reading 72: Pricing and Valuation of Interest Rates and Other Swaps",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 72 · Module Quiz 72.1 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 207,
+          "y0": 0.4363,
+          "y1": 0.542
+        }
+      ],
+      "keyPage": 208
+    }
+  }
+]

@@ -1,0 +1,428 @@
+[
+  {
+    "id": "FSA-R30-Q30.1,30.2-1",
+    "node": "R30",
+    "unit": "Reading 30: Analyzing Statements of Cash Flows I",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 30 · Module Quiz 30.1,30.2 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 80,
+          "y0": 0.1216,
+          "y1": 0.7093
+        }
+      ],
+      "keyPage": 93
+    }
+  },
+  {
+    "id": "FSA-R30-Q30.1,30.2-2",
+    "node": "R30",
+    "unit": "Reading 30: Analyzing Statements of Cash Flows I",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 30 · Module Quiz 30.1,30.2 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 80,
+          "y0": 0.7017,
+          "y1": 0.7861
+        }
+      ],
+      "keyPage": 93
+    }
+  },
+  {
+    "id": "FSA-R30-Q30.1,30.2-3",
+    "node": "R30",
+    "unit": "Reading 30: Analyzing Statements of Cash Flows I",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 30 · Module Quiz 30.1,30.2 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 80,
+          "y0": 0.7785,
+          "y1": 0.8638
+        }
+      ],
+      "keyPage": 93
+    }
+  },
+  {
+    "id": "FSA-R30-Q30.1,30.2-4",
+    "node": "R30",
+    "unit": "Reading 30: Analyzing Statements of Cash Flows I",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 30 · Module Quiz 30.1,30.2 · Question 4",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 80,
+          "y0": 0.8562,
+          "y1": 0.9406
+        }
+      ],
+      "keyPage": 93
+    }
+  },
+  {
+    "id": "FSA-R30-Q30.1,30.2-5",
+    "node": "R30",
+    "unit": "Reading 30: Analyzing Statements of Cash Flows I",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 30 · Module Quiz 30.1,30.2 · Question 5",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 80,
+          "y0": 0.933,
+          "y1": 0.9592
+        },
+        {
+          "page": 81,
+          "y0": 0.2079,
+          "y1": 0.2723
+        }
+      ],
+      "keyPage": 93
+    }
+  },
+  {
+    "id": "FSA-R30-Q30.1,30.2-6",
+    "node": "R30",
+    "unit": "Reading 30: Analyzing Statements of Cash Flows I",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 30 · Module Quiz 30.1,30.2 · Question 6",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 81,
+          "y0": 0.2648,
+          "y1": 0.4467
+        }
+      ],
+      "keyPage": 93
+    }
+  },
+  {
+    "id": "FSA-R30-Q30.1,30.2-7",
+    "node": "R30",
+    "unit": "Reading 30: Analyzing Statements of Cash Flows I",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 30 · Module Quiz 30.1,30.2 · Question 7",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 81,
+          "y0": 0.4392,
+          "y1": 0.5517
+        }
+      ],
+      "keyPage": 93
+    }
+  },
+  {
+    "id": "FSA-R30-Q30.3-1",
+    "node": "R30",
+    "unit": "Reading 30: Analyzing Statements of Cash Flows I",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 30 · Module Quiz 30.3 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 91,
+          "y0": 0.3652,
+          "y1": 0.4496
+        }
+      ],
+      "keyPage": 94
+    }
+  },
+  {
+    "id": "FSA-R30-Q30.3-2",
+    "node": "R30",
+    "unit": "Reading 30: Analyzing Statements of Cash Flows I",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 30 · Module Quiz 30.3 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 91,
+          "y0": 0.442,
+          "y1": 0.5273
+        }
+      ],
+      "keyPage": 94
+    }
+  },
+  {
+    "id": "FSA-R30-Q30.3-3",
+    "node": "R30",
+    "unit": "Reading 30: Analyzing Statements of Cash Flows I",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 30 · Module Quiz 30.3 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 91,
+          "y0": 0.5197,
+          "y1": 0.6202
+        }
+      ],
+      "keyPage": 94
+    }
+  },
+  {
+    "id": "FSA-R30-Q30.3-4",
+    "node": "R30",
+    "unit": "Reading 30: Analyzing Statements of Cash Flows I",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 30 · Module Quiz 30.3 · Question 4",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 91,
+          "y0": 0.6126,
+          "y1": 0.6979
+        }
+      ],
+      "keyPage": 94
+    }
+  },
+  {
+    "id": "FSA-R30-Q30.3-5",
+    "node": "R30",
+    "unit": "Reading 30: Analyzing Statements of Cash Flows I",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 30 · Module Quiz 30.3 · Question 5",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 91,
+          "y0": 0.6903,
+          "y1": 0.7747
+        }
+      ],
+      "keyPage": 94
+    }
+  },
+  {
+    "id": "FSA-R30-Q30.3-6",
+    "node": "R30",
+    "unit": "Reading 30: Analyzing Statements of Cash Flows I",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 30 · Module Quiz 30.3 · Question 6",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 91,
+          "y0": 0.7671,
+          "y1": 0.8524
+        }
+      ],
+      "keyPage": 94
+    }
+  },
+  {
+    "id": "FSA-R30-Q30.3-7",
+    "node": "R30",
+    "unit": "Reading 30: Analyzing Statements of Cash Flows I",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 30 · Module Quiz 30.3 · Question 7",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 91,
+          "y0": 0.8448,
+          "y1": 0.9292
+        }
+      ],
+      "keyPage": 94
+    }
+  },
+  {
+    "id": "FSA-R30-Q30.3-8",
+    "node": "R30",
+    "unit": "Reading 30: Analyzing Statements of Cash Flows I",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 30 · Module Quiz 30.3 · Question 8",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 91,
+          "y0": 0.9216,
+          "y1": 0.9479
+        },
+        {
+          "page": 92,
+          "y0": 0.0392,
+          "y1": 0.1036
+        }
+      ],
+      "keyPage": 94
+    }
+  },
+  {
+    "id": "FSA-R30-Q30.3-9",
+    "node": "R30",
+    "unit": "Reading 30: Analyzing Statements of Cash Flows I",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 30 · Module Quiz 30.3 · Question 9",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 92,
+          "y0": 0.0961,
+          "y1": 0.2027
+        }
+      ],
+      "keyPage": 94
+    }
+  }
+]

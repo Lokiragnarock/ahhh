@@ -1,0 +1,54 @@
+[
+  {
+    "id": "DER-R74-Q74.1-1",
+    "node": "R74",
+    "unit": "Reading 74: Option Replication Using Put–Call Parity",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 74 · Module Quiz 74.1 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 220,
+          "y0": 0.0667,
+          "y1": 0.1671
+        }
+      ],
+      "keyPage": 220
+    }
+  },
+  {
+    "id": "DER-R74-Q74.1-2",
+    "node": "R74",
+    "unit": "Reading 74: Option Replication Using Put–Call Parity",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 74 · Module Quiz 74.1 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 220,
+          "y0": 0.1596,
+          "y1": 0.2662
+        }
+      ],
+      "keyPage": 220
+    }
+  }
+]

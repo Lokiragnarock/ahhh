@@ -1,0 +1,85 @@
+[
+  {
+    "id": "FSA-R38-Q38.1-1",
+    "node": "R38",
+    "unit": "Reading 38: Introduction to Financial Statement Modeling",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 38 · Module Quiz 38.1 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 233,
+          "y0": 0.6761,
+          "y1": 0.7775
+        }
+      ],
+      "keyPage": 235
+    }
+  },
+  {
+    "id": "FSA-R38-Q38.1-2",
+    "node": "R38",
+    "unit": "Reading 38: Introduction to Financial Statement Modeling",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 38 · Module Quiz 38.1 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 233,
+          "y0": 0.77,
+          "y1": 0.8704
+        }
+      ],
+      "keyPage": 235
+    }
+  },
+  {
+    "id": "FSA-R38-Q38.1-3",
+    "node": "R38",
+    "unit": "Reading 38: Introduction to Financial Statement Modeling",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 38 · Module Quiz 38.1 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 233,
+          "y0": 0.8629,
+          "y1": 0.9451
+        },
+        {
+          "page": 234,
+          "y0": 0.0392,
+          "y1": 0.0899
+        }
+      ],
+      "keyPage": 235
+    }
+  }
+]

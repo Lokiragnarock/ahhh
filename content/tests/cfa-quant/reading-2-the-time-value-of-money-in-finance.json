@@ -1,0 +1,111 @@
+[
+  {
+    "id": "QM-R2-Q2.1-1",
+    "node": "R2",
+    "unit": "Reading 2: The Time Value of Money in Finance",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 2 · Module Quiz 2.1 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 37,
+          "y0": 0.1937,
+          "y1": 0.3074
+        }
+      ],
+      "keyPage": 45
+    }
+  },
+  {
+    "id": "QM-R2-Q2.1-2",
+    "node": "R2",
+    "unit": "Reading 2: The Time Value of Money in Finance",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 2 · Module Quiz 2.1 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 37,
+          "y0": 0.2998,
+          "y1": 0.4408
+        }
+      ],
+      "keyPage": 45
+    }
+  },
+  {
+    "id": "QM-R2-Q2.2-1",
+    "node": "R2",
+    "unit": "Reading 2: The Time Value of Money in Finance",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 2 · Module Quiz 2.2 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 43,
+          "y0": 0.9264,
+          "y1": 0.9526
+        },
+        {
+          "page": 44,
+          "y0": 0.0392,
+          "y1": 0.1036
+        }
+      ],
+      "keyPage": 45
+    }
+  },
+  {
+    "id": "QM-R2-Q2.2-2",
+    "node": "R2",
+    "unit": "Reading 2: The Time Value of Money in Finance",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 2 · Module Quiz 2.2 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 44,
+          "y0": 0.096,
+          "y1": 0.2311
+        }
+      ],
+      "keyPage": 45
+    }
+  }
+]

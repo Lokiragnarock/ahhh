@@ -1,0 +1,106 @@
+[
+  {
+    "id": "EQ-R44-Q44.1-1",
+    "node": "R44",
+    "unit": "Reading 44: Industry and Competitive Analysis",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 44 · Module Quiz 44.1 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 317,
+          "y0": 0.2278,
+          "y1": 0.3283
+        }
+      ],
+      "keyPage": 326
+    }
+  },
+  {
+    "id": "EQ-R44-Q44.1-2",
+    "node": "R44",
+    "unit": "Reading 44: Industry and Competitive Analysis",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 44 · Module Quiz 44.1 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 317,
+          "y0": 0.3207,
+          "y1": 0.4342
+        }
+      ],
+      "keyPage": 326
+    }
+  },
+  {
+    "id": "EQ-R44-Q44.2-1",
+    "node": "R44",
+    "unit": "Reading 44: Industry and Competitive Analysis",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 44 · Module Quiz 44.2 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 325,
+          "y0": 0.0667,
+          "y1": 0.151
+        }
+      ],
+      "keyPage": 326
+    }
+  },
+  {
+    "id": "EQ-R44-Q44.2-2",
+    "node": "R44",
+    "unit": "Reading 44: Industry and Competitive Analysis",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 44 · Module Quiz 44.2 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 325,
+          "y0": 0.1434,
+          "y1": 0.2672
+        }
+      ],
+      "keyPage": 326
+    }
+  }
+]

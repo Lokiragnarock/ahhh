@@ -58,6 +58,22 @@ export async function listSubjects(track?: TrackSlug): Promise<SubjectInfo[]> {
       continue;
     }
   }
+  // Subjects that only have a question bank (content/tests/<slug>/*.json, e.g.
+  // the CFA quizzes whose questions live in the student's own PDFs) have no
+  // recall notes; discover them too.
+  try {
+    const tests = await fs.readdir(path.join(process.cwd(), "content", "tests"), { withFileTypes: true });
+    for (const d of tests) {
+      if (!d.isDirectory() || subjects.some((s) => s.slug === d.name)) continue;
+      if (track && trackOfSubject(d.name) !== track) continue;
+      const files = await fs.readdir(path.join(process.cwd(), "content", "tests", d.name));
+      if (files.some((f) => f.toLowerCase().endsWith(".json"))) {
+        subjects.push({ slug: d.name, label: subjectLabel(d.name) });
+      }
+    }
+  } catch {
+    // no content/tests folder
+  }
   subjects.sort((a, b) => a.label.localeCompare(b.label));
   return subjects;
 }

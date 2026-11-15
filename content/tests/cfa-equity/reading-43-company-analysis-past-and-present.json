@@ -1,0 +1,111 @@
+[
+  {
+    "id": "EQ-R43-Q43.1-1",
+    "node": "R43",
+    "unit": "Reading 43: Company Analysis: Past and Present",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 43 · Module Quiz 43.1 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 304,
+          "y0": 0.7273,
+          "y1": 0.8809
+        }
+      ],
+      "keyPage": 310
+    }
+  },
+  {
+    "id": "EQ-R43-Q43.1-2",
+    "node": "R43",
+    "unit": "Reading 43: Company Analysis: Past and Present",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 43 · Module Quiz 43.1 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 304,
+          "y0": 0.8733,
+          "y1": 0.9451
+        },
+        {
+          "page": 305,
+          "y0": 0.0392,
+          "y1": 0.0807
+        }
+      ],
+      "keyPage": 310
+    }
+  },
+  {
+    "id": "EQ-R43-Q43.2-1",
+    "node": "R43",
+    "unit": "Reading 43: Company Analysis: Past and Present",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 43 · Module Quiz 43.2 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 309,
+          "y0": 0.0667,
+          "y1": 0.1671
+        }
+      ],
+      "keyPage": 310
+    }
+  },
+  {
+    "id": "EQ-R43-Q43.2-2",
+    "node": "R43",
+    "unit": "Reading 43: Company Analysis: Past and Present",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 43 · Module Quiz 43.2 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 309,
+          "y0": 0.1596,
+          "y1": 0.3146
+        }
+      ],
+      "keyPage": 310
+    }
+  }
+]

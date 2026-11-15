@@ -1,0 +1,345 @@
+[
+  {
+    "id": "PM-R84-Q84.1-1",
+    "node": "R84",
+    "unit": "Reading 84: Portfolio Risk and Return: Part II",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 84 · Module Quiz 84.1 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 91,
+          "y0": 0.4818,
+          "y1": 0.6268
+        }
+      ],
+      "keyPage": 103
+    }
+  },
+  {
+    "id": "PM-R84-Q84.1-2",
+    "node": "R84",
+    "unit": "Reading 84: Portfolio Risk and Return: Part II",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 84 · Module Quiz 84.1 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 91,
+          "y0": 0.6193,
+          "y1": 0.7036
+        }
+      ],
+      "keyPage": 103
+    }
+  },
+  {
+    "id": "PM-R84-Q84.1-3",
+    "node": "R84",
+    "unit": "Reading 84: Portfolio Risk and Return: Part II",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 84 · Module Quiz 84.1 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 91,
+          "y0": 0.696,
+          "y1": 0.7813
+        }
+      ],
+      "keyPage": 103
+    }
+  },
+  {
+    "id": "PM-R84-Q84.1-4",
+    "node": "R84",
+    "unit": "Reading 84: Portfolio Risk and Return: Part II",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 84 · Module Quiz 84.1 · Question 4",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 91,
+          "y0": 0.7738,
+          "y1": 0.8581
+        }
+      ],
+      "keyPage": 103
+    }
+  },
+  {
+    "id": "PM-R84-Q84.1-5",
+    "node": "R84",
+    "unit": "Reading 84: Portfolio Risk and Return: Part II",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 84 · Module Quiz 84.1 · Question 5",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 91,
+          "y0": 0.8505,
+          "y1": 0.9358
+        }
+      ],
+      "keyPage": 103
+    }
+  },
+  {
+    "id": "PM-R84-Q84.1-6",
+    "node": "R84",
+    "unit": "Reading 84: Portfolio Risk and Return: Part II",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 84 · Module Quiz 84.1 · Question 6",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 91,
+          "y0": 0.9283,
+          "y1": 0.9545
+        },
+        {
+          "page": 92,
+          "y0": 0.0392,
+          "y1": 0.1036
+        }
+      ],
+      "keyPage": 103
+    }
+  },
+  {
+    "id": "PM-R84-Q84.1-7",
+    "node": "R84",
+    "unit": "Reading 84: Portfolio Risk and Return: Part II",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 84 · Module Quiz 84.1 · Question 7",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 92,
+          "y0": 0.0961,
+          "y1": 0.2096
+        }
+      ],
+      "keyPage": 103
+    }
+  },
+  {
+    "id": "PM-R84-Q84.2-1",
+    "node": "R84",
+    "unit": "Reading 84: Portfolio Risk and Return: Part II",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 84 · Module Quiz 84.2 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 101,
+          "y0": 0.1795,
+          "y1": 0.2638
+        }
+      ],
+      "keyPage": 104
+    }
+  },
+  {
+    "id": "PM-R84-Q84.2-2",
+    "node": "R84",
+    "unit": "Reading 84: Portfolio Risk and Return: Part II",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 84 · Module Quiz 84.2 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 101,
+          "y0": 0.2562,
+          "y1": 0.3576
+        }
+      ],
+      "keyPage": 104
+    }
+  },
+  {
+    "id": "PM-R84-Q84.2-3",
+    "node": "R84",
+    "unit": "Reading 84: Portfolio Risk and Return: Part II",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 84 · Module Quiz 84.2 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 101,
+          "y0": 0.3501,
+          "y1": 0.4505
+        }
+      ],
+      "keyPage": 104
+    }
+  },
+  {
+    "id": "PM-R84-Q84.2-4",
+    "node": "R84",
+    "unit": "Reading 84: Portfolio Risk and Return: Part II",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 84 · Module Quiz 84.2 · Question 4",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 101,
+          "y0": 0.443,
+          "y1": 0.5605
+        }
+      ],
+      "keyPage": 104
+    }
+  },
+  {
+    "id": "PM-R84-Q84.2-5",
+    "node": "R84",
+    "unit": "Reading 84: Portfolio Risk and Return: Part II",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 84 · Module Quiz 84.2 · Question 5",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 101,
+          "y0": 0.5529,
+          "y1": 0.6695
+        }
+      ],
+      "keyPage": 104
+    }
+  },
+  {
+    "id": "PM-R84-Q84.2-6",
+    "node": "R84",
+    "unit": "Reading 84: Portfolio Risk and Return: Part II",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 84 · Module Quiz 84.2 · Question 6",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 101,
+          "y0": 0.6619,
+          "y1": 0.7686
+        }
+      ],
+      "keyPage": 104
+    }
+  }
+]

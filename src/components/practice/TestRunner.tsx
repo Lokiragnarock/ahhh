@@ -35,6 +35,9 @@ import { recordGmatAttempt } from "@/lib/gmat/client";
 import { MarkRoundPrompt } from "./Rounds";
 import type { Step } from "@/lib/flow";
 import { GmatRunner } from "./GmatRunner";
+import { CfaBooksProvider, useCfaBooks } from "@/lib/cfa/books-client";
+import { ConnectPrompt, PdfCrop } from "../cfa/PdfCrop";
+import { KeyPagePanel } from "../cfa/KeyPagePanel";
 
 export type Sessions = Record<string, SessionState>;
 
@@ -120,6 +123,15 @@ export function scorePaper(paper: Paper, answers: Record<string, AnswerState>, q
 export function TestRunner(props: Props) {
   const heavy = isHeavySubject(useSubject());
   if (heavy && props.kind !== "resolve") return <GmatRunner {...props} />;
+  // The provider is cheap (no pdfjs); it only reads an IndexedDB handle when
+  // the pool actually has CFA PDF questions.
+  if (props.pool.some((q) => q.pdf)) {
+    return (
+      <CfaBooksProvider>
+        <ScrollRunner {...props} />
+      </CfaBooksProvider>
+    );
+  }
   return <ScrollRunner {...props} />;
 }
 
@@ -365,6 +377,28 @@ function ScrollRunner({ pool, kind, scope, resolveEntryId, next, limit }: Props)
   );
 }
 
+// A CFA question: the stem is a crop of the student's own PDF. The label is
+// the only text; options are bare A / B / C buttons rendered by QuestionBlock.
+function PdfQuestion({ q, reviewing }: { q: RenderedQuestion; reviewing: boolean }) {
+  const books = useCfaBooks();
+  const [keyOpen, setKeyOpen] = useState(false);
+  const pdf = q.pdf!;
+  return (
+    <div className="mb-4">
+      <p className="sp-label">{q.question}</p>
+      {books.phase === "ready" ? <PdfCrop book={pdf.book} boxes={pdf.boxes} label={q.question} /> : <ConnectPrompt />}
+      {reviewing && books.phase === "ready" && (
+        <div className="mt-3">
+          <button type="button" className="sp-btn sp-btn-ghost sp-btn-sm" onClick={() => setKeyOpen(true)}>
+            Show answer key page
+          </button>
+        </div>
+      )}
+      {keyOpen && <KeyPagePanel book={pdf.book} page={pdf.keyPage} onClose={() => setKeyOpen(false)} />}
+    </div>
+  );
+}
+
 export function QuestionBlock({
   n,
   q,
@@ -415,7 +449,11 @@ export function QuestionBlock({
         {reviewing && score === null && <span className="sp-chip ml-auto">Skipped</span>}
       </div>
 
-      <div className="sp-q-text mb-4" dangerouslySetInnerHTML={{ __html: q.questionHtml }} />
+      {q.pdf ? (
+        <PdfQuestion q={q} reviewing={reviewing} />
+      ) : (
+        <div className="sp-q-text mb-4" dangerouslySetInnerHTML={{ __html: q.questionHtml }} />
+      )}
 
       {q.type === "mcq" ? (
         <div>
@@ -438,7 +476,7 @@ export function QuestionBlock({
                 disabled={reviewing}
                 onClick={() => pick(letter)}
               >
-                <span dangerouslySetInnerHTML={{ __html: q.optionsHtml?.[i] ?? opt }} />
+                {q.pdf ? <span>{letter}</span> : <span dangerouslySetInnerHTML={{ __html: q.optionsHtml?.[i] ?? opt }} />}
               </button>
             );
           })}

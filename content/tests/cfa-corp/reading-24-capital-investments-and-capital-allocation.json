@@ -1,0 +1,194 @@
+[
+  {
+    "id": "CORP-R24-Q24.1-1",
+    "node": "R24",
+    "unit": "Reading 24: Capital Investments and Capital Allocation",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 24 · Module Quiz 24.1 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 261,
+          "y0": 0.6922,
+          "y1": 0.7899
+        }
+      ],
+      "keyPage": 266
+    }
+  },
+  {
+    "id": "CORP-R24-Q24.1-2",
+    "node": "R24",
+    "unit": "Reading 24: Capital Investments and Capital Allocation",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 24 · Module Quiz 24.1 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 261,
+          "y0": 0.7823,
+          "y1": 0.8979
+        }
+      ],
+      "keyPage": 266
+    }
+  },
+  {
+    "id": "CORP-R24-Q24.1-3",
+    "node": "R24",
+    "unit": "Reading 24: Capital Investments and Capital Allocation",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 24 · Module Quiz 24.1 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 261,
+          "y0": 0.8903,
+          "y1": 0.9527
+        },
+        {
+          "page": 262,
+          "y0": 0.0387,
+          "y1": 0.1783
+        }
+      ],
+      "keyPage": 266
+    }
+  },
+  {
+    "id": "CORP-R24-Q24.2-1",
+    "node": "R24",
+    "unit": "Reading 24: Capital Investments and Capital Allocation",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 24 · Module Quiz 24.2 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 264,
+          "y0": 0.4866,
+          "y1": 0.6183
+        }
+      ],
+      "keyPage": 266
+    }
+  },
+  {
+    "id": "CORP-R24-Q24.2-2",
+    "node": "R24",
+    "unit": "Reading 24: Capital Investments and Capital Allocation",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 24 · Module Quiz 24.2 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 264,
+          "y0": 0.6107,
+          "y1": 0.7245
+        }
+      ],
+      "keyPage": 266
+    }
+  },
+  {
+    "id": "CORP-R24-Q24.2-3",
+    "node": "R24",
+    "unit": "Reading 24: Capital Investments and Capital Allocation",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 24 · Module Quiz 24.2 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 264,
+          "y0": 0.7169,
+          "y1": 0.8647
+        }
+      ],
+      "keyPage": 266
+    }
+  },
+  {
+    "id": "CORP-R24-Q24.2-4",
+    "node": "R24",
+    "unit": "Reading 24: Capital Investments and Capital Allocation",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 24 · Module Quiz 24.2 · Question 4",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 264,
+          "y0": 0.8572,
+          "y1": 0.9479
+        },
+        {
+          "page": 265,
+          "y0": 0.0392,
+          "y1": 0.125
+        }
+      ],
+      "keyPage": 266
+    }
+  }
+]

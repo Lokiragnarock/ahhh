@@ -1,0 +1,298 @@
+[
+  {
+    "id": "FSA-R32-Q32.1,32.2-1",
+    "node": "R32",
+    "unit": "Reading 32: Analysis of Inventories",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 32 · Module Quiz 32.1,32.2 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 112,
+          "y0": 0.1359,
+          "y1": 0.3008
+        }
+      ],
+      "keyPage": 120
+    }
+  },
+  {
+    "id": "FSA-R32-Q32.1,32.2-2",
+    "node": "R32",
+    "unit": "Reading 32: Analysis of Inventories",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 32 · Module Quiz 32.1,32.2 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 112,
+          "y0": 0.2932,
+          "y1": 0.4107
+        }
+      ],
+      "keyPage": 120
+    }
+  },
+  {
+    "id": "FSA-R32-Q32.1,32.2-3",
+    "node": "R32",
+    "unit": "Reading 32: Analysis of Inventories",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 32 · Module Quiz 32.1,32.2 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 112,
+          "y0": 0.4032,
+          "y1": 0.5567
+        }
+      ],
+      "keyPage": 120
+    }
+  },
+  {
+    "id": "FSA-R32-Q32.1,32.2-4",
+    "node": "R32",
+    "unit": "Reading 32: Analysis of Inventories",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 32 · Module Quiz 32.1,32.2 · Question 4",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 112,
+          "y0": 0.5491,
+          "y1": 0.6496
+        }
+      ],
+      "keyPage": 120
+    }
+  },
+  {
+    "id": "FSA-R32-Q32.1,32.2-5",
+    "node": "R32",
+    "unit": "Reading 32: Analysis of Inventories",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 32 · Module Quiz 32.1,32.2 · Question 5",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 112,
+          "y0": 0.642,
+          "y1": 0.7434
+        }
+      ],
+      "keyPage": 120
+    }
+  },
+  {
+    "id": "FSA-R32-Q32.1,32.2-6",
+    "node": "R32",
+    "unit": "Reading 32: Analysis of Inventories",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 32 · Module Quiz 32.1,32.2 · Question 6",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 112,
+          "y0": 0.7358,
+          "y1": 0.8363
+        }
+      ],
+      "keyPage": 120
+    }
+  },
+  {
+    "id": "FSA-R32-Q32.1,32.2-7",
+    "node": "R32",
+    "unit": "Reading 32: Analysis of Inventories",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 32 · Module Quiz 32.1,32.2 · Question 7",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 112,
+          "y0": 0.8287,
+          "y1": 0.9451
+        },
+        {
+          "page": 113,
+          "y0": 0.0392,
+          "y1": 0.0807
+        }
+      ],
+      "keyPage": 120
+    }
+  },
+  {
+    "id": "FSA-R32-Q32.3-1",
+    "node": "R32",
+    "unit": "Reading 32: Analysis of Inventories",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 32 · Module Quiz 32.3 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 118,
+          "y0": 0.5321,
+          "y1": 0.6685
+        }
+      ],
+      "keyPage": 121
+    }
+  },
+  {
+    "id": "FSA-R32-Q32.3-2",
+    "node": "R32",
+    "unit": "Reading 32: Analysis of Inventories",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 32 · Module Quiz 32.3 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 118,
+          "y0": 0.661,
+          "y1": 0.9245
+        }
+      ],
+      "keyPage": 121
+    }
+  },
+  {
+    "id": "FSA-R32-Q32.3-3",
+    "node": "R32",
+    "unit": "Reading 32: Analysis of Inventories",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 32 · Module Quiz 32.3 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 118,
+          "y0": 0.9169,
+          "y1": 0.9592
+        },
+        {
+          "page": 119,
+          "y0": 0.0392,
+          "y1": 0.1036
+        }
+      ],
+      "keyPage": 121
+    }
+  },
+  {
+    "id": "FSA-R32-Q32.3-4",
+    "node": "R32",
+    "unit": "Reading 32: Analysis of Inventories",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 32 · Module Quiz 32.3 · Question 4",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 119,
+          "y0": 0.0961,
+          "y1": 0.2188
+        }
+      ],
+      "keyPage": 121
+    }
+  }
+]

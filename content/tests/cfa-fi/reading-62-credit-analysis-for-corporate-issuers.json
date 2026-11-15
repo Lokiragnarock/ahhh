@@ -1,0 +1,106 @@
+[
+  {
+    "id": "FI-R62-Q62.1-1",
+    "node": "R62",
+    "unit": "Reading 62: Credit Analysis for Corporate Issuers",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 62 · Module Quiz 62.1 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 138,
+          "y0": 0.3823,
+          "y1": 0.5008
+        }
+      ],
+      "keyPage": 139
+    }
+  },
+  {
+    "id": "FI-R62-Q62.1-2",
+    "node": "R62",
+    "unit": "Reading 62: Credit Analysis for Corporate Issuers",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 62 · Module Quiz 62.1 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 138,
+          "y0": 0.4932,
+          "y1": 0.5775
+        }
+      ],
+      "keyPage": 139
+    }
+  },
+  {
+    "id": "FI-R62-Q62.1-3",
+    "node": "R62",
+    "unit": "Reading 62: Credit Analysis for Corporate Issuers",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 62 · Module Quiz 62.1 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 138,
+          "y0": 0.57,
+          "y1": 0.6553
+        }
+      ],
+      "keyPage": 139
+    }
+  },
+  {
+    "id": "FI-R62-Q62.1-4",
+    "node": "R62",
+    "unit": "Reading 62: Credit Analysis for Corporate Issuers",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 62 · Module Quiz 62.1 · Question 4",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 138,
+          "y0": 0.6477,
+          "y1": 0.7534
+        }
+      ],
+      "keyPage": 139
+    }
+  }
+]

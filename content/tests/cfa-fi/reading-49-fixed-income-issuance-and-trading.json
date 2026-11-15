@@ -1,0 +1,132 @@
+[
+  {
+    "id": "FI-R49-Q49.1-1",
+    "node": "R49",
+    "unit": "Reading 49: Fixed-Income Issuance and Trading",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 49 · Module Quiz 49.1 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 34,
+          "y0": 0.0667,
+          "y1": 0.1671
+        }
+      ],
+      "keyPage": 35
+    }
+  },
+  {
+    "id": "FI-R49-Q49.1-2",
+    "node": "R49",
+    "unit": "Reading 49: Fixed-Income Issuance and Trading",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 49 · Module Quiz 49.1 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 34,
+          "y0": 0.1596,
+          "y1": 0.261
+        }
+      ],
+      "keyPage": 35
+    }
+  },
+  {
+    "id": "FI-R49-Q49.1-3",
+    "node": "R49",
+    "unit": "Reading 49: Fixed-Income Issuance and Trading",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 49 · Module Quiz 49.1 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 34,
+          "y0": 0.2534,
+          "y1": 0.3539
+        }
+      ],
+      "keyPage": 35
+    }
+  },
+  {
+    "id": "FI-R49-Q49.1-4",
+    "node": "R49",
+    "unit": "Reading 49: Fixed-Income Issuance and Trading",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 49 · Module Quiz 49.1 · Question 4",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 34,
+          "y0": 0.3463,
+          "y1": 0.4316
+        }
+      ],
+      "keyPage": 35
+    }
+  },
+  {
+    "id": "FI-R49-Q49.1-5",
+    "node": "R49",
+    "unit": "Reading 49: Fixed-Income Issuance and Trading",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 49 · Module Quiz 49.1 · Question 5",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 34,
+          "y0": 0.424,
+          "y1": 0.5297
+        }
+      ],
+      "keyPage": 35
+    }
+  }
+]

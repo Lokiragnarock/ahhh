@@ -1,0 +1,106 @@
+[
+  {
+    "id": "FI-R57-Q57.1-1",
+    "node": "R57",
+    "unit": "Reading 57: Yield-Based Bond Duration Measures and Properties",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 57 · Module Quiz 57.1 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 100,
+          "y0": 0.2278,
+          "y1": 0.3444
+        }
+      ],
+      "keyPage": 101
+    }
+  },
+  {
+    "id": "FI-R57-Q57.1-2",
+    "node": "R57",
+    "unit": "Reading 57: Yield-Based Bond Duration Measures and Properties",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 57 · Module Quiz 57.1 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 100,
+          "y0": 0.3368,
+          "y1": 0.4382
+        }
+      ],
+      "keyPage": 101
+    }
+  },
+  {
+    "id": "FI-R57-Q57.1-3",
+    "node": "R57",
+    "unit": "Reading 57: Yield-Based Bond Duration Measures and Properties",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 57 · Module Quiz 57.1 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 100,
+          "y0": 0.4306,
+          "y1": 0.5311
+        }
+      ],
+      "keyPage": 101
+    }
+  },
+  {
+    "id": "FI-R57-Q57.1-4",
+    "node": "R57",
+    "unit": "Reading 57: Yield-Based Bond Duration Measures and Properties",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 57 · Module Quiz 57.1 · Question 4",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 100,
+          "y0": 0.5235,
+          "y1": 0.6302
+        }
+      ],
+      "keyPage": 101
+    }
+  }
+]

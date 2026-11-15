@@ -1,0 +1,85 @@
+[
+  {
+    "id": "QM-R5-Q5.1-1",
+    "node": "R5",
+    "unit": "Reading 5: Portfolio Mathematics",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 5 · Module Quiz 5.1 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 76,
+          "y0": 0.405,
+          "y1": 0.5188
+        }
+      ],
+      "keyPage": 78
+    }
+  },
+  {
+    "id": "QM-R5-Q5.1-2",
+    "node": "R5",
+    "unit": "Reading 5: Portfolio Mathematics",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 5 · Module Quiz 5.1 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 76,
+          "y0": 0.5112,
+          "y1": 0.7121
+        }
+      ],
+      "keyPage": 78
+    }
+  },
+  {
+    "id": "QM-R5-Q5.1-3",
+    "node": "R5",
+    "unit": "Reading 5: Portfolio Mathematics",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 5 · Module Quiz 5.1 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 76,
+          "y0": 0.7046,
+          "y1": 0.9451
+        },
+        {
+          "page": 77,
+          "y0": 0.0392,
+          "y1": 0.0899
+        }
+      ],
+      "keyPage": 78
+    }
+  }
+]

@@ -1,0 +1,402 @@
+[
+  {
+    "id": "FSA-R37-Q37.1,37.2,37.3-1",
+    "node": "R37",
+    "unit": "Reading 37: Financial Analysis Techniques",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 37 · Module Quiz 37.1,37.2,37.3 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 215,
+          "y0": 0.8136,
+          "y1": 0.914
+        }
+      ],
+      "keyPage": 225
+    }
+  },
+  {
+    "id": "FSA-R37-Q37.1,37.2,37.3-2",
+    "node": "R37",
+    "unit": "Reading 37: Financial Analysis Techniques",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 37 · Module Quiz 37.1,37.2,37.3 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 215,
+          "y0": 0.9065,
+          "y1": 0.9526
+        },
+        {
+          "page": 216,
+          "y0": 0.0392,
+          "y1": 0.1036
+        }
+      ],
+      "keyPage": 225
+    }
+  },
+  {
+    "id": "FSA-R37-Q37.1,37.2,37.3-3",
+    "node": "R37",
+    "unit": "Reading 37: Financial Analysis Techniques",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 37 · Module Quiz 37.1,37.2,37.3 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 216,
+          "y0": 0.0961,
+          "y1": 0.2136
+        }
+      ],
+      "keyPage": 225
+    }
+  },
+  {
+    "id": "FSA-R37-Q37.1,37.2,37.3-4",
+    "node": "R37",
+    "unit": "Reading 37: Financial Analysis Techniques",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 37 · Module Quiz 37.1,37.2,37.3 · Question 4",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 216,
+          "y0": 0.206,
+          "y1": 0.3349
+        }
+      ],
+      "keyPage": 225
+    }
+  },
+  {
+    "id": "FSA-R37-Q37.1,37.2,37.3-5",
+    "node": "R37",
+    "unit": "Reading 37: Financial Analysis Techniques",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 37 · Module Quiz 37.1,37.2,37.3 · Question 5",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 216,
+          "y0": 0.3273,
+          "y1": 0.4591
+        }
+      ],
+      "keyPage": 225
+    }
+  },
+  {
+    "id": "FSA-R37-Q37.1,37.2,37.3-6",
+    "node": "R37",
+    "unit": "Reading 37: Financial Analysis Techniques",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 37 · Module Quiz 37.1,37.2,37.3 · Question 6",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 216,
+          "y0": 0.4515,
+          "y1": 0.605
+        }
+      ],
+      "keyPage": 225
+    }
+  },
+  {
+    "id": "FSA-R37-Q37.1,37.2,37.3-7",
+    "node": "R37",
+    "unit": "Reading 37: Financial Analysis Techniques",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 37 · Module Quiz 37.1,37.2,37.3 · Question 7",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 216,
+          "y0": 0.5975,
+          "y1": 0.7339
+        }
+      ],
+      "keyPage": 225
+    }
+  },
+  {
+    "id": "FSA-R37-Q37.1,37.2,37.3-8",
+    "node": "R37",
+    "unit": "Reading 37: Financial Analysis Techniques",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 37 · Module Quiz 37.1,37.2,37.3 · Question 8",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 216,
+          "y0": 0.7264,
+          "y1": 0.8448
+        }
+      ],
+      "keyPage": 225
+    }
+  },
+  {
+    "id": "FSA-R37-Q37.1,37.2,37.3-9",
+    "node": "R37",
+    "unit": "Reading 37: Financial Analysis Techniques",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 37 · Module Quiz 37.1,37.2,37.3 · Question 9",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 216,
+          "y0": 0.8373,
+          "y1": 0.9451
+        },
+        {
+          "page": 217,
+          "y0": 0.0392,
+          "y1": 0.0686
+        }
+      ],
+      "keyPage": 225
+    }
+  },
+  {
+    "id": "FSA-R37-Q37.1,37.2,37.3-10",
+    "node": "R37",
+    "unit": "Reading 37: Financial Analysis Techniques",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 37 · Module Quiz 37.1,37.2,37.3 · Question 10",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 217,
+          "y0": 0.061,
+          "y1": 0.1624
+        }
+      ],
+      "keyPage": 225
+    }
+  },
+  {
+    "id": "FSA-R37-Q37.1,37.2,37.3-11",
+    "node": "R37",
+    "unit": "Reading 37: Financial Analysis Techniques",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 37 · Module Quiz 37.1,37.2,37.3 · Question 11",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 217,
+          "y0": 0.1548,
+          "y1": 0.2835
+        }
+      ],
+      "keyPage": 225
+    }
+  },
+  {
+    "id": "FSA-R37-Q37.4,37.5-1",
+    "node": "R37",
+    "unit": "Reading 37: Financial Analysis Techniques",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 37 · Module Quiz 37.4,37.5 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 223,
+          "y0": 0.3719,
+          "y1": 0.4572
+        }
+      ],
+      "keyPage": 226
+    }
+  },
+  {
+    "id": "FSA-R37-Q37.4,37.5-2",
+    "node": "R37",
+    "unit": "Reading 37: Financial Analysis Techniques",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 37 · Module Quiz 37.4,37.5 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 223,
+          "y0": 0.4496,
+          "y1": 0.5339
+        }
+      ],
+      "keyPage": 226
+    }
+  },
+  {
+    "id": "FSA-R37-Q37.4,37.5-3",
+    "node": "R37",
+    "unit": "Reading 37: Financial Analysis Techniques",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 37 · Module Quiz 37.4,37.5 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 223,
+          "y0": 0.5264,
+          "y1": 0.6467
+        }
+      ],
+      "keyPage": 226
+    }
+  },
+  {
+    "id": "FSA-R37-Q37.4,37.5-4",
+    "node": "R37",
+    "unit": "Reading 37: Financial Analysis Techniques",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 37 · Module Quiz 37.4,37.5 · Question 4",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b2-fsa",
+      "boxes": [
+        {
+          "page": 223,
+          "y0": 0.6392,
+          "y1": 0.7961
+        }
+      ],
+      "keyPage": 226
+    }
+  }
+]

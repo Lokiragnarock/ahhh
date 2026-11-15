@@ -1,0 +1,59 @@
+[
+  {
+    "id": "FI-R63-Q63.1-1",
+    "node": "R63",
+    "unit": "Reading 63: Fixed-Income Securitization",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 63 · Module Quiz 63.1 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 144,
+          "y0": 0.7813,
+          "y1": 0.8666
+        }
+      ],
+      "keyPage": 145
+    }
+  },
+  {
+    "id": "FI-R63-Q63.1-2",
+    "node": "R63",
+    "unit": "Reading 63: Fixed-Income Securitization",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 63 · Module Quiz 63.1 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 144,
+          "y0": 0.8591,
+          "y1": 0.9451
+        },
+        {
+          "page": 145,
+          "y0": 0.0392,
+          "y1": 0.0899
+        }
+      ],
+      "keyPage": 145
+    }
+  }
+]

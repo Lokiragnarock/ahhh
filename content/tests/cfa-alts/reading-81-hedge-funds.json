@@ -1,0 +1,80 @@
+[
+  {
+    "id": "ALT-R81-Q81.1-1",
+    "node": "R81",
+    "unit": "Reading 81: Hedge Funds",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 81 · Module Quiz 81.1 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 50,
+          "y0": 0.4174,
+          "y1": 0.5188
+        }
+      ],
+      "keyPage": 51
+    }
+  },
+  {
+    "id": "ALT-R81-Q81.1-2",
+    "node": "R81",
+    "unit": "Reading 81: Hedge Funds",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 81 · Module Quiz 81.1 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 50,
+          "y0": 0.5112,
+          "y1": 0.6117
+        }
+      ],
+      "keyPage": 51
+    }
+  },
+  {
+    "id": "ALT-R81-Q81.1-3",
+    "node": "R81",
+    "unit": "Reading 81: Hedge Funds",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 81 · Module Quiz 81.1 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 50,
+          "y0": 0.6041,
+          "y1": 0.7108
+        }
+      ],
+      "keyPage": 51
+    }
+  }
+]

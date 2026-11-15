@@ -1,0 +1,137 @@
+[
+  {
+    "id": "ETH-R89-Q89.1-1",
+    "node": "R89",
+    "unit": "Reading 89: Ethics and Trust in the Investment Profession",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 89 · Module Quiz 89.1 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 157,
+          "y0": 0.5652,
+          "y1": 0.6505
+        }
+      ],
+      "keyPage": 159
+    }
+  },
+  {
+    "id": "ETH-R89-Q89.1-2",
+    "node": "R89",
+    "unit": "Reading 89: Ethics and Trust in the Investment Profession",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 89 · Module Quiz 89.1 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 157,
+          "y0": 0.643,
+          "y1": 0.7273
+        }
+      ],
+      "keyPage": 159
+    }
+  },
+  {
+    "id": "ETH-R89-Q89.1-3",
+    "node": "R89",
+    "unit": "Reading 89: Ethics and Trust in the Investment Profession",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 89 · Module Quiz 89.1 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 157,
+          "y0": 0.7197,
+          "y1": 0.805
+        }
+      ],
+      "keyPage": 159
+    }
+  },
+  {
+    "id": "ETH-R89-Q89.1-4",
+    "node": "R89",
+    "unit": "Reading 89: Ethics and Trust in the Investment Profession",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 89 · Module Quiz 89.1 · Question 4",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 157,
+          "y0": 0.7975,
+          "y1": 0.8818
+        }
+      ],
+      "keyPage": 159
+    }
+  },
+  {
+    "id": "ETH-R89-Q89.1-5",
+    "node": "R89",
+    "unit": "Reading 89: Ethics and Trust in the Investment Profession",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 89 · Module Quiz 89.1 · Question 5",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b4-alts",
+      "boxes": [
+        {
+          "page": 157,
+          "y0": 0.8742,
+          "y1": 0.9545
+        },
+        {
+          "page": 158,
+          "y0": 0.0392,
+          "y1": 0.0899
+        }
+      ],
+      "keyPage": 159
+    }
+  }
+]

@@ -1,0 +1,137 @@
+[
+  {
+    "id": "QM-R8-Q8.1-1",
+    "node": "R8",
+    "unit": "Reading 8: Hypothesis Testing",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 8 · Module Quiz 8.1 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 94,
+          "y0": 0.8259,
+          "y1": 0.9451
+        },
+        {
+          "page": 95,
+          "y0": 0.0392,
+          "y1": 0.0866
+        }
+      ],
+      "keyPage": 108
+    }
+  },
+  {
+    "id": "QM-R8-Q8.1-2",
+    "node": "R8",
+    "unit": "Reading 8: Hypothesis Testing",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 8 · Module Quiz 8.1 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 95,
+          "y0": 0.079,
+          "y1": 0.1878
+        }
+      ],
+      "keyPage": 108
+    }
+  },
+  {
+    "id": "QM-R8-Q8.2-1",
+    "node": "R8",
+    "unit": "Reading 8: Hypothesis Testing",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 8 · Module Quiz 8.2 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 107,
+          "y0": 0.2439,
+          "y1": 0.3406
+        }
+      ],
+      "keyPage": 108
+    }
+  },
+  {
+    "id": "QM-R8-Q8.2-2",
+    "node": "R8",
+    "unit": "Reading 8: Hypothesis Testing",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 8 · Module Quiz 8.2 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 107,
+          "y0": 0.333,
+          "y1": 0.4316
+        }
+      ],
+      "keyPage": 108
+    }
+  },
+  {
+    "id": "QM-R8-Q8.2-3",
+    "node": "R8",
+    "unit": "Reading 8: Hypothesis Testing",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 8 · Module Quiz 8.2 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 107,
+          "y0": 0.424,
+          "y1": 0.5439
+        }
+      ],
+      "keyPage": 108
+    }
+  }
+]

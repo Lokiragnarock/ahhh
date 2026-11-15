@@ -1,0 +1,54 @@
+[
+  {
+    "id": "DER-R68-Q68.1-1",
+    "node": "R68",
+    "unit": "Reading 68: Derivative Benefits, Risks, and Issuer and Investor Uses",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 68 · Module Quiz 68.1 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 187,
+          "y0": 0.3662,
+          "y1": 0.4685
+        }
+      ],
+      "keyPage": 188
+    }
+  },
+  {
+    "id": "DER-R68-Q68.1-2",
+    "node": "R68",
+    "unit": "Reading 68: Derivative Benefits, Risks, and Issuer and Investor Uses",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 68 · Module Quiz 68.1 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 187,
+          "y0": 0.461,
+          "y1": 0.5676
+        }
+      ],
+      "keyPage": 188
+    }
+  }
+]

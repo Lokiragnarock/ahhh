@@ -1,0 +1,85 @@
+[
+  {
+    "id": "CORP-R20-Q20.1-1",
+    "node": "R20",
+    "unit": "Reading 20: Organizational Forms, Corporate Issuer Features, and Ownership",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 20 · Module Quiz 20.1 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 229,
+          "y0": 0.6685,
+          "y1": 0.7652
+        }
+      ],
+      "keyPage": 230
+    }
+  },
+  {
+    "id": "CORP-R20-Q20.1-2",
+    "node": "R20",
+    "unit": "Reading 20: Organizational Forms, Corporate Issuer Features, and Ownership",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 20 · Module Quiz 20.1 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 229,
+          "y0": 0.7576,
+          "y1": 0.8704
+        }
+      ],
+      "keyPage": 230
+    }
+  },
+  {
+    "id": "CORP-R20-Q20.1-3",
+    "node": "R20",
+    "unit": "Reading 20: Organizational Forms, Corporate Issuer Features, and Ownership",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 20 · Module Quiz 20.1 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b1-quant",
+      "boxes": [
+        {
+          "page": 229,
+          "y0": 0.8629,
+          "y1": 0.9451
+        },
+        {
+          "page": 230,
+          "y0": 0.0392,
+          "y1": 0.0899
+        }
+      ],
+      "keyPage": 230
+    }
+  }
+]

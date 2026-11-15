@@ -1,0 +1,80 @@
+[
+  {
+    "id": "DER-R73-Q73.1-1",
+    "node": "R73",
+    "unit": "Reading 73: Pricing and Valuation of Options",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 73 · Module Quiz 73.1 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 215,
+          "y0": 0.6231,
+          "y1": 0.7074
+        }
+      ],
+      "keyPage": 216
+    }
+  },
+  {
+    "id": "DER-R73-Q73.1-2",
+    "node": "R73",
+    "unit": "Reading 73: Pricing and Valuation of Options",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 73 · Module Quiz 73.1 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 215,
+          "y0": 0.6998,
+          "y1": 0.788
+        }
+      ],
+      "keyPage": 216
+    }
+  },
+  {
+    "id": "DER-R73-Q73.1-3",
+    "node": "R73",
+    "unit": "Reading 73: Pricing and Valuation of Options",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 73 · Module Quiz 73.1 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 215,
+          "y0": 0.7804,
+          "y1": 0.8871
+        }
+      ],
+      "keyPage": 216
+    }
+  }
+]

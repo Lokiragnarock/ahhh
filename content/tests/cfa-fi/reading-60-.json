@@ -1,0 +1,189 @@
+[
+  {
+    "id": "FI-R60-Q60.1-1",
+    "node": "R60",
+    "unit": "Reading 60:",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 60 · Module Quiz 60.1 · Question 1",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 125,
+          "y0": 0.7482,
+          "y1": 0.8335
+        }
+      ],
+      "keyPage": 127
+    }
+  },
+  {
+    "id": "FI-R60-Q60.1-2",
+    "node": "R60",
+    "unit": "Reading 60:",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 60 · Module Quiz 60.1 · Question 2",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 125,
+          "y0": 0.8259,
+          "y1": 0.9102
+        }
+      ],
+      "keyPage": 127
+    }
+  },
+  {
+    "id": "FI-R60-Q60.1-3",
+    "node": "R60",
+    "unit": "Reading 60:",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 60 · Module Quiz 60.1 · Question 3",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "A",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 125,
+          "y0": 0.9027,
+          "y1": 0.9488
+        },
+        {
+          "page": 126,
+          "y0": 0.0392,
+          "y1": 0.0866
+        }
+      ],
+      "keyPage": 127
+    }
+  },
+  {
+    "id": "FI-R60-Q60.1-4",
+    "node": "R60",
+    "unit": "Reading 60:",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 60 · Module Quiz 60.1 · Question 4",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 126,
+          "y0": 0.079,
+          "y1": 0.1633
+        }
+      ],
+      "keyPage": 127
+    }
+  },
+  {
+    "id": "FI-R60-Q60.1-5",
+    "node": "R60",
+    "unit": "Reading 60:",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 60 · Module Quiz 60.1 · Question 5",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 126,
+          "y0": 0.1558,
+          "y1": 0.2572
+        }
+      ],
+      "keyPage": 127
+    }
+  },
+  {
+    "id": "FI-R60-Q60.1-6",
+    "node": "R60",
+    "unit": "Reading 60:",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 60 · Module Quiz 60.1 · Question 6",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "B",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 126,
+          "y0": 0.2496,
+          "y1": 0.334
+        }
+      ],
+      "keyPage": 127
+    }
+  },
+  {
+    "id": "FI-R60-Q60.1-7",
+    "node": "R60",
+    "unit": "Reading 60:",
+    "type": "mcq",
+    "marks": 1,
+    "difficulty": "medium",
+    "question": "Reading 60 · Module Quiz 60.1 · Question 7",
+    "options": [
+      "A)",
+      "B)",
+      "C)"
+    ],
+    "answer": "C",
+    "pdf": {
+      "book": "cfa-2025-b3-fi",
+      "boxes": [
+        {
+          "page": 126,
+          "y0": 0.3264,
+          "y1": 0.433
+        }
+      ],
+      "keyPage": 127
+    }
+  }
+]
