@@ -3,6 +3,7 @@ import { currentTrack } from "@/lib/tracks-server";
 import { SUBJECT_GROUPS, subjectGroup, subjectLabel } from "@/lib/subject/shared";
 import { PageHead } from "@/components/PageHead";
 import { TopNav } from "@/components/TopNav";
+import { HoursLine } from "@/components/home/HoursLine";
 import { TrackBoxes, type TrackRowData } from "@/components/home/TrackBoxes";
 
 // Home: one row per track. Reads the vault at request time, like Territory.
@@ -83,6 +84,7 @@ export default async function HomePage() {
       <TopNav />
       <div className="max-w-[720px] mx-auto px-4 md:px-6 py-10">
         <PageHead title="Home" />
+        <HoursLine />
         <TrackBoxes currentTrack={currentTrack()} rows={rows} />
       </div>
     </main>
