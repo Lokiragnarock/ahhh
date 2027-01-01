@@ -147,7 +147,8 @@ export default function HelpPage() {
           <p>
             Standing is the numbers view: hours per round, latest/best/attempts per unit and node with a trend
             sparkline, sectional and mock history, and an error-type breakdown. Timeline is the raw activity log
-            — every topic-state change, on every synced device, in order.
+            — every topic-state change, on every synced device, in order. Hours are counted per calendar year: this
+            year&apos;s count starts at zero on 1 January, with last year&apos;s shown beside it.
           </p>
         </Section>
       </div>

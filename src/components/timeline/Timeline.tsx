@@ -15,6 +15,7 @@ import {
   streaks,
   TopicEvent,
   typicalStart,
+  yearMinutes,
 } from "@/lib/timeline";
 import { PageHead, Stat } from "@/components/practice/bits";
 
@@ -114,6 +115,7 @@ export function Timeline({ subjects }: { subjects: SubjectInfo[] }) {
   );
 
   const today = new Date();
+  const year = today.getFullYear();
   const last30 = Array.from({ length: 30 }, (_, i) => {
     const d = new Date(today.getFullYear(), today.getMonth(), today.getDate() - i);
     return timeline.byDay.get(dayKey(d)) ?? 0;
@@ -138,7 +140,9 @@ export function Timeline({ subjects }: { subjects: SubjectInfo[] }) {
         </div>
       </PageHead>
 
-      <div className="sp-stat-grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 mb-8">
+      <div className="sp-stat-grid grid-cols-2 md:grid-cols-4 mb-8">
+        <Stat label={`${year} hours`} value={fmtMinutes(yearMinutes(timeline.byDay, year))} sub="since 1 January" />
+        <Stat label={`${year - 1} hours`} value={fmtMinutes(yearMinutes(timeline.byDay, year - 1))} sub="full year" />
         <Stat label="Last 30 days" value={fmtMinutes(min30)} sub={`${active30} of 30 days active`} />
         <Stat label="Current streak" value={`${current}d`} sub={`Longest ${longest}d`} />
         <Stat label="Sittings" value={timeline.sessions.length} sub="blocks and tests, merged" />

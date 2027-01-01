@@ -108,6 +108,11 @@ export function buildTimeline(blocks: BlockLog[], attempts: Attempt[]): Timeline
   return { byDay, byHour, byWeekday, byDevice, sessions: merge(all) };
 }
 
+// Minutes logged in one calendar year.
+export function yearMinutes(byDay: Map<string, number>, year: number): number {
+  return Array.from(byDay).reduce((sum, [k, m]) => (k.startsWith(`${year}-`) ? sum + m : sum), 0);
+}
+
 export function streaks(byDay: Map<string, number>, today = new Date()): { current: number; longest: number } {
   const days = Array.from(byDay.keys()).filter((k) => (byDay.get(k) ?? 0) >= 1).sort();
   let longest = 0;

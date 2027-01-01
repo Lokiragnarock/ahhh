@@ -35,7 +35,6 @@ export function Standing({ units }: { units: UnitLite[] }) {
   const byUnit = seriesBy(attempts, "unit");
   const byNode = seriesBy(attempts, "node");
   const rounds = minutesByRound(blocks);
-  const totalMin = ROUNDS.reduce((s, r) => s + rounds[r], 0);
   const types = countByType(errors);
   const maxType = Math.max(1, ...ERROR_TYPES.map((t) => types[t]));
   const papers = attempts
@@ -44,6 +43,11 @@ export function Standing({ units }: { units: UnitLite[] }) {
   const mocks = attempts.filter((a) => a.kind === "mock").sort((a, b) => a.date.localeCompare(b.date));
   const [y, m, d] = CLOCK_START.split("-").map(Number);
   const t = new Date();
+  const year = t.getFullYear();
+  const yearMin = (yr: number) => {
+    const byRound = minutesByRound(blocks.filter((b) => new Date(b.startedAt).getFullYear() === yr));
+    return ROUNDS.reduce((s, r) => s + byRound[r], 0);
+  };
   const day = Math.max(
     1,
     Math.round((new Date(t.getFullYear(), t.getMonth(), t.getDate()).getTime() - new Date(y, m - 1, d).getTime()) / 86400000) + 1
@@ -64,7 +68,11 @@ export function Standing({ units }: { units: UnitLite[] }) {
         {ROUNDS.map((r) => (
           <Stat key={r} label={`${r} hours`} value={hours(rounds[r])} sub={`${rounds[r]} min`} />
         ))}
-        <Stat label="Total hours" value={hours(totalMin)} sub={`${blocks.length} blocks logged`} />
+        <Stat
+          label={`${year} hours`}
+          value={hours(yearMin(year))}
+          sub={`${year - 1}: ${hours(yearMin(year - 1))} · ${blocks.length} blocks in all`}
+        />
       </div>
 
       <section className="sp-panel mb-8">
